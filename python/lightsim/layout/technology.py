@@ -471,9 +471,9 @@ def _nk_of(m: dict, base: Path):
     return None
 
 
-def read_technology(path) -> Technology:
-    """Read a technology file: ``.toml`` (gamma's stack), ``.yaml``/``.yml``
-    or ``.json`` (lightsim's form)."""
+def _read_mapping(path) -> dict:
+    """The mapping a technology file holds (``.toml``, ``.yaml``/``.yml`` or
+    ``.json``)."""
     path = Path(path)
     suf = path.suffix.lower()
     if suf == ".toml":
@@ -484,16 +484,20 @@ def read_technology(path) -> Technology:
                 import tomli as tomllib
             except ModuleNotFoundError as e:
                 raise ImportError("reading a TOML technology file on Python 3.10 needs tomli (pip install tomli); Python 3.11 and later read it without it") from e
-        d = tomllib.loads(path.read_text())
-    elif suf in (".yaml", ".yml"):
+        return tomllib.loads(path.read_text())
+    if suf in (".yaml", ".yml"):
         try:
             import yaml
         except ImportError as e:  # pragma: no cover
             raise ImportError("reading a YAML technology file needs PyYAML (pip install pyyaml); TOML and JSON need nothing") from e
-        d = yaml.safe_load(path.read_text())
-    else:
-        d = json.loads(path.read_text())
-    return _from_dict(d, str(path))
+        return yaml.safe_load(path.read_text())
+    return json.loads(path.read_text())
+
+
+def read_technology(path) -> Technology:
+    """Read a technology file: ``.toml`` (gamma's stack), ``.yaml``/``.yml``
+    or ``.json`` (lightsim's form)."""
+    return _from_dict(_read_mapping(path), str(Path(path)))
 
 
 def technology_from_gdsfactory(layer_stack=None, material_index: dict | None = None, wavelength_um: float = 1.55, exclude=None) -> Technology:

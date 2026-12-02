@@ -101,6 +101,7 @@ def test_version1_files_unchanged(tmp_path):
 
 
 def test_version2_round_trip(tmp_path):
+    pytest.importorskip("yaml")  # the kit's process file is YAML
     # the kit's process file uses the KLayout layer names: the kit loader gives it the map
     pdk = lp.load(KIT)
     assert pdk.name == "examplefab_sin"
@@ -178,6 +179,7 @@ def _kit_cell(path):
 def test_licensed_kit_layout_loads_and_simulates(tmp_path):
     """A kit as a foundry ships it (KLayout folder + process notes), loaded
     from its path: nothing is bundled or downloaded."""
+    pytest.importorskip("yaml")  # the kit's process file is YAML
     pdk = lp.load(KIT)
     assert pdk.source.startswith(str(KIT))
     gds = _kit_cell(tmp_path / "wg.gds")
@@ -192,6 +194,7 @@ def test_licensed_kit_layout_loads_and_simulates(tmp_path):
 
 
 def test_registry_and_entry_points(tmp_path, monkeypatch):
+    pytest.importorskip("yaml")  # the kit's process file is YAML
     lp.register("my-kit", lambda: lp.load(KIT))
     assert "my-kit" in lp.available()
     assert lp.load("my-kit").name == "examplefab_sin"

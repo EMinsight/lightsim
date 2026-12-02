@@ -245,26 +245,15 @@ def from_klayout(path, stack=None, materials: dict | None = None, wavelength_um:
 
 def _read_stack(path, layer_map: dict) -> Technology:
     """A technology file whose expressions may use the names of ``layer_map``."""
-    import json
-
     p = Path(path)
     try:
         return read_technology(p)
     except KeyError:
         pass
     # names the file does not map itself: read it again with the KLayout map
-    from .layout.technology import _from_dict
+    from .layout.technology import _from_dict, _read_mapping
 
-    if p.suffix.lower() in (".yaml", ".yml"):
-        import yaml
-
-        d = yaml.safe_load(p.read_text())
-    elif p.suffix.lower() == ".toml":
-        import tomllib
-
-        d = tomllib.loads(p.read_text())
-    else:
-        d = json.loads(p.read_text())
+    d = _read_mapping(p)
     d["layer_map"] = {**{k: list(v) for k, v in layer_map.items()}, **(d.get("layer_map") or {})}
     d.setdefault("version", 2)
     return _from_dict(d, str(p))

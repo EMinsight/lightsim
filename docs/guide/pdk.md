@@ -74,7 +74,10 @@ examplefab_sin (examplefab_sin)
 A KLayout technology says nothing of the materials around the patterned
 levels, their indices, the pin convention or the tolerances. Put them in a
 `lightsim.yaml` next to the KLayout files, with the numbers from the kit's
-documentation. Its layer expressions may use the names of the `.lyp` file:
+documentation. Its layer expressions may use the names of the `.lyp` file.
+A YAML file needs PyYAML (`pip install pyyaml`; gdsfactory brings it); the
+loader also takes a `lightsim.json` or `lightsim.toml`, which need nothing
+extra on Python 3.11 and later:
 
 ```python
 (kit / "lightsim.yaml").write_text("""

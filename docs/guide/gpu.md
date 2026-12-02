@@ -150,8 +150,9 @@ Points to know:
   something changes the fields between the step and the sources (dispersive,
   nonlinear, gain, sheet, plug-in or tensor media, complex Bloch fields, an
   in-plane x axis that is periodic or split over GPUs) the source terms take
-  one or two more launches. Below about TBD cells the CPU engine is faster
-  than a GPU; the [Benchmarks](../benchmarks.md) page has the figures.
+  one or two more launches. On the smallest grids the CPU engine is as fast
+  as a GPU, whose run is then mostly the time of starting the device; the
+  [Benchmarks](../benchmarks.md) page has the figures.
 - **Memory** is that of a one-cell 3-D grid with the fused kernel (64 bytes
   per cell and up): all six components are allocated even when three are
   updated.
