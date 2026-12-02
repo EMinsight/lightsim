@@ -1,0 +1,241 @@
+{
+  "tool": "lightsim",
+  "version": "0.1.0",
+  "build": "commit 1151bde",
+  "scene": "mm2d_45nm",
+  "ndim": 2,
+  "dx": 4.5e-08,
+  "grid": [
+    196,
+    144,
+    1
+  ],
+  "cells": 28224,
+  "pml_cells": 12,
+  "run_time": 6e-13,
+  "steps": [
+    5713,
+    5713,
+    5713,
+    5713,
+    5713,
+    5713,
+    5713,
+    5713
+  ],
+  "design_samples": 9409,
+  "inputs": 4,
+  "outputs": 4,
+  "wavelengths": [
+    1.54e-06,
+    1.55e-06,
+    1.56e-06
+  ],
+  "hardware": "1x NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "cpu": {
+    "model": "AMD Ryzen Threadripper 9980X 64-Cores",
+    "cores": 64,
+    "threads": 128
+  },
+  "precision": "single",
+  "devices": [
+    "cuda:0"
+  ],
+  "reps": 1,
+  "scene_build_seconds": 0.056855019996874034,
+  "gpu_state_before": {
+    "gpus": {
+      "0": {
+        "utilization": 100,
+        "memory_used_mib": 758
+      }
+    },
+    "other_processes": [
+      {
+        "gpu": 0,
+        "pid": 766932,
+        "memory_mib": 719
+      }
+    ],
+    "contended": true
+  },
+  "kernels": "default",
+  "variant": "python",
+  "method": "continuous adjoint (frequency-domain product of forward and adjoint DFT fields)",
+  "seconds_per_gradient": 0.4035542400088161,
+  "seconds_all": [
+    0.4035542400088161
+  ],
+  "first_call_seconds": 0.4035542400088161,
+  "forward_only_seconds": 0.15370626200456172,
+  "included": "N forward + M adjoint simulations, S-matrix, objective, gradient for every design sample",
+  "excluded": "mode solves and scene build (scene_build_seconds); for 'native' the session set-up is in first_call_seconds (no warm-up here: it is inside the first timing)",
+  "warmup": 0,
+  "simulations": {
+    "forward": 4,
+    "adjoint": 4
+  },
+  "forward_equivalents": 10.501959640312881,
+  "sim_seconds": 0.22485476399999998,
+  "objective": 0.005122752095790535,
+  "S_abs2": [
+    [
+      [
+        0.10728621829596796,
+        0.09990834010658046,
+        0.08052894631206123
+      ],
+      [
+        0.013726001356492972,
+        0.010531458667001288,
+        0.005801968493952872
+      ],
+      [
+        0.05726878680924965,
+        0.04427271217689364,
+        0.0258226253083488
+      ],
+      [
+        0.015871768280682336,
+        0.012019355444929564,
+        0.01970290126589772
+      ]
+    ],
+    [
+      [
+        0.05711734259216002,
+        0.05380147208587196,
+        0.04719391991372723
+      ],
+      [
+        0.02390152517883252,
+        0.019197997188809286,
+        0.009030191273975906
+      ],
+      [
+        0.0015893688714607285,
+        0.00219409990217039,
+        0.0021307781934509556
+      ],
+      [
+        0.033042086102240555,
+        0.03320960501878811,
+        0.031837216410726565
+      ]
+    ],
+    [
+      [
+        0.04685084362064632,
+        0.06043557053410272,
+        0.07222097060247971
+      ],
+      [
+        0.024340279151348256,
+        0.041667310456757194,
+        0.06007833153353627
+      ],
+      [
+        0.05355527928955711,
+        0.04697804948508574,
+        0.03346413175503613
+      ],
+      [
+        0.0037802852715616364,
+        0.004885227234157969,
+        0.012048616707599156
+      ]
+    ],
+    [
+      [
+        0.03727041639187724,
+        0.03896271035373584,
+        0.03173249362169239
+      ],
+      [
+        0.020322600684145667,
+        0.006947816591029833,
+        0.0044739223199664535
+      ],
+      [
+        0.020265334902334457,
+        0.01506575802852986,
+        0.02163362633653353
+      ],
+      [
+        0.057922966597424394,
+        0.04077641199809293,
+        0.04914919207891323
+      ]
+    ]
+  ],
+  "peak_device_bytes": 580911104,
+  "peak_host_bytes": 267943936,
+  "grad_l1": 0.14181770183624143,
+  "grad_finite": true,
+  "fd": {
+    "pixels": [
+      {
+        "ij": [
+          29,
+          40
+        ],
+        "gradient": 4.4062881300153775e-06,
+        "finite_difference": 4.482722240051716e-06,
+        "rel": 0.017050824464077623
+      },
+      {
+        "ij": [
+          50,
+          59
+        ],
+        "gradient": 1.6306229075068528e-05,
+        "finite_difference": 1.6295139441363342e-05,
+        "rel": 0.0006805485614339858
+      },
+      {
+        "ij": [
+          68,
+          35
+        ],
+        "gradient": 1.1853513997965021e-05,
+        "finite_difference": 1.1876791180518743e-05,
+        "rel": 0.0019598881718071574
+      },
+      {
+        "ij": [
+          43,
+          23
+        ],
+        "gradient": -1.971280591903836e-06,
+        "finite_difference": -1.9504412538339476e-06,
+        "rel": 0.010684422321833484
+      }
+    ],
+    "max_rel_to_largest": 0.0046906079147944835,
+    "max_rel": 0.017050824464077623,
+    "patch_samples": 1,
+    "step": 0.4,
+    "direction": {
+      "gradient": 0.0009455635144006362,
+      "finite_difference": 0.0009048844479244279,
+      "rel": 0.044954984660765904,
+      "step": 0.2
+    }
+  },
+  "gpu_state_after": {
+    "gpus": {
+      "0": {
+        "utilization": 78,
+        "memory_used_mib": 1314
+      }
+    },
+    "other_processes": [
+      {
+        "gpu": 0,
+        "pid": 766932,
+        "memory_mib": 719
+      }
+    ],
+    "contended": true
+  }
+}

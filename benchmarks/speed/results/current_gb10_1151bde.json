@@ -1,0 +1,169 @@
+{
+ "commit": "1151bde",
+ "date": "2026-11-28",
+ "hardware": "1x NVIDIA GB10",
+ "tool": "lightsim bench (CLI), steps: 200, vacuum boxes ceil(2e10/cells) with at least 200",
+ "method": "every run in a new process; three repetitions per row in rotation; GPU processes sampled every 5 s; best of the clean runs",
+ "best_clean_gcells_per_s": {
+  "vacuum 512,512,512": 3.7611,
+  "vacuum 640,640,512": 3.7978,
+  "lorentz 400,400,400": 2.0904,
+  "bloch 400,400,400": 1.7034,
+  "tensor 400,400,400": 0.9532
+ },
+ "runs": [
+  {
+   "scene": "vacuum",
+   "grid": "512,512,512",
+   "repetition": 1,
+   "attempt": 1,
+   "gcells_per_s": 3.7611,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [512, 512, 512] = 134.2 Mcells, 200 steps: 7.137 s (5.92 s setup) -> 3761.1 Mcells/s"
+  },
+  {
+   "scene": "vacuum",
+   "grid": "640,640,512",
+   "repetition": 1,
+   "attempt": 1,
+   "gcells_per_s": 3.7978,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [640, 640, 512] = 209.7 Mcells, 200 steps: 11.044 s (8.47 s setup) -> 3797.8 Mcells/s"
+  },
+  {
+   "scene": "lorentz",
+   "grid": "400,400,400",
+   "repetition": 1,
+   "attempt": 1,
+   "gcells_per_s": 2.0904,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 6.123 s (7.29 s setup) -> 2090.4 Mcells/s"
+  },
+  {
+   "scene": "bloch",
+   "grid": "400,400,400",
+   "repetition": 1,
+   "attempt": 1,
+   "gcells_per_s": 1.7034,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 7.514 s (3.10 s setup) -> 1703.4 Mcells/s"
+  },
+  {
+   "scene": "tensor",
+   "grid": "400,400,400",
+   "repetition": 1,
+   "attempt": 1,
+   "gcells_per_s": 0.9532,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 13.428 s (12.29 s setup) -> 953.2 Mcells/s"
+  },
+  {
+   "scene": "vacuum",
+   "grid": "512,512,512",
+   "repetition": 2,
+   "attempt": 1,
+   "gcells_per_s": 3.7373,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [512, 512, 512] = 134.2 Mcells, 200 steps: 7.183 s (5.76 s setup) -> 3737.3 Mcells/s"
+  },
+  {
+   "scene": "vacuum",
+   "grid": "640,640,512",
+   "repetition": 2,
+   "attempt": 1,
+   "gcells_per_s": 3.7839,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [640, 640, 512] = 209.7 Mcells, 200 steps: 11.085 s (7.60 s setup) -> 3783.9 Mcells/s"
+  },
+  {
+   "scene": "lorentz",
+   "grid": "400,400,400",
+   "repetition": 2,
+   "attempt": 1,
+   "gcells_per_s": 2.0828,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 6.145 s (7.57 s setup) -> 2082.8 Mcells/s"
+  },
+  {
+   "scene": "bloch",
+   "grid": "400,400,400",
+   "repetition": 2,
+   "attempt": 1,
+   "gcells_per_s": 1.7012,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 7.524 s (3.11 s setup) -> 1701.2 Mcells/s"
+  },
+  {
+   "scene": "tensor",
+   "grid": "400,400,400",
+   "repetition": 2,
+   "attempt": 1,
+   "gcells_per_s": 0.9505,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 13.467 s (12.28 s setup) -> 950.5 Mcells/s"
+  },
+  {
+   "scene": "vacuum",
+   "grid": "512,512,512",
+   "repetition": 3,
+   "attempt": 1,
+   "gcells_per_s": 3.7401,
+   "run": "clean: no other process on the GPU before, during or after",
+   "output": "bench Cuda([0]) grid [512, 512, 512] = 134.2 Mcells, 200 steps: 7.177 s (5.90 s setup) -> 3740.1 Mcells/s"
+  },
+  {
+   "scene": "vacuum",
+   "grid": "640,640,512",
+   "repetition": 3,
+   "attempt": 1,
+   "gcells_per_s": 3.6663,
+   "run": "dropped: another process appeared on the GPU during the run",
+   "output": "bench Cuda([0]) grid [640, 640, 512] = 209.7 Mcells, 200 steps: 11.440 s (8.91 s setup) -> 3666.3 Mcells/s"
+  },
+  {
+   "scene": "vacuum",
+   "grid": "640,640,512",
+   "repetition": 3,
+   "attempt": 2,
+   "gcells_per_s": 3.7944,
+   "run": "not used: an idle process not part of the benchmark (17.5 GB) was on the GPU",
+   "output": "bench Cuda([0]) grid [640, 640, 512] = 209.7 Mcells, 200 steps: 11.054 s (7.49 s setup) -> 3794.4 Mcells/s"
+  },
+  {
+   "scene": "lorentz",
+   "grid": "400,400,400",
+   "repetition": 3,
+   "attempt": 1,
+   "gcells_per_s": 2.0859,
+   "run": "not used: an idle process not part of the benchmark (17.5 GB) was on the GPU",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 6.136 s (7.56 s setup) -> 2085.9 Mcells/s"
+  },
+  {
+   "scene": "bloch",
+   "grid": "400,400,400",
+   "repetition": 3,
+   "attempt": 1,
+   "gcells_per_s": 1.7072,
+   "run": "not used: an idle process not part of the benchmark (17.5 GB) was on the GPU",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 7.497 s (2.80 s setup) -> 1707.2 Mcells/s"
+  },
+  {
+   "scene": "tensor",
+   "grid": "400,400,400",
+   "repetition": 3,
+   "attempt": 1,
+   "gcells_per_s": 0.9685,
+   "run": "dropped: another process appeared on the GPU during the run",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 13.217 s (11.92 s setup) -> 968.5 Mcells/s"
+  },
+  {
+   "scene": "tensor",
+   "grid": "400,400,400",
+   "repetition": 3,
+   "attempt": 2,
+   "gcells_per_s": 0.9704,
+   "run": "not used: an idle process not part of the benchmark (17.5 GB) was on the GPU",
+   "output": "bench Cuda([0]) grid [400, 400, 400] = 64.0 Mcells, 200 steps: 13.191 s (11.84 s setup) -> 970.4 Mcells/s"
+  }
+ ]
+}

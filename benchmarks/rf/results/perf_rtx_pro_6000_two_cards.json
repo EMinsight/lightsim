@@ -1,0 +1,48 @@
+[
+ {
+  "device": "cuda:0,1",
+  "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, fused) + cuda:1 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, fused)",
+  "step_m": 0.00125,
+  "cells": 23975424,
+  "steps": 10491,
+  "dt_s": 2.3832185869137067e-12,
+  "steps_per_period_1GHz": 419.6006213995715,
+  "seconds": 6.126697533,
+  "gcells_per_s": 41.05411958550493,
+  "gpu_processes_before": [
+   "process, 719 MiB",
+   "process, 143 MiB"
+  ],
+  "gpu_processes_after": [
+   "process, 719 MiB",
+   "process, 552 MiB",
+   "process, 143 MiB",
+   "process, 552 MiB"
+  ],
+  "max_directivity": 1.6377485129510085
+ },
+ {
+  "device": "cuda:0,1",
+  "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, fused) + cuda:1 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, fused)",
+  "step_m": 0.00125,
+  "cells": 23975424,
+  "steps": 10491,
+  "dt_s": 2.3832185869137067e-12,
+  "steps_per_period_1GHz": 419.6006213995715,
+  "seconds": 6.135878925,
+  "gcells_per_s": 40.99268845726124,
+  "gpu_processes_before": [
+   "process, 719 MiB",
+   "process, 552 MiB",
+   "process, 143 MiB",
+   "process, 552 MiB"
+  ],
+  "gpu_processes_after": [
+   "process, 719 MiB",
+   "process, 552 MiB",
+   "process, 143 MiB",
+   "process, 552 MiB"
+  ],
+  "max_directivity": 1.6377485129510085
+ }
+]

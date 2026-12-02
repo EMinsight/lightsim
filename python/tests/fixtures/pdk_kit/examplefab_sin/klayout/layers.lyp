@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-properties>
+ <properties><name>SIN</name><source>10/0@1</source></properties>
+ <properties><name>SIN_ETCH</name><source>11/0@1</source></properties>
+ <properties><name>HEATER</name><source>20/0@1</source></properties>
+ <properties>
+  <name>Pins</name><source>*/*@*</source>
+  <group-members><name>PINREC</name><source>90/0@1</source></group-members>
+  <group-members><name>PINTEXT</name><source>91/0@1</source></group-members>
+ </properties>
+</layer-properties>

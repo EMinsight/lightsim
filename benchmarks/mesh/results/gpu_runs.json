@@ -1,0 +1,16 @@
+{
+  "note": "CLI runs on one and two RTX PRO 6000 (Blackwell Max-Q, sm_120) cards, commit 6926a36 binaries (multiscale spec files written by 86137c1). Other processes on the cards during the job: desktop processes (remote desktop, an editor window), under 1 GB, no compute.",
+  "validate": {
+    "cases": 70, "values": 764,
+    "fused": "70/70 on main 110aaf0 and on mesh; all 764 values identical",
+    "split (LIGHTSIM_FUSED=0)": "70/70 on main 110aaf0 and on mesh; all 764 values identical",
+    "cpu": "70/70 on main 110aaf0 and on mesh; all 764 values identical (laptop CPU engine)",
+    "labels": "three check labels carry wall times; they are stripped before comparing"
+  },
+  "multiscale_2000_steps": [
+    {"metal": "pec", "cards": 1, "cells_total": 3201000, "seconds": 0.347, "mcells_per_s": 18450.7},
+    {"metal": "gold_rf", "cards": 1, "cells_total": 11265816, "seconds": 1.136, "mcells_per_s": 19837.8},
+    {"metal": "pec", "cards": 2, "cells_total": 3201000, "seconds": 0.152, "mcells_per_s": 42041.9}
+  ],
+  "adaptive_film_3d": "results/adapt_film_1gpu.json (cuda:0) and adapt_film_2gpu.json (cuda:0,1): the same five passes, outputs equal to 1.1e-7"
+}

@@ -1,0 +1,236 @@
+{
+  "label": "2x RTX PRO 6000",
+  "device": "cuda:0,1",
+  "build": {
+    "commit": "37601a29d5bb33c5d63e9a7906f23c379914bebb",
+    "lightsim_version": "lightsim 0.1.0",
+    "version_note": "`lightsim --version` is not an option of the 0.1.0 CLI (it prints the usage); the version is the first line of `lightsim info`. Python package: lightsim.__version__ = 0.1.0",
+    "build": "cargo build --release -p lightsim-cli --features cuda; maturin develop --release --features cuda (fresh clone of the public repository)"
+  },
+  "date": "2026-11-22",
+  "hardware": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "driver": "615.71.09",
+    "cuda": "13.4"
+  },
+  "method": "each timing repeated at least three times in separate processes, best reported; a run counts only if the GPUs it uses were idle (utilisation <= 10 %, no other compute process) just before it started; every lightsim run passed the runner's end-of-run field-energy check (finite fields), which fails the run otherwise",
+  "command": "lightsim bench --n NX,NY,NZ --steps S --device D (S = 200, or more so that a run does at least 2e10 cell updates)",
+  "fdtdx": "benchmarks/fdtdx_box.py, FDTDX 0.6.3, JAX 0.12.1; best of timed executions after compilation",
+  "rows": [
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        128,
+        128,
+        128
+      ],
+      "cells": 2097152,
+      "steps": 9537,
+      "lightsim": 23.2337,
+      "lightsim_runs": [
+        23.1503,
+        23.1254,
+        23.2337
+      ],
+      "lightsim_spread_pct": 0.47,
+      "lightsim_previous_build": 23.168200000000002,
+      "fields_finite": true,
+      "fdtdx": 4.333315956200047,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 23.4467
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        192,
+        192,
+        192
+      ],
+      "cells": 7077888,
+      "steps": 2826,
+      "lightsim": 29.8701,
+      "lightsim_runs": [
+        29.8701,
+        29.8059,
+        29.8411
+      ],
+      "lightsim_spread_pct": 0.21,
+      "lightsim_previous_build": 26.629900000000003,
+      "fields_finite": true,
+      "fdtdx": 7.63982273067931,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 26.3479
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        256,
+        256,
+        256
+      ],
+      "cells": 16777216,
+      "steps": 1193,
+      "lightsim": 37.4172,
+      "lightsim_runs": [
+        37.4172,
+        37.3706,
+        37.1514
+      ],
+      "lightsim_spread_pct": 0.71,
+      "lightsim_previous_build": 36.8275,
+      "fields_finite": true,
+      "fdtdx": 9.812712361541568,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 36.599
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        320,
+        320,
+        320
+      ],
+      "cells": 32768000,
+      "steps": 611,
+      "lightsim": 41.3948,
+      "lightsim_runs": [
+        41.3298,
+        41.3289,
+        41.3948
+      ],
+      "lightsim_spread_pct": 0.16,
+      "lightsim_previous_build": 40.6886,
+      "fields_finite": true,
+      "fdtdx": 12.104592594698333,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 40.5272
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        400,
+        400,
+        400
+      ],
+      "cells": 64000000,
+      "steps": 313,
+      "lightsim": 45.2357,
+      "lightsim_runs": [
+        45.1554,
+        45.2092,
+        45.2357
+      ],
+      "lightsim_spread_pct": 0.18,
+      "lightsim_previous_build": 44.1556,
+      "fields_finite": true,
+      "fdtdx": 14.386665558021297,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 43.9643
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        512,
+        512,
+        512
+      ],
+      "cells": 134217728,
+      "steps": 200,
+      "lightsim": 49.3252,
+      "lightsim_runs": [
+        49.3197,
+        49.3204,
+        49.3252
+      ],
+      "lightsim_spread_pct": 0.01,
+      "lightsim_previous_build": 49.0283,
+      "fields_finite": true,
+      "fdtdx": 17.009388906477085,
+      "fdtdx_source": "re-measured 2026-11-22",
+      "fdtdx_previous": 17.012002603289936,
+      "lightsim_main_646d7fa_same_session": 48.6506,
+      "lightsim_main_05360a4_same_session": 49.04
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        640,
+        640,
+        512
+      ],
+      "cells": 209715200,
+      "steps": 200,
+      "lightsim": 50.7604,
+      "lightsim_runs": [
+        50.7308,
+        50.7604,
+        50.5834
+      ],
+      "lightsim_spread_pct": 0.35,
+      "lightsim_previous_build": 50.49,
+      "fields_finite": true,
+      "fdtdx": 19.104893350745794,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 49.8522,
+      "lightsim_main_05360a4_same_session": 50.4889
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        1024,
+        640,
+        640
+      ],
+      "cells": 419430400,
+      "steps": 200,
+      "lightsim": 52.6224,
+      "lightsim_runs": [
+        52.6181,
+        52.6167,
+        52.6224
+      ],
+      "lightsim_spread_pct": 0.01,
+      "lightsim_previous_build": 52.2888,
+      "fields_finite": true,
+      "fdtdx": 23.896195745075257,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 50.8077,
+      "lightsim_main_05360a4_same_session": 52.2664
+    },
+    {
+      "label": "2x RTX PRO 6000",
+      "grid": [
+        1600,
+        800,
+        800
+      ],
+      "cells": 1024000000,
+      "steps": 200,
+      "lightsim": 53.0589,
+      "lightsim_runs": [
+        53.0589,
+        53.0473,
+        53.0317
+      ],
+      "lightsim_spread_pct": 0.05,
+      "lightsim_previous_build": 49.5086,
+      "fields_finite": true,
+      "fdtdx": 27.75301716124294,
+      "fdtdx_source": "carried over from 2026-11-21 (FDTDX unchanged)",
+      "lightsim_main_646d7fa_same_session": 50.3308,
+      "lightsim_main_05360a4_same_session": 49.4951
+    }
+  ],
+  "rechecks": [
+    {
+      "date": "2026-11-26",
+      "build": "commit a504a78 (fused-step tiles for large GPUs)",
+      "note": "lightsim rows re-measured: 3 runs per row in new processes, alternating with the previous build (main 646d7fa) in the same session; FDTDX carried over"
+    },
+    {
+      "date": "2026-11-26",
+      "build": "commit 9d9370e (32 x 32 tiles and 2-plane chunks on large y-z planes)",
+      "note": "lightsim rows re-measured: 3 runs per row in new processes, alternating with the previous build (main 05360a4) in the same session; FDTDX carried over"
+    }
+  ]
+}

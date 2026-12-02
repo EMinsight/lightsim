@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<technology>
+ <name>examplefab_sin</name>
+ <description>Synthetic silicon nitride kit for tests</description>
+ <dbu>0.001</dbu>
+ <layer-properties_file>layers.lyp</layer-properties_file>
+ <add-other-layers>true</add-other-layers>
+</technology>

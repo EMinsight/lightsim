@@ -1,0 +1,6 @@
+{"case": "cpw", "tool": "lightsim tem_mode", "mesh": "geometry", "cells": 152760, "z0": 47.56442724513603, "n_m": 2.10054823059362, "seconds": 0.11018800735473633, "device": "cpu"}
+{"case": "cpw", "tool": "lightsim tem_mode", "mesh": "geometry40", "cells": 511500, "z0": 46.3820347033516, "n_m": 2.1236943181990156, "seconds": 0.1898188591003418, "device": "cpu"}
+{"case": "cpw", "tool": "lightsim tem_mode", "mesh": "geometry80", "cells": 2271396, "z0": 45.641168561174474, "n_m": 2.142810374611325, "seconds": 0.6723732948303223, "device": "cpu"}
+{"case": "cpw", "tool": "lightsim tem_mode", "mesh": "geometry160", "cells": 13254568, "z0": 45.26065794409642, "n_m": 2.1535120133326133, "seconds": 3.795034170150757, "device": "cpu"}
+{"case": "cpw", "tool": "lightsim tem_mode", "mesh": "geometry320", "cells": 86992640, "z0": 45.07564821830719, "n_m": 2.1594431815127466, "seconds": 23.836617946624756, "device": "cpu"}
+{"case": "cpw", "tool": "electro-optic pipeline (2-D FEM statics)", "z0": 44.8793013673391, "n_m": 2.1673756306727503, "seconds": 4.579694747924805}

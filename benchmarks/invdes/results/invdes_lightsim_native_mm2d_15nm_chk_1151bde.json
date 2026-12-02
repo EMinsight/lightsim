@@ -1,0 +1,245 @@
+{
+  "tool": "lightsim",
+  "version": "0.1.0",
+  "build": "commit 1151bde",
+  "scene": "mm2d_15nm",
+  "ndim": 2,
+  "dx": 1.5e-08,
+  "grid": [
+    588,
+    432,
+    1
+  ],
+  "cells": 254016,
+  "pml_cells": 36,
+  "run_time": 6e-13,
+  "steps": [
+    17132,
+    17132,
+    17132,
+    17132,
+    17132,
+    17132,
+    17132,
+    17132
+  ],
+  "design_samples": 83521,
+  "inputs": 4,
+  "outputs": 4,
+  "wavelengths": [
+    1.54e-06,
+    1.55e-06,
+    1.56e-06
+  ],
+  "hardware": "1x NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "cpu": {
+    "model": "AMD Ryzen Threadripper 9980X 64-Cores",
+    "cores": 64,
+    "threads": 128
+  },
+  "precision": "single",
+  "devices": [
+    "cuda:0"
+  ],
+  "reps": 1,
+  "scene_build_seconds": 0.05905183602590114,
+  "gpu_state_before": {
+    "gpus": {
+      "0": {
+        "utilization": 1,
+        "memory_used_mib": 758
+      }
+    },
+    "other_processes": [
+      {
+        "gpu": 0,
+        "pid": 766932,
+        "memory_mib": 719
+      }
+    ],
+    "contended": false
+  },
+  "kernels": "default",
+  "variant": "native",
+  "method": "continuous adjoint (frequency-domain product of forward and adjoint DFT fields)",
+  "seconds_per_gradient": 0.909576580976136,
+  "seconds_all": [
+    0.909576580976136
+  ],
+  "first_call_seconds": 0.909576580976136,
+  "forward_only_seconds": 0.34937788802199066,
+  "included": "N forward + M adjoint simulations, S-matrix, objective, gradient for every design sample",
+  "excluded": "mode solves and scene build (scene_build_seconds); for 'native' the session set-up is in first_call_seconds (no warm-up here: it is inside the first timing)",
+  "warmup": 0,
+  "simulations": {
+    "forward": 4,
+    "adjoint": 4
+  },
+  "forward_equivalents": 10.413670837908153,
+  "sim_seconds": 2.634598623,
+  "objective": 0.0050203215550104485,
+  "S_abs2": [
+    [
+      [
+        0.12051600538190892,
+        0.11153277018142044,
+        0.09103404552880578
+      ],
+      [
+        0.015819540327806015,
+        0.014670286118860228,
+        0.009273618236692772
+      ],
+      [
+        0.059406093986720275,
+        0.047125505183724256,
+        0.028820180108544122
+      ],
+      [
+        0.015876289608674803,
+        0.009965016733621263,
+        0.013296525860132951
+      ]
+    ],
+    [
+      [
+        0.04862423795211191,
+        0.04381813773044516,
+        0.03726684518835473
+      ],
+      [
+        0.03021914928102718,
+        0.025570937809932547,
+        0.013634398731292291
+      ],
+      [
+        0.0013672878968242629,
+        0.0022271176744731334,
+        0.002993671231127445
+      ],
+      [
+        0.032624259078575184,
+        0.032259209809321426,
+        0.03121064381432859
+      ]
+    ],
+    [
+      [
+        0.05031402194092675,
+        0.05993515089644784,
+        0.0700048095820622
+      ],
+      [
+        0.03356277305549451,
+        0.046794465687969716,
+        0.0661181117214076
+      ],
+      [
+        0.04896309845343092,
+        0.04610548028395042,
+        0.03532070123047447
+      ],
+      [
+        0.0030569924937758415,
+        0.004357409925434979,
+        0.012637236450899737
+      ]
+    ],
+    [
+      [
+        0.03000135225055914,
+        0.03323214608165275,
+        0.02937171729645095
+      ],
+      [
+        0.018888210397107075,
+        0.006546412646102198,
+        0.0025982099692783813
+      ],
+      [
+        0.011294880532901742,
+        0.006168597610006633,
+        0.01063598144469726
+      ],
+      [
+        0.06494880931732995,
+        0.047846560834765066,
+        0.04539650289400687
+      ]
+    ]
+  ],
+  "peak_device_bytes": 811597824,
+  "peak_host_bytes": 484958208,
+  "grad_l1": 0.13710153851546666,
+  "grad_finite": true,
+  "session_setup_seconds": 0.189060585,
+  "device_names": [
+    "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 2-D tm)"
+  ],
+  "fd": {
+    "pixels": [
+      {
+        "ij": [
+          85,
+          120
+        ],
+        "gradient": 7.72633270671122e-06,
+        "finite_difference": 7.788330134538956e-06,
+        "rel": 0.007960297876022997
+      },
+      {
+        "ij": [
+          149,
+          175
+        ],
+        "gradient": 7.023622802846857e-06,
+        "finite_difference": 7.031627125244537e-06,
+        "rel": 0.0011383314637011394
+      },
+      {
+        "ij": [
+          203,
+          103
+        ],
+        "gradient": 9.36461256842284e-06,
+        "finite_difference": 9.384015003072003e-06,
+        "rel": 0.002067604819771937
+      },
+      {
+        "ij": [
+          129,
+          68
+        ],
+        "gradient": -1.6574050587377722e-06,
+        "finite_difference": -1.6377925984238217e-06,
+        "rel": 0.01197493524688361
+      }
+    ],
+    "max_rel_to_largest": 0.006606705957678087,
+    "max_rel": 0.01197493524688361,
+    "patch_samples": 9,
+    "step": 0.4,
+    "direction": {
+      "gradient": 0.0009050931161990021,
+      "finite_difference": 0.0008681371304154295,
+      "rel": 0.04256929520557201,
+      "step": 0.2
+    }
+  },
+  "gpu_state_after": {
+    "gpus": {
+      "0": {
+        "utilization": 100,
+        "memory_used_mib": 1582
+      }
+    },
+    "other_processes": [
+      {
+        "gpu": 0,
+        "pid": 766932,
+        "memory_mib": 719
+      }
+    ],
+    "contended": true
+  }
+}

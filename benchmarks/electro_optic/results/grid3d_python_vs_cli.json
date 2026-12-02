@@ -1,0 +1,39 @@
+{
+ "description": "3-D grid statics of specs/wang2018_oe_mzm_grid3d.json with rf.grid.device = cuda:0, from the command line (lightsim electro-optic) and from Python (lightsim.electro_optic.run, wheel built with --features cuda)",
+ "NVIDIA RTX PRO 6000 Blackwell Max-Q": {
+  "cli": {
+   "device": "cuda:0",
+   "iterations": 3535,
+   "residual": 9.987892066089769e-09,
+   "solve_seconds": 5.226292913,
+   "VpiL_Vcm": 1.577180927582672,
+   "nodes": 14017536
+  },
+  "py": {
+   "device": "cuda:0",
+   "iterations": 3535,
+   "residual": 9.987892066089769e-09,
+   "solve_seconds": 5.236106326,
+   "VpiL_Vcm": 1.577180927582672,
+   "nodes": 14017536
+  }
+ },
+ "NVIDIA GB10": {
+  "cli": {
+   "device": "cuda:0",
+   "iterations": 3535,
+   "residual": 9.987892066089769e-09,
+   "solve_seconds": 36.921797108,
+   "VpiL_Vcm": 1.577180927582672,
+   "nodes": 14017536
+  },
+  "py": {
+   "device": "cuda:0",
+   "iterations": 3535,
+   "residual": 9.987892066089769e-09,
+   "solve_seconds": 36.984987477,
+   "VpiL_Vcm": 1.577180927582672,
+   "nodes": 14017536
+  }
+ }
+}

@@ -1,0 +1,2 @@
+{"case": "patch", "tool": "openEMS", "mesh": "geometry", "cells": 116688, "f_res": 2444019315.640354, "s11_min": 0.02550946184675629, "z_re": 50.75104327577241, "z_im": -1.1843961806117003, "convention": "R + jX (openEMS)", "seconds": 61.544129371643066, "threads": 32}
+{"case": "patch", "tool": "openEMS", "mesh": "geometry40", "cells": 707712, "f_res": 2459497469.984679, "s11_min": 0.018170314082972698, "z_re": 50.67123822507322, "z_im": -1.1188524067044847, "convention": "R + jX (openEMS)", "seconds": 130.2573800086975, "threads": 32}

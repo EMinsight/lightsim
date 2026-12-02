@@ -1,0 +1,528 @@
+case | quantity | old | new | relative change
+plane_wave_vacuum | T/inc @ 0.850 f0 | 9.960409e-1 | 9.960407e-1 | 2.0e-07
+plane_wave_vacuum | |R|/inc @ 0.850 f0 | 1.095387e-9 | 1.093229e-9 | 2.0e-03
+plane_wave_vacuum | T/inc @ 0.925 f0 | 9.953118e-1 | 9.953120e-1 | 2.0e-07
+plane_wave_vacuum | |R|/inc @ 0.925 f0 | 3.357002e-9 | 3.356795e-9 | 6.2e-05
+plane_wave_vacuum | T/inc @ 1.000 f0 | 9.945213e-1 | 9.945214e-1 | 1.0e-07
+plane_wave_vacuum | |R|/inc @ 1.000 f0 | 4.368133e-9 | 4.369062e-9 | 2.1e-04
+plane_wave_vacuum | T/inc @ 1.075 f0 | 9.936702e-1 | 9.936704e-1 | 2.0e-07
+plane_wave_vacuum | |R|/inc @ 1.075 f0 | 6.078147e-9 | 6.073166e-9 | 8.2e-04
+plane_wave_vacuum | T/inc @ 1.150 f0 | 9.927578e-1 | 9.927579e-1 | 1.0e-07
+plane_wave_vacuum | |R|/inc @ 1.150 f0 | 1.170116e-8 | 1.171481e-8 | 1.2e-03
+fresnel_normal_n2 | T @ 0.850 f0 | 8.888783e-1 | 8.888779e-1 | 4.5e-07
+fresnel_normal_n2 | T @ 0.925 f0 | 8.889026e-1 | 8.889030e-1 | 4.5e-07
+fresnel_normal_n2 | R @ 1.075 f0 | 1.095020e-1 | 1.095019e-1 | 9.1e-07
+fresnel_normal_n2 | T @ 1.150 f0 | 8.888841e-1 | 8.888840e-1 | 1.1e-07
+pec_pmc_reflection | PEC R @ 0.850 f0 | 9.960281e-1 | 9.960276e-1 | 5.0e-07
+pec_pmc_reflection | PEC R @ 1.000 f0 | 9.945342e-1 | 9.945343e-1 | 1.0e-07
+pec_pmc_reflection | PEC R @ 1.150 f0 | 9.929213e-1 | 9.929215e-1 | 2.0e-07
+pec_pmc_reflection | PMC R @ 0.850 f0 | 9.960654e-1 | 9.960650e-1 | 4.0e-07
+pec_pmc_reflection | PMC R @ 1.000 f0 | 9.944835e-1 | 9.944836e-1 | 1.0e-07
+pec_pmc_reflection | PMC R @ 1.150 f0 | 9.926361e-1 | 9.926370e-1 | 9.1e-07
+dipole_radiation | P/P_analytic @ 1.075 f0 | 1.007402e0 | 1.007401e0 | 9.9e-07
+pml_reflection | max |small - big| / peak | 2.551410e-5 | 2.209717e-5 | 1.3e-01
+absorber_reflection | vacuum: max |absorber - reference| / peak | 4.464378e-3 | 4.463798e-3 | 1.3e-04
+absorber_reflection | dispersive half space: max |absorber - reference| / peak | 4.956892e-3 | 4.956679e-3 | 4.3e-05
+magnetic_loss | matched: R / R(sigma only, 2.9e-2) @ 0.850 f0 | 3.818849e-2 | 3.818848e-2 | 2.6e-07
+magnetic_loss | matched: R / R(sigma only, 2.5e-2) @ 0.925 f0 | 4.423385e-2 | 4.423384e-2 | 2.3e-07
+magnetic_loss | matched: R / R(sigma only, 2.2e-2) @ 1.000 f0 | 5.066139e-2 | 5.066141e-2 | 3.9e-07
+magnetic_loss | matched: R / R(sigma only, 1.9e-2) @ 1.075 f0 | 5.750024e-2 | 5.750026e-2 | 3.5e-07
+magnetic_loss | magnetic only: R @ 0.850 f0 | 1.946720e-2 | 1.946719e-2 | 5.1e-07
+magnetic_loss | magnetic only: R @ 0.925 f0 | 1.675380e-2 | 1.675378e-2 | 1.2e-06
+magnetic_loss | magnetic only: |E| / (eta0 |H|) / analytic | 9.999324e-1 | 9.999323e-1 | 1.0e-07
+lorentz_slab | T @ 0.850 f0 | 5.643800e-1 | 5.643798e-1 | 3.5e-07
+lorentz_slab | T @ 0.925 f0 | 5.675908e-1 | 5.675911e-1 | 5.3e-07
+lorentz_slab | T @ 1.000 f0 | 3.350538e-1 | 3.350540e-1 | 6.0e-07
+lorentz_slab | T @ 1.075 f0 | 1.806075e-1 | 1.806078e-1 | 1.7e-06
+lorentz_slab | T @ 1.150 f0 | 4.556803e-2 | 4.556808e-2 | 1.1e-06
+birefringence | |E| ratio (Ey) | 1.000000e0 | 1.000001e0 | 1.0e-06
+nonuniform_grid | T_graded/T_uniform @ 0.850 f0 | 9.999986e-1 | 9.999983e-1 | 3.0e-07
+nonuniform_grid | |R|/T_uniform @ 0.850 f0 | 8.345445e-7 | 8.346688e-7 | 1.5e-04
+nonuniform_grid | T_graded/T_uniform @ 1.000 f0 | 9.999893e-1 | 9.999892e-1 | 1.0e-07
+nonuniform_grid | |R|/T_uniform @ 1.000 f0 | 1.226240e-5 | 1.226184e-5 | 4.6e-05
+nonuniform_grid | T_graded/T_uniform @ 1.150 f0 | 9.999366e-1 | 9.999370e-1 | 4.0e-07
+nonuniform_grid | |R|/T_uniform @ 1.150 f0 | 6.295587e-5 | 6.295537e-5 | 7.9e-06
+tfsf_leakage | |E_out|/|E_in| @ 0.850 f0 | 6.179115e-8 | 6.185607e-8 | 1.1e-03
+tfsf_leakage | |net flux|/P_face @ 0.850 f0 | 1.183806e-14 | 1.184230e-14 | 3.6e-04
+tfsf_leakage | |E_out|/|E_in| @ 1.000 f0 | 8.648057e-8 | 8.647604e-8 | 5.2e-05
+tfsf_leakage | |net flux|/P_face @ 1.000 f0 | 1.374892e-14 | 1.373996e-14 | 6.5e-04
+tfsf_leakage | |E_out|/|E_in| @ 1.150 f0 | 1.144930e-7 | 1.144283e-7 | 5.7e-04
+tfsf_leakage | |net flux|/P_face @ 1.150 f0 | 1.917868e-14 | 1.917278e-14 | 3.1e-04
+gaussian_beam_tilted | beam centre on the first plane, y (um) | -3.193561e-1 | -3.193562e-1 | 3.1e-07
+gaussian_beam_tilted | power behind the source / P | 9.120298e-4 | 9.120291e-4 | 7.7e-07
+energy_conservation | |net flux|/P_face @ 0.850 f0 | 2.364530e-7 | 2.708492e-7 | 1.5e-01
+energy_conservation | |net flux|/P_face @ 1.000 f0 | 5.013128e-7 | 5.030216e-7 | 3.4e-03
+energy_conservation | |net flux|/P_face @ 1.150 f0 | 6.026311e-7 | 6.342186e-7 | 5.2e-02
+stored_energy | U after the pulse has left / peak, n = 1 | 1.208400e-13 | 7.794105e-14 | 3.6e-01
+stored_energy | U after the pulse has left / peak, n = 2 | 3.084284e-10 | 3.020648e-10 | 2.1e-02
+reciprocity | T_fwd/T_bwd @ 0.850 f0 | 1.000000e0 | 1.000001e0 | 1.0e-06
+reciprocity | T_fwd/T_bwd @ 1.000 f0 | 9.999997e-1 | 1.000000e0 | 3.0e-07
+reciprocity | T_fwd/T_bwd @ 1.150 f0 | 1.000000e0 | 9.999994e-1 | 6.0e-07
+pulsed_vs_cw | |t| CW steady state vs analytic | 8.154340e-1 | 8.154341e-1 | 1.2e-07
+pulsed_vs_cw | |t| CW vs pulsed | 8.154340e-1 | 8.154341e-1 | 1.2e-07
+apodization_leakage | leakage(apodized)/leakage(raw) < 0.2 | 1.333754e-1 | 1.333751e-1 | 2.2e-06
+dipole_far_field | U(45)/U(90) = sin^2(45) | 4.990169e-1 | 4.990170e-1 | 2.0e-07
+dipole_far_field | U(0)/U(90) | 2.825970e-32 | 1.759481e-32 | 3.8e-01
+dipole_far_field | azimuthal variation of U(90) | 4.018095e-4 | 4.015739e-4 | 5.9e-04
+dipole_tilted | x dipole: y faces share | 4.249112e-1 | 4.249113e-1 | 2.4e-07
+dipole_tilted | x dipole: z faces share | 4.249113e-1 | 4.249112e-1 | 2.4e-07
+dipole_tilted | y dipole: x faces share | 4.249112e-1 | 4.249113e-1 | 2.4e-07
+dipole_tilted | y dipole: z faces share | 4.249113e-1 | 4.249112e-1 | 2.4e-07
+dipole_tilted | P_x / P_z @ 0.850 f0 | 1.000000e0 | 9.999999e-1 | 1.0e-07
+dipole_tilted | P_y / P_z @ 0.850 f0 | 1.000000e0 | 9.999999e-1 | 1.0e-07
+dipole_tilted | tilted: P / P_z @ 1.000 f0 | 9.982869e-1 | 9.982870e-1 | 1.0e-07
+dipole_tilted | tilted: x faces / z faces @ 1.000 f0 | 1.000000e0 | 9.999999e-1 | 1.0e-07
+dipole_tilted | tilted: P / P_z @ 1.150 f0 | 9.977401e-1 | 9.977400e-1 | 1.0e-07
+bloch_oblique | T vacuum / (|S|^2 A cos / 2 eta0) | 9.976879e-1 | 9.976878e-1 | 1.0e-07
+bloch_oblique | |R| vacuum (no reflection) | 8.153278e-11 | 7.980170e-11 | 2.1e-02
+bloch_oblique | R_s oblique Fresnel | 5.693247e-2 | 5.693256e-2 | 1.6e-06
+bloch_oblique | T_s oblique Fresnel | 9.430740e-1 | 9.430741e-1 | 1.1e-07
+bloch_oblique_p | 30.0 deg: T vacuum / (|S|^2 A cos / 2 eta0) | 9.976878e-1 | 9.976877e-1 | 1.0e-07
+bloch_oblique_p | 30.0 deg: |R| without the glass | 3.107019e-10 | 3.144334e-10 | 1.2e-02
+bloch_oblique_p | 30.0 deg: R_p Fresnel | 7.758491e-2 | 7.758475e-2 | 2.1e-06
+bloch_oblique_p | 30.0 deg: T_p Fresnel | 9.224114e-1 | 9.224117e-1 | 3.3e-07
+bloch_oblique_p | 63.4 deg: |R| without the glass | 5.897362e-6 | 5.924035e-6 | 4.5e-03
+bloch_oblique_p | 63.4 deg: R_p (Brewster) | -7.512416e-6 | -7.433482e-6 | 1.1e-02
+bloch_oblique_p | 63.4 deg: T_p Fresnel | 9.998040e-1 | 9.997456e-1 | 5.8e-05
+chi2_second_harmonic | |E_gen| / theory @ 1.8 f0 | 1.005719e0 | 1.005694e0 | 2.5e-05
+chi2_second_harmonic | |E_gen| / theory @ 2.0 f0 | 1.007141e0 | 1.007151e0 | 9.9e-06
+chi2_second_harmonic | |E_gen| / theory @ 2.2 f0 | 1.008728e0 | 1.008734e0 | 5.9e-06
+chi2_second_harmonic | generated / fundamental peak | 5.151491e-3 | 5.151252e-3 | 4.6e-05
+chi3_kerr | |E_gen| / theory @ 0.9 f0 | 1.000533e0 | 1.000536e0 | 3.0e-06
+chi3_kerr | |E_gen| / theory @ 1.0 f0 | 1.000727e0 | 1.000713e0 | 1.4e-05
+chi3_kerr | |E_gen| / theory @ 1.1 f0 | 1.000950e0 | 1.000944e0 | 6.0e-06
+chi3_kerr | |E_gen| / theory @ 2.8 f0 | 1.007550e0 | 1.007559e0 | 8.9e-06
+chi3_kerr | |E_gen| / theory @ 3.0 f0 | 1.008643e0 | 1.008698e0 | 5.5e-05
+chi3_kerr | |E_gen| / theory @ 3.2 f0 | 1.009861e0 | 1.009870e0 | 8.9e-06
+chi3_kerr | generated / fundamental peak | 4.028155e-3 | 4.028035e-3 | 3.0e-05
+chi3_raman | f_R = 1: |E_gen| / theory @ 0.9 f0 | 1.001579e0 | 1.001546e0 | 3.3e-05
+chi3_raman | f_R = 1: |E_gen| / theory @ 1.0 f0 | 1.001236e0 | 1.001244e0 | 8.0e-06
+chi3_raman | f_R = 1: |E_gen| / theory @ 1.1 f0 | 1.000912e0 | 1.000953e0 | 4.1e-05
+chi3_raman | f_R = 1: delayed / instantaneous theory @ f0 (must be < 0.5) | 9.235155e-2 | 9.235153e-2 | 2.2e-07
+chi3_raman | f_R = 0.5: |E_gen| / theory @ 0.9 f0 | 1.000633e0 | 1.000606e0 | 2.7e-05
+chi3_raman | f_R = 0.5: |E_gen| / theory @ 1.0 f0 | 1.000811e0 | 1.000764e0 | 4.7e-05
+chi3_raman | f_R = 0.5: |E_gen| / theory @ 1.1 f0 | 1.000977e0 | 1.000989e0 | 1.2e-05
+chi3_raman | f_R = 0.5: |E_gen| / theory @ 3.0 f0 | 1.008792e0 | 1.008826e0 | 3.4e-05
+chi3_raman | 2-D, f_R = 1: |E_gen| / theory @ 0.9 f0 | 1.001334e0 | 1.001431e0 | 9.7e-05
+chi3_raman | 2-D, f_R = 1: |E_gen| / theory @ 1.0 f0 | 1.001444e0 | 1.001425e0 | 1.9e-05
+chi3_raman | 2-D, f_R = 1: |E_gen| / theory @ 1.1 f0 | 1.001223e0 | 1.001192e0 | 3.1e-05
+chi3_raman | SRS: ln(|E_s| with pump / without) vs g L / 2 | 9.910286e-3 | 9.908659e-3 | 1.6e-04
+lossy_offdiagonal_tensor | prop x: Im n_e (lossy rotated) | 5.568236e-2 | 5.568232e-2 | 7.2e-07
+lossy_offdiagonal_tensor | prop x: Im n_o (lossy rotated) | 1.669998e-2 | 1.669999e-2 | 6.0e-07
+lossy_offdiagonal_tensor | prop z: Im n_e (lossy rotated) | 5.568233e-2 | 5.568239e-2 | 1.1e-06
+lossy_offdiagonal_tensor | prop z: |E_o| / |E_e| vs complex Fresnel t_o / t_e (at a) | 1.330180e0 | 1.330179e0 | 7.5e-07
+oriented_dispersion | oriented along x vs per-axis pole: |dE|/|E| | 7.018354e-7 | 6.702369e-7 | 4.5e-02
+oriented_dispersion | rotated dispersive crystal: |E_across| / |E_along| vs Fresnel | 1.159988e0 | 1.159987e0 | 8.6e-07
+oriented_dispersion | monoclinic pair: late-time max |E| / peak (stable) | 1.449773e-3 | 1.449757e-3 | 1.1e-05
+gyrotropic_faraday | Lorentz, bias z: rotation over 0.80 um @ 0.9 f0 | 2.287702e-1 | 2.287695e-1 | 3.1e-06
+gyrotropic_faraday | Lorentz, bias z: rotation over 0.80 um @ 1.0 f0 | 3.660322e-1 | 3.660317e-1 | 1.4e-06
+gyrotropic_faraday | Lorentz, bias z: rotation over 0.80 um @ 1.1 f0 | 6.211784e-1 | 6.211787e-1 | 4.8e-07
+gyrotropic_faraday | Lorentz, bias z, backwards: rotation over 0.80 um @ 0.9 f0 | 2.288339e-1 | 2.288345e-1 | 2.6e-06
+gyrotropic_faraday | Lorentz, bias z, backwards: Re n_+ @ 1.0 f0 | 1.951176e0 | 1.951175e0 | 5.1e-07
+gyrotropic_faraday | Lorentz, bias z, backwards: rotation over 0.80 um @ 1.0 f0 | 3.660829e-1 | 3.660833e-1 | 1.1e-06
+gyrotropic_faraday | Lorentz, bias z, backwards: rotation over 0.80 um @ 1.1 f0 | 6.213674e-1 | 6.213667e-1 | 1.1e-06
+gyrotropic_faraday | non-reciprocal: rotation backwards / forwards (lab frame) @ 0.9 f0 | 1.000279e0 | 1.000284e0 | 5.0e-06
+gyrotropic_faraday | non-reciprocal: rotation backwards / forwards (lab frame) @ 1.0 f0 | 1.000138e0 | 1.000141e0 | 3.0e-06
+gyrotropic_faraday | non-reciprocal: rotation backwards / forwards (lab frame) @ 1.1 f0 | 1.000304e0 | 1.000303e0 | 1.0e-06
+gyrotropic_faraday | Drude, bias x: Re n_- @ 0.9 f0 | 8.767732e-1 | 8.767734e-1 | 2.3e-07
+gyrotropic_faraday | Drude, bias x: rotation over 0.80 um @ 0.9 f0 | 3.259305e-1 | 3.259308e-1 | 9.2e-07
+gyrotropic_faraday | Drude, bias x: Re n_- @ 1.0 f0 | 8.989684e-1 | 8.989683e-1 | 1.1e-07
+gyrotropic_faraday | Drude, bias x: rotation over 0.80 um @ 1.0 f0 | 2.437878e-1 | 2.437876e-1 | 8.2e-07
+gyrotropic_faraday | Drude, bias x: Re n_+ @ 1.1 f0 | 8.463176e-1 | 8.463175e-1 | 1.2e-07
+gyrotropic_faraday | Drude, bias x: Re n_- @ 1.1 f0 | 9.155367e-1 | 9.155368e-1 | 1.1e-07
+gyrotropic_faraday | Drude, bias x: rotation over 0.80 um @ 1.1 f0 | 1.913632e-1 | 1.913638e-1 | 3.1e-06
+gyrotropic_faraday | 2-D, Lorentz, bias z: rotation over 0.80 um @ 0.9 f0 | 2.287342e-1 | 2.287334e-1 | 3.5e-06
+gyrotropic_faraday | 2-D, Lorentz, bias z: Re n_+ @ 1.0 f0 | 1.951098e0 | 1.951099e0 | 5.1e-07
+gyrotropic_faraday | 2-D, Lorentz, bias z: rotation over 0.80 um @ 1.0 f0 | 3.659460e-1 | 3.659448e-1 | 3.3e-06
+gyrotropic_faraday | 2-D, Lorentz, bias z: rotation over 0.80 um @ 1.1 f0 | 6.209714e-1 | 6.209712e-1 | 3.2e-07
+gyrotropic_faraday | plasma column, 600 fs: late-time max |E| / peak (stable) | 5.273542e-7 | 5.250540e-7 | 4.4e-03
+director_field | TN 90 deg: |E_x| / |E_inc| @ 0.8 f0 | 9.208215e-2 | 9.208211e-2 | 4.3e-07
+director_field | TN 90 deg: |E_y| / |E_inc| @ 0.8 f0 | 9.954984e-1 | 9.954983e-1 | 1.0e-07
+director_field | TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 0.8 f0 | 2.941470e-3 | 2.941969e-3 | 1.7e-04
+director_field | TN 90 deg: |E_x| / |E_inc| @ 0.9 f0 | 4.704436e-2 | 4.704437e-2 | 2.1e-07
+director_field | TN 90 deg: |E_y| / |E_inc| @ 0.9 f0 | 9.986382e-1 | 9.986379e-1 | 3.0e-07
+director_field | TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 0.9 f0 | 4.468835e-3 | 4.469370e-3 | 1.2e-04
+director_field | TN 90 deg: |E_y| / |E_inc| @ 1.0 f0 | 9.861634e-1 | 9.861636e-1 | 2.0e-07
+director_field | TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 1.0 f0 | 6.031766e-3 | 6.031680e-3 | 1.4e-05
+director_field | TN 90 deg: |E_x| / |E_inc| @ 1.1 f0 | 2.539413e-1 | 2.539414e-1 | 3.9e-07
+director_field | TN 90 deg: |E_y| / |E_inc| @ 1.1 f0 | 9.669573e-1 | 9.669577e-1 | 4.1e-07
+director_field | TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 1.1 f0 | 8.280954e-3 | 8.280775e-3 | 2.2e-05
+director_field | TN 90 deg: |E_y| / |E_inc| @ 1.2 f0 | 9.495787e-1 | 9.495783e-1 | 4.2e-07
+director_field | TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 1.2 f0 | 1.108350e-2 | 1.108321e-2 | 2.6e-05
+director_field | TN 90 deg: ellipse azimuth (deg) vs Jones 77.80 @ 1.2 f0 | 7.787529e1 | 7.787528e1 | 1.3e-07
+director_field | 2-D, TN 90 deg: |E_x| / |E_inc| @ 0.8 f0 | 9.211645e-2 | 9.211648e-2 | 3.3e-07
+director_field | 2-D, TN 90 deg: |E_y| / |E_inc| @ 0.8 f0 | 9.954943e-1 | 9.954948e-1 | 5.0e-07
+director_field | 2-D, TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 0.8 f0 | 2.886457e-3 | 2.886673e-3 | 7.5e-05
+director_field | 2-D, TN 90 deg: |E_x| / |E_inc| @ 0.9 f0 | 4.700162e-2 | 4.700164e-2 | 4.3e-07
+director_field | 2-D, TN 90 deg: |E_y| / |E_inc| @ 0.9 f0 | 9.986414e-1 | 9.986417e-1 | 3.0e-07
+director_field | 2-D, TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 0.9 f0 | 4.389340e-3 | 4.389592e-3 | 5.7e-05
+director_field | 2-D, TN 90 deg: |E_y| / |E_inc| @ 1.0 f0 | 9.861714e-1 | 9.861711e-1 | 3.0e-07
+director_field | 2-D, TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 1.0 f0 | 5.910410e-3 | 5.910501e-3 | 1.5e-05
+director_field | 2-D, TN 90 deg: |E_x| / |E_inc| @ 1.1 f0 | 2.538962e-1 | 2.538961e-1 | 3.9e-07
+director_field | 2-D, TN 90 deg: |E_y| / |E_inc| @ 1.1 f0 | 9.669692e-1 | 9.669693e-1 | 1.0e-07
+director_field | 2-D, TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 1.1 f0 | 8.105791e-3 | 8.105729e-3 | 7.6e-06
+director_field | 2-D, TN 90 deg: |E_y| / |E_inc| @ 1.2 f0 | 9.495906e-1 | 9.495903e-1 | 3.2e-07
+director_field | 2-D, TN 90 deg: arg(E_y / E_x) - Jones (rad) @ 1.2 f0 | 1.084248e-2 | 1.084244e-2 | 3.7e-06
+director_field | 2-D, TN 90 deg: ellipse azimuth (deg) vs Jones 77.80 @ 1.2 f0 | 7.787352e1 | 7.787351e1 | 1.3e-07
+gain_four_level | small-signal gain: T @ 0.925 f0 (T = 0.958) | 9.594117e-1 | 9.594119e-1 | 2.1e-07
+gain_four_level | small-signal gain: T @ 1.075 f0 (T = 0.961) | 9.628230e-1 | 9.628220e-1 | 1.0e-06
+gain_four_level | small-signal gain: T @ 1.150 f0 (T = 1.041) | 1.043069e0 | 1.043068e0 | 9.6e-07
+gain_four_level | 2-D, small-signal gain: T @ 0.925 f0 (T = 0.958) | 9.592471e-1 | 9.592464e-1 | 7.3e-07
+gain_four_level | 2-D, small-signal gain: T @ 1.000 f0 (T = 1.589) | 1.588197e0 | 1.588199e0 | 1.3e-06
+gain_four_level | 2-D, small-signal gain: T @ 1.075 f0 (T = 0.962) | 9.630352e-1 | 9.630358e-1 | 6.2e-07
+gain_four_level | saturation: ln|E_out/E_in| at |A|^2 = 0.01 I_sat (N2 - N1 = 0.990 of small signal) | 9.533879e-2 | 9.533846e-2 | 3.5e-06
+gain_four_level | saturation: ln|E_out/E_in| at |A|^2 = 1 I_sat (N2 - N1 = 0.490 of small signal) | 4.616341e-2 | 4.616361e-2 | 4.3e-06
+gain_four_level | saturation: ln|E_out/E_in| at |A|^2 = 3 I_sat (N2 - N1 = 0.243 of small signal) | 2.300896e-2 | 2.300859e-2 | 1.6e-05
+gain_four_level | energy: atoms conserved (sum of levels / initial - 1) | 1.121325e-13 | 1.119105e-13 | 2.0e-03
+dispersive_background_sources | TFSF in Lorentz background: |E_scat| / |E_inc| @ 0.850 f0 | 8.413786e-6 | 8.423619e-6 | 1.2e-03
+dispersive_background_sources | TFSF in Lorentz background: |E_scat| / |E_inc| @ 1.000 f0 | 1.545445e-5 | 1.545252e-5 | 1.2e-04
+dispersive_background_sources | TFSF in Lorentz background: |E_scat| / |E_inc| @ 1.150 f0 | 3.330615e-5 | 3.331670e-5 | 3.2e-04
+dispersive_background_sources | source in Lorentz medium: |P_back| / P_fwd @ 0.850 f0 | 3.510714e-6 | 3.508282e-6 | 6.9e-04
+dispersive_background_sources | source in Lorentz medium: |E|/(eta0|H|) vs 1/|n(w)| @ 0.850 f0 | 5.180405e-1 | 5.180413e-1 | 1.5e-06
+dispersive_background_sources | source in Lorentz medium: |P_back| / P_fwd @ 1.000 f0 | 1.490226e-7 | 1.488930e-7 | 8.7e-04
+dispersive_background_sources | source in Lorentz medium: |E|/(eta0|H|) vs 1/|n(w)| @ 1.000 f0 | 4.976447e-1 | 4.976443e-1 | 8.0e-07
+dispersive_background_sources | source in Lorentz medium: |P_back| / P_fwd @ 1.150 f0 | 6.672764e-9 | 6.688865e-9 | 2.4e-03
+dispersive_background_sources | source in Lorentz medium: |E|/(eta0|H|) vs 1/|n(w)| @ 1.150 f0 | 4.619122e-1 | 4.619121e-1 | 2.2e-07
+plane_wave_impedance | n=1: |E| / (eta0 |H|) vs 1/n | 9.999700e-1 | 9.999699e-1 | 1.0e-07
+plane_wave_impedance | n=2: |E| / (eta0 |H|) vs 1/n | 4.999696e-1 | 4.999699e-1 | 6.0e-07
+mixed_boundaries | PEC-y/PMC-z channel: T/inc @ 0.850 f0 | 9.960409e-1 | 9.960407e-1 | 2.0e-07
+mixed_boundaries | PEC-y/PMC-z channel: T/inc @ 1.000 f0 | 9.945213e-1 | 9.945214e-1 | 1.0e-07
+mixed_boundaries | PEC-y/PMC-z channel: T/inc @ 1.150 f0 | 9.927578e-1 | 9.927581e-1 | 3.0e-07
+mixed_boundaries | PEC-y/PMC-z channel: |E| / (eta0 |H|) | 9.999700e-1 | 9.999699e-1 | 1.0e-07
+mixed_boundaries | PMC wall: |E| one cell from the wall / max (antinode) | 9.999495e-1 | 9.999496e-1 | 1.0e-07
+drude_reflection | R / R_Fresnel @ 0.850 f0 | 9.745746e-1 | 9.745740e-1 | 6.2e-07
+drude_reflection | R / R_Fresnel @ 1.000 f0 | 9.742601e-1 | 9.742604e-1 | 3.1e-07
+drude_reflection | R / R_Fresnel @ 1.150 f0 | 9.737936e-1 | 9.737937e-1 | 1.0e-07
+hyperbolic_drude | Ex: R / R_Fresnel @ 0.850 f0 | 9.186928e-1 | 9.186940e-1 | 1.3e-06
+hyperbolic_drude | Ex: T / T_Fresnel @ 0.850 f0 | 4.369664e-2 | 4.369681e-2 | 3.9e-06
+hyperbolic_drude | Ex: R / R_Fresnel @ 1.000 f0 | 8.978433e-1 | 8.978437e-1 | 4.5e-07
+hyperbolic_drude | Ex: T / T_Fresnel @ 1.000 f0 | 6.345097e-2 | 6.345120e-2 | 3.6e-06
+hyperbolic_drude | Ex: R / R_Fresnel @ 1.150 f0 | 8.713160e-1 | 8.713180e-1 | 2.3e-06
+hyperbolic_drude | Ex: T / T_Fresnel @ 1.150 f0 | 8.862938e-2 | 8.862976e-2 | 4.3e-06
+hyperbolic_drude | Ey: R / R_Fresnel @ 0.850 f0 | 3.580831e-2 | 3.580838e-2 | 2.0e-06
+hyperbolic_drude | Ey: T / T_Fresnel @ 0.850 f0 | 9.640988e-1 | 9.640975e-1 | 1.3e-06
+hyperbolic_drude | Ey: R / R_Fresnel @ 1.000 f0 | 4.751678e-2 | 4.751669e-2 | 1.9e-06
+hyperbolic_drude | Ey: T / T_Fresnel @ 1.000 f0 | 9.523626e-1 | 9.523629e-1 | 3.2e-07
+hyperbolic_drude | Ey: R / R_Fresnel @ 1.150 f0 | 5.988620e-2 | 5.988627e-2 | 1.2e-06
+hyperbolic_drude | Ey: T / T_Fresnel @ 1.150 f0 | 9.399496e-1 | 9.399488e-1 | 8.5e-07
+anisotropic_cells | plane wave T/inc @ 0.850 f0 | 9.960413e-1 | 9.960410e-1 | 3.0e-07
+anisotropic_cells | plane wave T/inc @ 1.000 f0 | 9.945218e-1 | 9.945220e-1 | 2.0e-07
+anisotropic_cells | plane wave T/inc @ 1.150 f0 | 9.927572e-1 | 9.927574e-1 | 2.0e-07
+anisotropic_cells | TFSF |E_out|/|E_in| @ 0.850 f0 | 3.237576e-8 | 3.236596e-8 | 3.0e-04
+anisotropic_cells | TFSF |E_out|/|E_in| @ 1.000 f0 | 3.586676e-8 | 3.589664e-8 | 8.3e-04
+anisotropic_cells | TFSF |E_out|/|E_in| @ 1.150 f0 | 3.566064e-8 | 3.568476e-8 | 6.8e-04
+phasor_recording | |DFT stride 4 - stride 1| / |DFT| @ 0.850 f0 | 5.469945e-7 | 6.541831e-7 | 2.0e-01
+phasor_recording | |DFT - offline DFT of probe| / |DFT| @ 0.850 f0 | 5.267885e-7 | 7.141782e-7 | 3.6e-01
+phasor_recording | phasor flux / (0.5 |E||H| A / eta0) @ 0.850 f0 | 9.960339e-1 | 9.960340e-1 | 1.0e-07
+phasor_recording | |DFT stride 4 - stride 1| / |DFT| @ 1.000 f0 | 2.700541e-7 | 3.202448e-7 | 1.9e-01
+phasor_recording | |DFT - offline DFT of probe| / |DFT| @ 1.000 f0 | 2.754427e-7 | 1.747533e-7 | 3.7e-01
+phasor_recording | phasor flux / (0.5 |E||H| A / eta0) @ 1.000 f0 | 9.945096e-1 | 9.945095e-1 | 1.0e-07
+phasor_recording | |DFT stride 4 - stride 1| / |DFT| @ 1.150 f0 | 1.155444e-7 | 3.248444e-7 | 1.8e+00
+phasor_recording | |DFT - offline DFT of probe| / |DFT| @ 1.150 f0 | 2.585288e-7 | 2.934349e-7 | 1.4e-01
+phasor_recording | phasor flux / (0.5 |E||H| A / eta0) @ 1.150 f0 | 9.927316e-1 | 9.927315e-1 | 1.0e-07
+index_grid | ramp->eps4 T @ 0.850 f0 | 9.946815e-1 | 9.946805e-1 | 1.0e-06
+index_grid | ramp->eps4 R @ 0.850 f0 | 4.326985e-3 | 4.326995e-3 | 2.3e-06
+index_grid | ramp->eps4 T @ 0.925 f0 | 9.962568e-1 | 9.962564e-1 | 4.0e-07
+index_grid | ramp->eps4 R @ 0.925 f0 | 2.572167e-3 | 2.572147e-3 | 7.8e-06
+index_grid | ramp->eps4 R @ 1.000 f0 | 2.484665e-3 | 2.484649e-3 | 6.4e-06
+index_grid | ramp->eps4 T @ 1.075 f0 | 9.952714e-1 | 9.952717e-1 | 3.0e-07
+index_grid | ramp->eps4 R @ 1.075 f0 | 3.142649e-3 | 3.142635e-3 | 4.5e-06
+index_grid | ramp->eps4 T @ 1.150 f0 | 9.953868e-1 | 9.953882e-1 | 1.4e-06
+index_grid | ramp->eps4 R @ 1.150 f0 | 2.801396e-3 | 2.801407e-3 | 3.9e-06
+index_grid | free ramp T @ 0.850 f0 | 8.472331e-1 | 8.472340e-1 | 1.1e-06
+index_grid | free ramp T @ 0.925 f0 | 8.738067e-1 | 8.738064e-1 | 3.4e-07
+index_grid | free ramp T @ 1.000 f0 | 9.135258e-1 | 9.135266e-1 | 8.8e-07
+index_grid | free ramp R @ 1.000 f0 | 8.510171e-2 | 8.510175e-2 | 4.7e-07
+index_grid | free ramp T @ 1.075 f0 | 8.957992e-1 | 8.957996e-1 | 4.5e-07
+index_grid | free ramp R @ 1.075 f0 | 1.026173e-1 | 1.026174e-1 | 9.7e-07
+index_grid | free ramp T @ 1.150 f0 | 8.586207e-1 | 8.586212e-1 | 5.8e-07
+two_d_matches_one_cell | x-invariant, CPML, TE | 3.399359e-7 | 2.266240e-7 | 3.3e-01
+two_d_matches_one_cell | x-invariant, periodic along the outer in-plane axis | 1.160802e-7 | 1.547736e-7 | 3.3e-01
+two_d_matches_one_cell | x-invariant, periodic along the inner in-plane axis | 1.168098e-7 | 2.336196e-7 | 1.0e+00
+two_d_matches_one_cell | x-invariant, Bloch along the inner in-plane axis | 8.742979e-8 | 8.742978e-8 | 1.1e-07
+two_d_matches_one_cell | x-invariant, plane wave (TM) | 3.213358e-7 | 2.570687e-7 | 2.0e-01
+two_d_matches_one_cell | x-invariant, column one cell wide | 1.801402e-7 | 2.702103e-7 | 5.0e-01
+two_d_matches_one_cell | x-invariant, chi2 / chi3 medium | 1.302707e-7 | 1.628383e-7 | 2.5e-01
+two_d_matches_one_cell | y-invariant, CPML, both sets | 3.301534e-7 | 1.650767e-7 | 5.0e-01
+two_d_matches_one_cell | y-invariant, CPML, TE | 1.805577e-7 | 2.407435e-7 | 3.3e-01
+two_d_matches_one_cell | y-invariant, CPML, TM | 3.301534e-7 | 1.650767e-7 | 5.0e-01
+two_d_matches_one_cell | y-invariant, PEC / PMC / CPML | 1.564508e-7 | 1.043005e-7 | 3.3e-01
+two_d_matches_one_cell | y-invariant, periodic along the outer in-plane axis | 3.296423e-7 | 3.296422e-7 | 3.0e-07
+two_d_matches_one_cell | y-invariant, periodic along the inner in-plane axis | 1.813809e-7 | 1.209206e-7 | 3.3e-01
+two_d_matches_one_cell | y-invariant, oblique plane wave (TM, s-polarised) | 1.906754e-7 | 1.906755e-7 | 5.2e-07
+two_d_matches_one_cell | y-invariant, column one cell wide | 1.801376e-7 | 2.702064e-7 | 5.0e-01
+two_d_matches_one_cell | y-invariant, chi2 / chi3 medium | 5.518896e-8 | 1.204123e-7 | 1.2e+00
+two_d_matches_one_cell | z-invariant, CPML, both sets | 1.497791e-7 | 2.246686e-7 | 5.0e-01
+two_d_matches_one_cell | z-invariant, CPML, TE | 3.294310e-7 | 3.294311e-7 | 3.0e-07
+two_d_matches_one_cell | z-invariant, CPML, TM | 1.497791e-7 | 2.246686e-7 | 5.0e-01
+two_d_matches_one_cell | z-invariant, periodic along the outer in-plane axis | 1.497764e-7 | 2.246646e-7 | 5.0e-01
+two_d_matches_one_cell | z-invariant, periodic along the inner in-plane axis | 1.722794e-7 | 8.613969e-8 | 5.0e-01
+two_d_matches_one_cell | z-invariant, Bloch along the inner in-plane axis | 9.742999e-8 | 8.525123e-8 | 1.3e-01
+two_d_matches_one_cell | z-invariant, plane wave (TM) | 3.216458e-7 | 2.573167e-7 | 2.0e-01
+two_d_matches_one_cell | z-invariant, column one cell wide | 1.801376e-7 | 2.702064e-7 | 5.0e-01
+two_d_fresnel_oblique | TE 30.0 deg: |R| without the glass | 2.135790e-9 | 2.144198e-9 | 3.9e-03
+two_d_fresnel_oblique | TE 30.0 deg: R | 2.463497e-2 | 2.463503e-2 | 2.4e-06
+two_d_fresnel_oblique | TE 56.3 deg: |R| without the glass | 2.389871e-8 | 2.578880e-8 | 7.9e-02
+two_d_fresnel_oblique | TE 56.3 deg: R (Brewster) | 3.002057e-6 | 3.004143e-6 | 6.9e-04
+two_d_fresnel_oblique | TE 56.3 deg: T | 1.000191e0 | 1.000195e0 | 4.0e-06
+two_d_fresnel_oblique | TM 30.0 deg: |R| without the glass | 1.373091e-9 | 1.366854e-9 | 4.5e-03
+two_d_fresnel_oblique | TM 30.0 deg: R | 5.694887e-2 | 5.694894e-2 | 1.2e-06
+two_d_fresnel_oblique | TM 30.0 deg: T | 9.430659e-1 | 9.430658e-1 | 1.1e-07
+two_d_fresnel_oblique | TM 56.3 deg: |R| without the glass | 8.915556e-8 | 8.773570e-8 | 1.6e-02
+two_d_fresnel_oblique | TM 56.3 deg: R | 1.465025e-1 | 1.465012e-1 | 8.9e-06
+two_d_fresnel_oblique | TM 56.3 deg: T | 8.536317e-1 | 8.536282e-1 | 4.1e-06
+two_d_mie_cylinder | TM Q_sca / Mie @ 1.000 f0 (Q = 5.078) | 9.972163e-1 | 9.972162e-1 | 1.0e-07
+two_d_cpml | TE max |small - big| / peak | 1.369548e-5 | 1.408735e-5 | 2.9e-02
+two_d_cpml | TM max |small - big| / peak | 1.343601e-5 | 1.340918e-5 | 2.0e-03
+two_d_grating | TE T order -2 | 1.301911e-2 | 1.301910e-2 | 7.7e-07
+two_d_grating | TE R order -1 | 2.072382e-4 | 2.072376e-4 | 2.9e-06
+two_d_grating | TE R order +0 | 2.347816e-2 | 2.347814e-2 | 8.5e-07
+two_d_grating | TE T order +0 | 6.132850e-1 | 6.132852e-1 | 3.3e-07
+two_d_grating | TE R order +1 | 2.269387e-3 | 2.269450e-3 | 2.8e-05
+two_d_grating | TE T order +1 | 1.954814e-1 | 1.954811e-1 | 1.5e-06
+two_d_grating | TM T order -2 | 3.220482e-2 | 3.220497e-2 | 4.7e-06
+two_d_grating | TM R order -1 | 5.182482e-3 | 5.182464e-3 | 3.5e-06
+two_d_grating | TM T order +0 | 5.011875e-1 | 5.011877e-1 | 4.0e-07
+two_d_grating | TM R order +1 | 4.516341e-3 | 4.516048e-3 | 6.5e-05
+two_d_grating | TM T order +1 | 2.253601e-1 | 2.253598e-1 | 1.3e-06
+two_d_grating | TM sum of the orders (lossless) | 9.999956e-1 | 9.999953e-1 | 3.0e-07
+two_d_gaussian_beam | TE P / P_analytic @ 0.850 f0 | 9.912525e-1 | 9.912526e-1 | 1.0e-07
+two_d_gaussian_beam | TE P / P_analytic @ 1.150 f0 | 9.839029e-1 | 9.839028e-1 | 1.0e-07
+two_d_gaussian_beam | TE focused beam power / analytic | 9.877550e-1 | 9.877549e-1 | 1.0e-07
+two_d_gaussian_beam | TM focused beam power / analytic | 9.877547e-1 | 9.877548e-1 | 1.0e-07
+fixed_angle_slab | 30 deg s: max |R - R_Airy| over band | 3.606222e-3 | 3.606165e-3 | 1.6e-05
+fixed_angle_slab | 30 deg s: max |T - T_Airy| over band | 3.602167e-3 | 3.601699e-3 | 1.3e-04
+fixed_angle_slab | 30 deg s: max |R + T - 1| | 1.500715e-5 | 1.570677e-5 | 4.7e-02
+fixed_angle_slab | 30 deg s: vacuum T / (|S|^2 cos / 2 eta0) - 1 | 3.903562e-3 | 3.903113e-3 | 1.2e-04
+fixed_angle_slab | 30 deg s: vacuum |R| (backward leakage) | 1.092859e-9 | 1.108265e-9 | 1.4e-02
+fixed_angle_slab | 30 deg s: Bloch runs at 0.7, 1, 1.3 f0: max |R - R_Airy| | 3.566979e-3 | 3.566981e-3 | 5.6e-07
+fixed_angle_slab | 30 deg p: max |R - R_Airy| over band | 2.220717e-3 | 2.220691e-3 | 1.2e-05
+fixed_angle_slab | 30 deg p: max |T - T_Airy| over band | 2.228611e-3 | 2.228551e-3 | 2.7e-05
+fixed_angle_slab | 30 deg p: max |R + T - 1| | 2.226251e-5 | 2.235252e-5 | 4.0e-03
+fixed_angle_slab | 30 deg p: vacuum T / (|S|^2 cos / 2 eta0) - 1 | 3.903644e-3 | 3.903780e-3 | 3.5e-05
+fixed_angle_slab | 30 deg p: vacuum |R| (backward leakage) | 1.100766e-9 | 1.096939e-9 | 3.5e-03
+fixed_angle_slab | 60 deg s: max |R - R_Airy| over band | 9.302685e-3 | 9.303736e-3 | 1.1e-04
+fixed_angle_slab | 60 deg s: max |T - T_Airy| over band | 9.343459e-3 | 9.343953e-3 | 5.3e-05
+fixed_angle_slab | 60 deg s: max |R + T - 1| | 1.870488e-4 | 1.903122e-4 | 1.7e-02
+fixed_angle_slab | 60 deg s: vacuum T / (|S|^2 cos / 2 eta0) - 1 | 1.312916e-3 | 1.313048e-3 | 1.0e-04
+fixed_angle_slab | 60 deg s: vacuum |R| (backward leakage) | 8.291672e-11 | 6.402687e-11 | 2.3e-01
+fixed_angle_slab | 60 deg s: Bloch runs at 0.7, 1, 1.3 f0: max |R - R_Airy| | 7.341979e-3 | 7.342191e-3 | 2.9e-05
+fixed_angle_slab | 60 deg p: max |R - R_Airy| over band | 7.084258e-4 | 7.084466e-4 | 2.9e-05
+fixed_angle_slab | 60 deg p: max |T - T_Airy| over band | 7.070013e-4 | 7.078790e-4 | 1.2e-03
+fixed_angle_slab | 60 deg p: max |R + T - 1| | 2.754802e-6 | 3.219799e-6 | 1.7e-01
+fixed_angle_slab | 60 deg p: vacuum T / (|S|^2 cos / 2 eta0) - 1 | 1.313540e-3 | 1.315025e-3 | 1.1e-03
+fixed_angle_slab | 60 deg p: vacuum |R| (backward leakage) | 6.162622e-11 | 4.968337e-11 | 1.9e-01
+fixed_angle_brewster | max |R| over +-30 % at Brewster's angle (63.4 deg) | 6.311820e-5 | 6.313589e-5 | 2.8e-04
+fixed_angle_brewster | max |T - 1| over +-30 % | 5.642844e-5 | 5.911773e-5 | 4.8e-02
+fixed_angle_dispersive | Lorentz s: max |R - R_Airy| over band | 7.167510e-3 | 7.167885e-3 | 5.2e-05
+fixed_angle_dispersive | Lorentz s: max |T - T_Airy| over band | 5.441465e-3 | 5.441185e-3 | 5.1e-05
+fixed_angle_dispersive | Lorentz p: max |R - R_Airy| over band | 6.019856e-3 | 6.019722e-3 | 2.2e-05
+fixed_angle_dispersive | Lorentz p: max |T - T_Airy| over band | 6.997369e-3 | 6.998800e-3 | 2.0e-04
+fixed_angle_dispersive | Drude s: max |R - R_Airy| over band | 8.525207e-4 | 8.510068e-4 | 1.8e-03
+fixed_angle_dispersive | Drude s: max |T - T_Airy| over band | 8.967935e-4 | 8.965049e-4 | 3.2e-04
+fixed_angle_dispersive | Drude p: max |R - R_Airy| over band | 9.780732e-4 | 9.763719e-4 | 1.7e-03
+fixed_angle_dispersive | Drude p: max |T - T_Airy| over band | 1.044917e-3 | 1.045363e-3 | 4.3e-04
+fixed_angle_grating | s 0.80 f0 T order -2 (-70 deg): fixed angle vs Bloch | 3.931849e-3 | 3.931878e-3 | 7.4e-06
+fixed_angle_grating | s 0.80 f0 R order -1 (-35 deg): fixed angle vs Bloch | 6.897733e-3 | 6.897806e-3 | 1.1e-05
+fixed_angle_grating | s 0.80 f0 T order -1 (-23 deg): fixed angle vs Bloch | 1.005625e-1 | 1.005627e-1 | 2.0e-06
+fixed_angle_grating | s 0.80 f0 R order +0 (+15 deg): fixed angle vs Bloch | 3.683127e-3 | 3.683125e-3 | 5.4e-07
+fixed_angle_grating | s 0.80 f0 T order +0 (+10 deg): fixed angle vs Bloch | 4.802167e-1 | 4.802168e-1 | 2.1e-07
+fixed_angle_grating | s 0.80 f0 T order +1 (+47 deg): fixed angle vs Bloch | 4.046919e-1 | 4.046917e-1 | 4.9e-07
+fixed_angle_grating | s 0.80 f0: sum of orders, fixed angle | 9.999838e-1 | 9.999840e-1 | 2.0e-07
+fixed_angle_grating | s 0.80 f0: sum of orders, Bloch | 9.999990e-1 | 9.999993e-1 | 3.0e-07
+fixed_angle_grating | s 0.95 f0 R order -1 (-26 deg): fixed angle vs Bloch | 3.650121e-3 | 3.650110e-3 | 3.0e-06
+fixed_angle_grating | s 0.95 f0 T order -1 (-17 deg): fixed angle vs Bloch | 1.553588e-1 | 1.553586e-1 | 1.3e-06
+fixed_angle_grating | s 0.95 f0 R order +0 (+15 deg): fixed angle vs Bloch | 1.789056e-2 | 1.789057e-2 | 5.6e-07
+fixed_angle_grating | s 0.95 f0 T order +0 (+10 deg): fixed angle vs Bloch | 5.487629e-1 | 5.487634e-1 | 9.1e-07
+fixed_angle_grating | s 0.95 f0 R order +1 (+74 deg): fixed angle vs Bloch | 1.234118e-2 | 1.234123e-2 | 4.1e-06
+fixed_angle_grating | s 0.95 f0 T order +1 (+40 deg): fixed angle vs Bloch | 2.327399e-1 | 2.327391e-1 | 3.4e-06
+fixed_angle_grating | s 0.95 f0: sum of orders, Bloch | 1.000020e0 | 1.000021e0 | 1.0e-06
+fixed_angle_grating | s 1.10 f0 R order -2 (-72 deg): fixed angle vs Bloch | 3.851062e-3 | 3.851086e-3 | 6.2e-06
+fixed_angle_grating | s 1.10 f0 T order -2 (-39 deg): fixed angle vs Bloch | 1.767089e-2 | 1.767091e-2 | 1.1e-06
+fixed_angle_grating | s 1.10 f0 R order -1 (-20 deg): fixed angle vs Bloch | 7.121956e-4 | 7.121917e-4 | 5.5e-06
+fixed_angle_grating | s 1.10 f0 T order -1 (-13 deg): fixed angle vs Bloch | 2.323252e-1 | 2.323257e-1 | 2.2e-06
+fixed_angle_grating | s 1.10 f0 R order +0 (+15 deg): fixed angle vs Bloch | 2.765523e-2 | 2.765525e-2 | 7.2e-07
+fixed_angle_grating | s 1.10 f0 T order +0 (+10 deg): fixed angle vs Bloch | 4.538387e-1 | 4.538386e-1 | 2.2e-07
+fixed_angle_grating | s 1.10 f0 R order +1 (+60 deg): fixed angle vs Bloch | 1.108431e-4 | 1.108471e-4 | 3.6e-05
+fixed_angle_grating | s 1.10 f0 T order +1 (+35 deg): fixed angle vs Bloch | 2.562598e-1 | 2.562600e-1 | 7.8e-07
+fixed_angle_grating | s 1.10 f0 T order +2 (+79 deg): fixed angle vs Bloch | 7.573061e-3 | 7.572936e-3 | 1.7e-05
+fixed_angle_grating | s 1.10 f0: sum of orders, fixed angle | 9.999969e-1 | 9.999976e-1 | 7.0e-07
+fixed_angle_grating | s 1.10 f0: sum of orders, Bloch | 9.999867e-1 | 9.999868e-1 | 1.0e-07
+fixed_angle_grating | s 1.20 f0 T order -3 (-70 deg): fixed angle vs Bloch | 8.606222e-3 | 8.606286e-3 | 7.4e-06
+fixed_angle_grating | s 1.20 f0 R order -2 (-58 deg): fixed angle vs Bloch | 2.442211e-3 | 2.442166e-3 | 1.8e-05
+fixed_angle_grating | s 1.20 f0 T order -2 (-35 deg): fixed angle vs Bloch | 2.634018e-2 | 2.634019e-2 | 3.8e-07
+fixed_angle_grating | s 1.20 f0 R order -1 (-17 deg): fixed angle vs Bloch | 1.318374e-3 | 1.318397e-3 | 1.7e-05
+fixed_angle_grating | s 1.20 f0 R order +1 (+55 deg): fixed angle vs Bloch | 3.915850e-3 | 3.915855e-3 | 1.3e-06
+fixed_angle_grating | s 1.20 f0 T order +1 (+33 deg): fixed angle vs Bloch | 2.685428e-1 | 2.685425e-1 | 1.1e-06
+fixed_angle_grating | s 1.20 f0 T order +2 (+66 deg): fixed angle vs Bloch | 2.012524e-2 | 2.012519e-2 | 2.5e-06
+fixed_angle_grating | p 0.80 f0 T order -2 (-70 deg): fixed angle vs Bloch | 1.648657e-3 | 1.648688e-3 | 1.9e-05
+fixed_angle_grating | p 0.80 f0 R order -1 (-35 deg): fixed angle vs Bloch | 6.974893e-3 | 6.974934e-3 | 5.9e-06
+fixed_angle_grating | p 0.80 f0 R order +0 (+15 deg): fixed angle vs Bloch | 2.194487e-2 | 2.194485e-2 | 9.1e-07
+fixed_angle_grating | p 0.80 f0 T order +0 (+10 deg): fixed angle vs Bloch | 7.916138e-1 | 7.916137e-1 | 1.3e-07
+fixed_angle_grating | p 0.80 f0 T order +1 (+47 deg): fixed angle vs Bloch | 7.204500e-2 | 7.204505e-2 | 6.9e-07
+fixed_angle_grating | p 0.80 f0: sum of orders, Bloch | 9.999977e-1 | 9.999975e-1 | 2.0e-07
+fixed_angle_grating | p 0.95 f0 T order -2 (-50 deg): fixed angle vs Bloch | 7.611800e-3 | 7.611798e-3 | 2.6e-07
+fixed_angle_grating | p 0.95 f0 R order -1 (-26 deg): fixed angle vs Bloch | 1.409841e-4 | 1.409886e-4 | 3.2e-05
+fixed_angle_grating | p 0.95 f0 R order +0 (+15 deg): fixed angle vs Bloch | 2.425990e-2 | 2.425991e-2 | 4.1e-07
+fixed_angle_grating | p 0.95 f0 T order +0 (+10 deg): fixed angle vs Bloch | 6.448964e-1 | 6.448968e-1 | 6.2e-07
+fixed_angle_grating | p 0.95 f0 R order +1 (+74 deg): fixed angle vs Bloch | 2.921099e-3 | 2.921156e-3 | 2.0e-05
+fixed_angle_grating | p 0.95 f0 T order +1 (+40 deg): fixed angle vs Bloch | 1.736863e-1 | 1.736857e-1 | 3.5e-06
+fixed_angle_grating | p 1.10 f0 R order -2 (-72 deg): fixed angle vs Bloch | 6.776461e-4 | 6.776542e-4 | 1.2e-05
+fixed_angle_grating | p 1.10 f0 R order -1 (-20 deg): fixed angle vs Bloch | 2.567685e-3 | 2.567678e-3 | 2.7e-06
+fixed_angle_grating | p 1.10 f0 T order -1 (-13 deg): fixed angle vs Bloch | 1.870624e-1 | 1.870625e-1 | 5.3e-07
+fixed_angle_grating | p 1.10 f0 R order +0 (+15 deg): fixed angle vs Bloch | 2.105857e-2 | 2.105858e-2 | 4.7e-07
+fixed_angle_grating | p 1.10 f0 T order +0 (+10 deg): fixed angle vs Bloch | 5.413911e-1 | 5.413910e-1 | 1.8e-07
+fixed_angle_grating | p 1.10 f0 R order +1 (+60 deg): fixed angle vs Bloch | 2.889476e-4 | 2.889330e-4 | 5.1e-05
+fixed_angle_grating | p 1.10 f0 T order +1 (+35 deg): fixed angle vs Bloch | 2.291583e-1 | 2.291581e-1 | 8.7e-07
+fixed_angle_grating | p 1.10 f0 T order +2 (+79 deg): fixed angle vs Bloch | 6.109440e-3 | 6.109547e-3 | 1.8e-05
+fixed_angle_grating | p 1.10 f0: sum of orders, Bloch | 9.999797e-1 | 9.999796e-1 | 1.0e-07
+fixed_angle_grating | p 1.20 f0 T order -3 (-70 deg): fixed angle vs Bloch | 2.793750e-3 | 2.793739e-3 | 3.9e-06
+fixed_angle_grating | p 1.20 f0 R order -2 (-58 deg): fixed angle vs Bloch | 1.173502e-3 | 1.173493e-3 | 7.7e-06
+fixed_angle_grating | p 1.20 f0 T order -2 (-35 deg): fixed angle vs Bloch | 1.278038e-2 | 1.278037e-2 | 7.8e-07
+fixed_angle_grating | p 1.20 f0 R order -1 (-17 deg): fixed angle vs Bloch | 5.934774e-3 | 5.934741e-3 | 5.6e-06
+fixed_angle_grating | p 1.20 f0 T order -1 (-11 deg): fixed angle vs Bloch | 2.187489e-1 | 2.187491e-1 | 9.1e-07
+fixed_angle_grating | p 1.20 f0 R order +0 (+15 deg): fixed angle vs Bloch | 1.653267e-2 | 1.653264e-2 | 1.8e-06
+fixed_angle_grating | p 1.20 f0 R order +1 (+55 deg): fixed angle vs Bloch | 6.261028e-4 | 6.260990e-4 | 6.1e-06
+fixed_angle_grating | p 1.20 f0 T order +1 (+33 deg): fixed angle vs Bloch | 2.544069e-1 | 2.544068e-1 | 3.9e-07
+fixed_angle_grating | p 1.20 f0 T order +2 (+66 deg): fixed angle vs Bloch | 1.558355e-2 | 1.558358e-2 | 1.9e-06
+fixed_angle_stability | p: energy at the end / peak | 5.137500e-10 | 5.644037e-10 | 9.9e-02
+fixed_angle_stability | p: max energy over the second half / peak | 2.501331e-8 | 2.323811e-8 | 7.1e-02
+fixed_angle_stability | s: energy at the end / peak | 5.275996e-10 | 4.413663e-10 | 1.6e-01
+fixed_angle_stability | s: max energy over the second half / peak | 1.529994e-9 | 1.530384e-9 | 2.5e-04
+fixed_angle_3d | tilt x s: max |R - R_Airy| over band | 1.390032e-2 | 1.390047e-2 | 1.1e-05
+fixed_angle_3d | tilt x s: max |T - T_Airy| over band | 1.391069e-2 | 1.391062e-2 | 5.0e-06
+fixed_angle_3d | tilt x s: |E_t| fixed angle / Bloch - 1 at f0 | 2.268305e-5 | 2.287811e-5 | 8.6e-03
+fixed_angle_3d | tilt x s: phase of E_t, fixed angle - Bloch (rad) | 8.612144e-4 | 8.606419e-4 | 6.6e-04
+fixed_angle_3d | tilt x p: max |R - R_Airy| over band | 3.513759e-3 | 3.513766e-3 | 2.0e-06
+fixed_angle_3d | tilt x p: max |T - T_Airy| over band | 3.521620e-3 | 3.521536e-3 | 2.4e-05
+fixed_angle_3d | tilt x p: |E_t| fixed angle / Bloch - 1 at f0 | 1.335673e-4 | 1.333895e-4 | 1.3e-03
+fixed_angle_3d | tilt x p: phase of E_t, fixed angle - Bloch (rad) | 8.847373e-4 | 8.838904e-4 | 9.6e-04
+fixed_angle_3d | tilt y s: max |R - R_Airy| over band | 3.247605e-2 | 3.247613e-2 | 2.5e-06
+fixed_angle_3d | tilt y s: max |T - T_Airy| over band | 2.799478e-2 | 2.799466e-2 | 4.3e-06
+fixed_angle_3d | tilt y s: energy left in the empty run / peak | 7.060568e-13 | 2.701072e-12 | 2.8e+00
+fixed_angle_3d | tilt y p: max |R - R_Airy| over band | 1.399546e-2 | 1.399530e-2 | 1.1e-05
+fixed_angle_3d | tilt y p: max |T - T_Airy| over band | 2.541417e-2 | 2.541363e-2 | 2.1e-05
+fixed_angle_3d | tilt y p: energy left in the empty run / peak | 6.856181e-13 | 2.704830e-12 | 2.9e+00
+sheet_normal_incidence | Drude, lambda/20: max |R - R_a| | 8.052663e-4 | 8.051397e-4 | 1.6e-04
+sheet_normal_incidence | Drude, lambda/20: max |T - T_a| | 3.834281e-3 | 3.834668e-3 | 1.0e-04
+sheet_normal_incidence | Drude, lambda/20: max |R + T + A - 1| | 6.247032e-4 | 6.248229e-4 | 1.9e-04
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/20: max |R - R_a| | 4.735057e-3 | 4.735042e-3 | 3.2e-06
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/20: max |T - T_a| | 8.653709e-3 | 8.653733e-3 | 2.8e-06
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/20: max |R + T + A - 1| | 6.589648e-4 | 6.589495e-4 | 2.3e-05
+sheet_normal_incidence | Drude, lambda/40: max |R - R_a| | 8.962190e-4 | 8.962133e-4 | 6.4e-06
+sheet_normal_incidence | Drude, lambda/40: max |T - T_a| | 2.246170e-4 | 2.243871e-4 | 1.0e-03
+sheet_normal_incidence | Drude, lambda/40: max |R + T + A - 1| | 1.076935e-4 | 1.071399e-4 | 5.1e-03
+sheet_normal_incidence | Drude, lambda/40: error / error at twice the step (< 0.4) | 2.337385e-1 | 2.337134e-1 | 1.1e-04
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/40: max |R - R_a| | 1.466830e-3 | 1.466889e-3 | 4.0e-05
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/40: max |T - T_a| | 6.909291e-3 | 6.909315e-3 | 3.5e-06
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/40: max |R + T + A - 1| | 1.112094e-4 | 1.109796e-4 | 2.1e-03
+sheet_normal_incidence | Drude, lambda/80: max |R - R_a| | 5.769194e-5 | 5.768797e-5 | 6.9e-05
+sheet_normal_incidence | Drude, lambda/80: max |T - T_a| | 1.644134e-4 | 1.640618e-4 | 2.1e-03
+sheet_normal_incidence | Drude, lambda/80: max |R + T + A - 1| | 2.030017e-5 | 2.021274e-5 | 4.3e-03
+sheet_normal_incidence | Drude, lambda/80: error / error at twice the step (< 0.4) | 1.834523e-1 | 1.830612e-1 | 2.1e-03
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/80: max |R - R_a| | 6.366652e-4 | 6.367689e-4 | 1.6e-04
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/80: max |T - T_a| | 2.248885e-3 | 2.248649e-3 | 1.0e-04
+sheet_normal_incidence | Drude, between nodes (explicit mesh), lambda/80: max |R + T + A - 1| | 2.078443e-5 | 2.115082e-5 | 1.8e-02
+sheet_normal_incidence | Drude, non-uniform mesh: max |R - R_a| | 9.155328e-4 | 9.155665e-4 | 3.7e-05
+sheet_normal_incidence | Drude, non-uniform mesh: max |T - T_a| | 1.186050e-3 | 1.185796e-3 | 2.1e-04
+sheet_normal_incidence | Drude, non-uniform mesh: max |R + T + A - 1| | 7.043749e-5 | 7.006594e-5 | 5.3e-03
+sheet_normal_incidence | mixed, lambda/20: max |R - R_a| | 4.383809e-3 | 4.383657e-3 | 3.5e-05
+sheet_normal_incidence | mixed, lambda/20: max |T - T_a| | 6.175422e-3 | 6.175145e-3 | 4.5e-05
+sheet_normal_incidence | mixed, lambda/20: max |R + T + A - 1| | 8.761904e-4 | 8.761790e-4 | 1.3e-05
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/20: max |R - R_a| | 1.199112e-2 | 1.199093e-2 | 1.6e-05
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/20: max |T - T_a| | 1.372054e-2 | 1.372077e-2 | 1.7e-05
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/20: max |R + T + A - 1| | 9.149591e-4 | 9.151407e-4 | 2.0e-04
+sheet_normal_incidence | mixed, lambda/40: max |R - R_a| | 1.834969e-3 | 1.834944e-3 | 1.4e-05
+sheet_normal_incidence | mixed, lambda/40: max |T - T_a| | 9.116328e-4 | 9.115305e-4 | 1.1e-04
+sheet_normal_incidence | mixed, lambda/40: max |R + T + A - 1| | 1.874110e-4 | 1.875977e-4 | 1.0e-03
+sheet_normal_incidence | mixed, lambda/40: error / error at twice the step (< 0.4) | 2.971406e-1 | 2.971500e-1 | 3.2e-05
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/40: max |R - R_a| | 2.237793e-3 | 2.237773e-3 | 8.9e-06
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/40: max |T - T_a| | 6.560012e-3 | 6.559895e-3 | 1.8e-05
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/40: max |R + T + A - 1| | 1.961998e-4 | 1.962494e-4 | 2.5e-04
+sheet_normal_incidence | mixed, lambda/80: max |R - R_a| | 2.191631e-4 | 2.191801e-4 | 7.8e-05
+sheet_normal_incidence | mixed, lambda/80: max |T - T_a| | 3.400409e-4 | 3.400823e-4 | 1.2e-04
+sheet_normal_incidence | mixed, lambda/80: max |R + T + A - 1| | 5.843412e-5 | 5.843297e-5 | 2.0e-05
+sheet_normal_incidence | mixed, lambda/80: error / error at twice the step (< 0.4) | 1.853115e-1 | 1.853366e-1 | 1.4e-04
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/80: max |R - R_a| | 6.378750e-4 | 6.378709e-4 | 6.4e-06
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/80: max |T - T_a| | 1.579899e-3 | 1.579683e-3 | 1.4e-04
+sheet_normal_incidence | mixed, between nodes (explicit mesh), lambda/80: max |R + T + A - 1| | 6.377944e-5 | 6.386217e-5 | 1.3e-03
+sheet_normal_incidence | mixed, non-uniform mesh: max |R - R_a| | 9.317317e-4 | 9.309734e-4 | 8.1e-04
+sheet_normal_incidence | mixed, non-uniform mesh: max |T - T_a| | 1.521739e-3 | 1.527564e-3 | 3.8e-03
+sheet_normal_incidence | mixed, non-uniform mesh: max |R + T + A - 1| | 9.371520e-5 | 9.890071e-5 | 5.5e-02
+sheet_oblique | TE (p) 30 deg: R | 8.226679e-2 | 8.226688e-2 | 1.1e-06
+sheet_oblique | TE (p) 30 deg: T | 7.225937e-1 | 7.225939e-1 | 2.8e-07
+sheet_oblique | TE (p) 60 deg: R | 8.766626e-3 | 8.767083e-3 | 5.2e-05
+sheet_oblique | TE (p) 60 deg: T | 8.025492e-1 | 8.025321e-1 | 2.1e-05
+sheet_oblique | TM (s) 30 deg: R | 1.404052e-1 | 1.404053e-1 | 7.1e-07
+sheet_oblique | TM (s) 30 deg: T | 6.592997e-1 | 6.592998e-1 | 1.5e-07
+sheet_oblique | TM (s) 60 deg: R | 2.992375e-1 | 2.992452e-1 | 2.6e-05
+sheet_oblique | TM (s) 60 deg: T | 5.176840e-1 | 5.176936e-1 | 1.9e-05
+sheet_plasmon | Re q, 30 cells: 0.85 f0 (q / k0 = 6.936, quasi-static 6.800) | 3.718596e7 | 3.718594e7 | 5.4e-07
+sheet_plasmon | Re q, 60 cells: 0.85 f0 (q / k0 = 6.936, quasi-static 6.800) | 3.704612e7 | 3.704610e7 | 5.4e-07
+sheet_plasmon | Re q error ratio 60 / 30 cells @ 0.85 f0 (< 0.4) | 1.444569e-2 | 1.432313e-2 | 8.5e-03
+sheet_plasmon | Im q, 60 cells @ 0.85 f0 | 4.252375e5 | 4.252333e5 | 9.9e-06
+sheet_plasmon | Re q, 30 cells: 1.00 f0 (q / k0 = 8.116, quasi-static 8.000) | 5.136283e7 | 5.136282e7 | 1.9e-07
+sheet_plasmon | Re q, 60 cells: 1.00 f0 (q / k0 = 8.116, quasi-static 8.000) | 5.104954e7 | 5.104951e7 | 5.9e-07
+sheet_plasmon | Re q error ratio 60 / 30 cells @ 1.00 f0 (< 0.4) | 1.501641e-1 | 1.500880e-1 | 5.1e-04
+sheet_plasmon | Im q, 60 cells @ 1.00 f0 | 4.974167e5 | 4.973855e5 | 6.3e-05
+sheet_plasmon | Re q, 30 cells: 1.15 f0 (q / k0 = 9.301, quasi-static 9.200) | 6.806975e7 | 6.806976e7 | 1.5e-07
+sheet_plasmon | Re q, 60 cells: 1.15 f0 (q / k0 = 9.301, quasi-static 9.200) | 6.738268e7 | 6.738280e7 | 1.8e-06
+sheet_plasmon | Re q error ratio 60 / 30 cells @ 1.15 f0 (< 0.4) | 2.048002e-1 | 2.049400e-1 | 6.8e-04
+sheet_plasmon | Im q, 60 cells @ 1.15 f0 | 5.765882e5 | 5.767711e5 | 3.2e-04
+sheet_ribbon | 20 cells per width: absorption peak / quasi-static resonance (A_max = 0.314) | 9.790124e-1 | 9.790160e-1 | 3.7e-06
+sheet_ribbon | 40 cells per width: absorption peak / quasi-static resonance (A_max = 0.311) | 9.824017e-1 | 9.824050e-1 | 3.4e-06
+plugin_media | Lorentz plug-in vs built-in pole: transmitted field (time 0.84 vs 0.29 s) | 3.349474e-6 | 3.490639e-6 | 4.2e-02
+plugin_media | Lorentz plug-in vs built-in pole: field inside the slab | 3.265705e-6 | 4.468163e-6 | 3.7e-01
+plugin_media | Lorentz plug-in vs built-in pole, lossless, faces between nodes: transmitted field | 6.463946e-6 | 6.813338e-6 | 5.4e-02
+gain_two_electron | CW pump: electrons / (2 Nd) - 1 | -9.992007e-16 | 1.554312e-15 | 2.6e+00
+gain_two_electron | steady state: probe gain ln|E_out/E_in| at omega_a (N2 - N1 = 0.729 Nd mid-slab) | 3.433568e-2 | 3.433162e-2 | 1.2e-04
+gain_two_electron | steady state: pump attenuation ln|E_out/E_in| at omega_b | -1.070618e-2 | -1.070647e-2 | 2.7e-05
+gain_two_electron | steady state: electrons / (2 Nd) - 1 | -2.553513e-15 | -1.443290e-15 | 4.3e-01
+gain_two_electron | laser, pump 1.4 x threshold: lasing frequency / threshold condition (1.0006 f0) | 9.986007e-1 | 9.986008e-1 | 1.0e-07
+gain_two_electron | laser, pump 1.4 x threshold: steady output (power in the last ps / the ps before) | 9.999887e-1 | 1.000109e0 | 1.2e-04
+gain_two_electron | laser, pump 1.4 x threshold: electrons / (2 Nd) - 1 | -1.365574e-14 | -1.409983e-14 | 3.3e-02
+gain_two_electron | laser, pump 1.7 x threshold: lasing frequency / threshold condition (1.0006 f0) | 9.984386e-1 | 9.984383e-1 | 3.0e-07
+gain_two_electron | laser, pump 1.7 x threshold: steady output (power in the last ps / the ps before) | 1.000011e0 | 1.000012e0 | 1.0e-06
+gain_two_electron | laser, pump 1.7 x threshold: electrons / (2 Nd) - 1 | -1.398881e-14 | -1.365574e-14 | 2.4e-02
+gain_two_electron | laser, pump 2.0 x threshold: steady output (power in the last ps / the ps before) | 9.999950e-1 | 1.000011e0 | 1.6e-05
+gain_two_electron | laser, pump 2.0 x threshold: electrons / (2 Nd) - 1 | -9.769963e-15 | -1.043610e-14 | 6.8e-02
+gain_two_electron | laser: pump threshold from the output powers / rate equations (inversion at threshold 0.318 Nd) | 9.394230e-1 | 9.394177e-1 | 5.6e-06
+gain_two_electron | laser: inversion clamped, pump 1.4 -> 2.0 x threshold (max / min - 1; mean inversion 0.366 Nd) | 7.493711e-2 | 7.451144e-2 | 5.7e-03
+hermitian_tensor | Faraday tensor: rotation over 0.80 um @ 0.9 f0 | 4.525933e-1 | 4.525928e-1 | 1.1e-06
+hermitian_tensor | Faraday tensor: rotation over 0.80 um @ 1.0 f0 | 5.031043e-1 | 5.031038e-1 | 9.9e-07
+hermitian_tensor | Faraday tensor: rotation over 0.80 um @ 1.1 f0 | 5.537239e-1 | 5.537235e-1 | 7.2e-07
+hermitian_tensor | non-reciprocal: rotation per length backwards / forwards (lab frame) @ 0.9 f0 | 9.999983e-1 | 9.999988e-1 | 5.0e-07
+hermitian_tensor | non-reciprocal: rotation per length backwards / forwards (lab frame) @ 1.0 f0 | 9.999985e-1 | 9.999996e-1 | 1.1e-06
+hermitian_tensor | non-reciprocal: rotation per length backwards / forwards (lab frame) @ 1.1 f0 | 1.000002e0 | 1.000003e0 | 1.0e-06
+hermitian_tensor | vs gyrotropic pole at f0: rotation | 3.671844e-1 | 3.671843e-1 | 2.7e-07
+hermitian_tensor | real symmetric eps_complex vs eps_off: Ey at a (max |diff| / peak) | 1.705675e-7 | 2.715318e-7 | 5.9e-01
+hermitian_tensor | real symmetric eps_complex vs eps_off: Ez at a (max |diff| / peak) | 6.384459e-7 | 1.029463e-6 | 6.1e-01
+hermitian_tensor | real symmetric eps_complex vs eps_off: Ey at b (max |diff| / peak) | 5.412240e-7 | 2.340099e-6 | 3.3e+00
+hermitian_tensor | real symmetric eps_complex vs eps_off: Ez at b (max |diff| / peak) | 2.848669e-7 | 2.592328e-7 | 9.0e-02
+dispersive_subpixel | 0.9 f0: scattering cross-section, smoothed / plain-smoothed reference - 1 (staircase +4.66e-3) | 1.113209e-3 | 1.113267e-3 | 5.2e-05
+dispersive_subpixel | 0.9 f0: |smoothed / staircase error| (< 0.3) | 2.387252e-1 | 2.387372e-1 | 5.0e-05
+dispersive_subpixel | 1.0 f0: scattering cross-section, smoothed / plain-smoothed reference - 1 (staircase +3.65e-3) | -2.075349e-4 | -2.075628e-4 | 1.3e-04
+dispersive_subpixel | 1.0 f0: |smoothed / staircase error| (< 0.3) | 5.685262e-2 | 5.686110e-2 | 1.5e-04
+dispersive_subpixel | 1.1 f0: scattering cross-section, smoothed / plain-smoothed reference - 1 (staircase +3.89e-3) | -1.548367e-4 | -1.547814e-4 | 3.6e-04
+dispersive_subpixel | 1.1 f0: |smoothed / staircase error| (< 0.3) | 3.980149e-2 | 3.978702e-2 | 3.6e-04
+rf_waveguide_te10 | beta / closed form @ 8.5 GHz | 1.001476e0 | 1.001481e0 | 5.0e-06
+rf_waveguide_te10 | |S21| of the matched section @ 8.5 GHz | 9.984299e-1 | 9.984556e-1 | 2.6e-05
+rf_waveguide_te10 | |S11| of the matched section @ 8.5 GHz | 3.127779e-3 | 3.131716e-3 | 1.3e-03
+rf_waveguide_te10 | |S11| of the matched section @ 10.0 GHz | 1.647368e-3 | 1.651075e-3 | 2.3e-03
+rf_waveguide_te10 | beta / closed form @ 11.5 GHz | 1.000774e0 | 1.000773e0 | 1.0e-06
+rf_waveguide_te10 | |S21| of the matched section @ 11.5 GHz | 1.002212e0 | 1.002216e0 | 4.0e-06
+rf_waveguide_te10 | |S11| of the matched section @ 11.5 GHz | 1.455509e-3 | 1.459659e-3 | 2.9e-03
+rf_waveguide_te10 | TE10 cutoff wavenumber / (pi / a) | 9.988787e-1 | 9.988785e-1 | 2.0e-07
+rf_pec_sphere_rcs | scattering cross section / Mie @ ka = 1.15 | 9.681734e-1 | 9.681731e-1 | 3.1e-07
+rf_pec_sphere_rcs | scattering cross section / Mie @ ka = 1.47 | 9.841106e-1 | 9.841107e-1 | 1.0e-07
+rf_pec_sphere_rcs | scattering cross section / Mie @ ka = 2.10 | 9.964261e-1 | 9.964260e-1 | 1.0e-07
+rf_coax_line | Im(V / I) / Z0 @ 7 GHz | -1.559589e-5 | -1.547640e-5 | 7.7e-03
+rf_coax_line | Im(V / I) / Z0 @ 10 GHz | -2.096252e-5 | -2.098989e-5 | 1.3e-03
+rf_coax_line | Im(V / I) / Z0 @ 13 GHz | -2.543572e-5 | -2.552569e-5 | 3.5e-03
+rf_dipole | R at resonance / Hallen MoM (73.0 ohm) | 9.824609e-1 | 9.824608e-1 | 1.0e-07
+rf_dipole | directivity / MoM current (1.636) | 9.998994e-1 | 9.998990e-1 | 4.0e-07
+rf_dipole | max |radiated / accepted - 1| over 0.80 to 1.10 GHz | 3.798968e-6 | 2.761265e-6 | 2.7e-01
+rf_dipole | pattern U(60 deg) / U(90 deg) / MoM current | 1.001299e0 | 1.001298e0 | 1.0e-06
+rf_dipole | |Z_monopole / (Z_dipole / 2)| @ 0.905 GHz | 1.000000e0 | 1.000001e0 | 1.0e-06
+rf_dipole | |Z_monopole / (Z_dipole / 2)| @ 0.920 GHz | 9.999995e-1 | 1.000000e0 | 5.0e-07
+eo_fdtd_tensor | tensor grid vs constant off-diagonal medium (E_y at b, relative) | 3.147237e-6 | 3.496674e-6 | 1.1e-01

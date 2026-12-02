@@ -1,0 +1,587 @@
+{
+ "fdtd": [
+  {
+   "study": "fdtd",
+   "line": "square coax",
+   "cells": 10,
+   "h": 0.0001,
+   "conductivity": 100000.0,
+   "sigma_d": 0.01223915,
+   "per_freq": [
+    {
+     "freq": 6000000000.0,
+     "alpha_fdtd": 2.88607,
+     "beta_fdtd": 188.0324,
+     "z0_fdtd": [
+      30.37067,
+      -0.0466707
+     ],
+     "alpha_tem": 3.208345,
+     "alpha_c_tem": 1.654785,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 188.166,
+     "z0_tem": [
+      30.393,
+      0.01166605
+     ],
+     "err_alpha": -0.1004491,
+     "err_beta": -0.000709849,
+     "shunt_fraction": 0.8152772,
+     "alpha_tem_shunted": 2.903428,
+     "err_alpha_shunted": -0.005978628
+    },
+    {
+     "freq": 10000000000.0,
+     "alpha_fdtd": 3.308501,
+     "beta_fdtd": 312.8599,
+     "z0_fdtd": [
+      30.31403,
+      0.01256705
+     ],
+     "alpha_tem": 3.686746,
+     "alpha_c_tem": 2.136318,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 312.9936,
+     "z0_tem": [
+      30.33362,
+      0.05395663
+     ],
+     "err_alpha": -0.1025958,
+     "err_beta": -0.0004271071,
+     "shunt_fraction": 0.8533733,
+     "alpha_tem_shunted": 3.377397,
+     "err_alpha_shunted": -0.02039903
+    },
+    {
+     "freq": 14000000000.0,
+     "alpha_fdtd": 3.671957,
+     "beta_fdtd": 437.5926,
+     "z0_fdtd": [
+      30.28142,
+      0.02965257
+     ],
+     "alpha_tem": 4.076483,
+     "alpha_c_tem": 2.527725,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 437.7311,
+     "z0_tem": [
+      30.30171,
+      0.06574728
+     ],
+     "err_alpha": -0.0992342,
+     "err_beta": -0.0003166128,
+     "shunt_fraction": 0.8744645,
+     "alpha_tem_shunted": 3.764726,
+     "err_alpha_shunted": -0.02464185
+    }
+   ],
+   "steps": 8393,
+   "seconds": 4.173313,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "square coax",
+   "cells": 20,
+   "h": 5e-05,
+   "conductivity": 100000.0,
+   "sigma_d": 0.01223915,
+   "per_freq": [
+    {
+     "freq": 6000000000.0,
+     "alpha_fdtd": 2.731594,
+     "beta_fdtd": 188.0415,
+     "z0_fdtd": [
+      30.46807,
+      -0.07764544
+     ],
+     "alpha_tem": 3.23508,
+     "alpha_c_tem": 1.68177,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 188.1927,
+     "z0_tem": [
+      30.49746,
+      0.01596338
+     ],
+     "err_alpha": -0.155633,
+     "err_beta": -0.0008032857,
+     "shunt_fraction": 0.6687305,
+     "alpha_tem_shunted": 2.678971,
+     "err_alpha_shunted": 0.0196432
+    },
+    {
+     "freq": 10000000000.0,
+     "alpha_fdtd": 3.104716,
+     "beta_fdtd": 312.8591,
+     "z0_fdtd": [
+      30.41381,
+      -0.00624534
+     ],
+     "alpha_tem": 3.72128,
+     "alpha_c_tem": 2.171155,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 313.0282,
+     "z0_tem": [
+      30.43688,
+      0.05745803
+     ],
+     "err_alpha": -0.1656861,
+     "err_beta": -0.00054036,
+     "shunt_fraction": 0.7304759,
+     "alpha_tem_shunted": 3.140297,
+     "err_alpha_shunted": -0.01133051
+    },
+    {
+     "freq": 14000000000.0,
+     "alpha_fdtd": 3.471933,
+     "beta_fdtd": 437.6056,
+     "z0_fdtd": [
+      30.38132,
+      0.01598666
+     ],
+     "alpha_tem": 4.117372,
+     "alpha_c_tem": 2.568945,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 437.7722,
+     "z0_tem": [
+      30.40434,
+      0.06878298
+     ],
+     "err_alpha": -0.15676,
+     "err_beta": -0.0003805033,
+     "shunt_fraction": 0.7661619,
+     "alpha_tem_shunted": 3.522548,
+     "err_alpha_shunted": -0.01436904
+    }
+   ],
+   "steps": 16785,
+   "seconds": 41.82846,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "circular coax",
+   "cells": 8,
+   "h": 0.000125,
+   "conductivity": 100000.0,
+   "sigma_d": 0.01223915,
+   "per_freq": [
+    {
+     "freq": 6000000000.0,
+     "alpha_fdtd": 2.522385,
+     "beta_fdtd": 185.8635,
+     "z0_fdtd": [
+      37.13652,
+      -0.1013727
+     ],
+     "alpha_tem": 2.952412,
+     "alpha_c_tem": 1.454152,
+     "alpha_d_tem": 1.497829,
+     "beta_tem": 186.1604,
+     "z0_tem": [
+      37.21298,
+      -0.01333718
+     ],
+     "err_alpha": -0.1456529,
+     "err_beta": -0.001594578,
+     "shunt_fraction": 0.84898,
+     "alpha_tem_shunted": 2.732375,
+     "err_alpha_shunted": -0.07685263,
+     "alpha_closed": 3.204741
+    },
+    {
+     "freq": 10000000000.0,
+     "alpha_fdtd": 2.85142,
+     "beta_fdtd": 309.3613,
+     "z0_fdtd": [
+      37.06235,
+      -0.0220961
+     ],
+     "alpha_tem": 3.372891,
+     "alpha_c_tem": 1.877302,
+     "alpha_d_tem": 1.497829,
+     "beta_tem": 309.725,
+     "z0_tem": [
+      37.14857,
+      0.04305632
+     ],
+     "err_alpha": -0.1546067,
+     "err_beta": -0.001174318,
+     "shunt_fraction": 0.8807239,
+     "alpha_tem_shunted": 3.151214,
+     "err_alpha_shunted": -0.09513616,
+     "alpha_closed": 3.685005
+    },
+    {
+     "freq": 14000000000.0,
+     "alpha_fdtd": 3.120854,
+     "beta_fdtd": 432.8206,
+     "z0_fdtd": [
+      36.99871,
+      0.004815152
+     ],
+     "alpha_tem": 3.715418,
+     "alpha_c_tem": 2.221254,
+     "alpha_d_tem": 1.497829,
+     "beta_tem": 433.2106,
+     "z0_tem": [
+      37.11393,
+      0.06033988
+     ],
+     "err_alpha": -0.1600261,
+     "err_beta": -0.0009002671,
+     "shunt_fraction": 0.8981513,
+     "alpha_tem_shunted": 3.492851,
+     "err_alpha_shunted": -0.1065025,
+     "alpha_closed": 4.07538
+    }
+   ],
+   "steps": 6714,
+   "seconds": 1.938322,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "circular coax",
+   "cells": 16,
+   "h": 6.25e-05,
+   "conductivity": 100000.0,
+   "sigma_d": 0.01223915,
+   "per_freq": [
+    {
+     "freq": 6000000000.0,
+     "alpha_fdtd": 2.476189,
+     "beta_fdtd": 186.9046,
+     "z0_fdtd": [
+      35.50607,
+      -0.1183474
+     ],
+     "alpha_tem": 3.079775,
+     "alpha_c_tem": 1.548864,
+     "alpha_d_tem": 1.530954,
+     "beta_tem": 187.3094,
+     "z0_tem": [
+      35.57671,
+      -0.001434927
+     ],
+     "err_alpha": -0.1959838,
+     "err_beta": -0.00216117,
+     "shunt_fraction": 0.7231772,
+     "alpha_tem_shunted": 2.651057,
+     "err_alpha_shunted": -0.0659616,
+     "alpha_closed": 3.204741
+    },
+    {
+     "freq": 10000000000.0,
+     "alpha_fdtd": 2.826967,
+     "beta_fdtd": 311.1876,
+     "z0_fdtd": [
+      35.45384,
+      -0.03115556
+     ],
+     "alpha_tem": 3.52759,
+     "alpha_c_tem": 1.999574,
+     "alpha_d_tem": 1.530954,
+     "beta_tem": 311.605,
+     "z0_tem": [
+      35.51145,
+      0.05081815
+     ],
+     "err_alpha": -0.1986123,
+     "err_beta": -0.001339554,
+     "shunt_fraction": 0.7769581,
+     "alpha_tem_shunted": 3.084539,
+     "err_alpha_shunted": -0.08350421,
+     "alpha_closed": 3.685005
+    },
+    {
+     "freq": 14000000000.0,
+     "alpha_fdtd": 3.113188,
+     "beta_fdtd": 435.3348,
+     "z0_fdtd": [
+      35.42015,
+      -0.0006564636
+     ],
+     "alpha_tem": 3.8924,
+     "alpha_c_tem": 2.365928,
+     "alpha_d_tem": 1.530954,
+     "beta_tem": 435.8164,
+     "z0_tem": [
+      35.47636,
+      0.06624241
+     ],
+     "err_alpha": -0.2001881,
+     "err_beta": -0.001104984,
+     "shunt_fraction": 0.8075093,
+     "alpha_tem_shunted": 3.441463,
+     "err_alpha_shunted": -0.09538826,
+     "alpha_closed": 4.07538
+    }
+   ],
+   "steps": 13428,
+   "seconds": 24.58662,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "square coax, dielectric loss only",
+   "cells": 10,
+   "h": 0.0001,
+   "conductivity": 0.0,
+   "sigma_d": 0.01223915,
+   "per_freq": [
+    {
+     "freq": 6000000000.0,
+     "alpha_fdtd": 1.530663,
+     "beta_fdtd": 186.5396,
+     "z0_fdtd": [
+      30.12324,
+      -0.2506945
+     ],
+     "alpha_tem": 1.554266,
+     "alpha_c_tem": 0.0,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 186.5249,
+     "z0_tem": [
+      30.12356,
+      -0.2510122
+     ],
+     "err_alpha": -0.01518627,
+     "err_beta": 7.856276e-05,
+     "shunt_fraction": 1.0,
+     "alpha_tem_shunted": 1.55432,
+     "err_alpha_shunted": -0.01522046
+    },
+    {
+     "freq": 10000000000.0,
+     "alpha_fdtd": 1.552277,
+     "beta_fdtd": 310.8778,
+     "z0_fdtd": [
+      30.12561,
+      -0.1506359
+     ],
+     "alpha_tem": 1.554301,
+     "alpha_c_tem": 0.0,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 310.8679,
+     "z0_tem": [
+      30.12557,
+      -0.1506241
+     ],
+     "err_alpha": -0.001302006,
+     "err_beta": 3.167292e-05,
+     "shunt_fraction": 1.0,
+     "alpha_tem_shunted": 1.55432,
+     "err_alpha_shunted": -0.001314489
+    },
+    {
+     "freq": 14000000000.0,
+     "alpha_fdtd": 1.555176,
+     "beta_fdtd": 435.2513,
+     "z0_fdtd": [
+      30.12626,
+      -0.1076464
+     ],
+     "alpha_tem": 1.55431,
+     "alpha_c_tem": 0.0,
+     "alpha_d_tem": 1.55432,
+     "beta_tem": 435.2125,
+     "z0_tem": [
+      30.12612,
+      -0.1075919
+     ],
+     "err_alpha": 0.0005566986,
+     "err_beta": 8.929574e-05,
+     "shunt_fraction": 1.0,
+     "alpha_tem_shunted": 1.55432,
+     "err_alpha_shunted": 0.0005503177
+    }
+   ],
+   "steps": 8393,
+   "seconds": 2.12543,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  }
+ ],
+ "plates": [
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 5,
+   "h": 0.0002,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.533839,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.9235796,
+   "ratio_fdtd_tem": 0.9269847,
+   "ratio_fdtd_tem_shunted": 1.003687,
+   "steps": 4197,
+   "seconds": 0.1340706,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 10,
+   "h": 0.0001,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.405441,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.8533733,
+   "ratio_fdtd_tem": 0.849387,
+   "ratio_fdtd_tem_shunted": 0.9953287,
+   "steps": 8393,
+   "seconds": 0.2768168,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 20,
+   "h": 5e-05,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.297115,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.7304759,
+   "ratio_fdtd_tem": 0.7839192,
+   "ratio_fdtd_tem_shunted": 1.073162,
+   "steps": 16785,
+   "seconds": 0.5428789,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  }
+ ],
+ "plates_split_kernels": [
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 5,
+   "h": 0.0002,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.533839,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.9235796,
+   "ratio_fdtd_tem": 0.9269847,
+   "ratio_fdtd_tem_shunted": 1.003687,
+   "steps": 4197,
+   "seconds": 0.2560329,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 10,
+   "h": 0.0001,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.405441,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.8533733,
+   "ratio_fdtd_tem": 0.849387,
+   "ratio_fdtd_tem_shunted": 0.9953287,
+   "steps": 8393,
+   "seconds": 0.2651255,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  },
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 20,
+   "h": 5e-05,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.297115,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.7304759,
+   "ratio_fdtd_tem": 0.7839192,
+   "ratio_fdtd_tem_shunted": 1.073162,
+   "steps": 16785,
+   "seconds": 0.5504682,
+   "device": "cuda:0",
+   "backend": "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition)"
+  }
+ ],
+ "plates_cpu_apple_m1_pro": [
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 5,
+   "h": 0.0002,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.537283,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.9235796,
+   "ratio_fdtd_tem": 0.929066,
+   "ratio_fdtd_tem_shunted": 1.00594,
+   "steps": 4197,
+   "seconds": 1.090013,
+   "device": "cpu",
+   "backend": "cpu (10 threads)"
+  },
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 10,
+   "h": 0.0001,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.403214,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.8533733,
+   "ratio_fdtd_tem": 0.8480406,
+   "ratio_fdtd_tem_shunted": 0.993751,
+   "steps": 8393,
+   "seconds": 3.144861,
+   "device": "cpu",
+   "backend": "cpu (10 threads)"
+  },
+  {
+   "study": "fdtd",
+   "line": "parallel plate",
+   "cells_per_gap": 20,
+   "h": 5e-05,
+   "conductivity": 100000.0,
+   "freq": 10000000000.0,
+   "alpha_fdtd": 1.286325,
+   "alpha_tem": 1.654654,
+   "alpha_c_tem": 1.66782,
+   "alpha_c_exact": 1.66782,
+   "shunt_fraction": 0.7304759,
+   "ratio_fdtd_tem": 0.7773981,
+   "ratio_fdtd_tem_shunted": 1.064235,
+   "steps": 16785,
+   "seconds": 11.01762,
+   "device": "cpu",
+   "backend": "cpu (10 threads)"
+  }
+ ]
+}

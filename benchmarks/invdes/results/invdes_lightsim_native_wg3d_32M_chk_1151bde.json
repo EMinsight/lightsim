@@ -1,0 +1,154 @@
+{
+  "tool": "lightsim",
+  "version": "0.1.0",
+  "build": "commit 1151bde",
+  "scene": "wg3d_32M",
+  "ndim": 3,
+  "dx": 2e-08,
+  "grid": [
+    800,
+    400,
+    100
+  ],
+  "cells": 32000000,
+  "pml_cells": 10,
+  "run_time": 3.4e-13,
+  "steps": [
+    8917,
+    8917
+  ],
+  "design_samples": 6561,
+  "inputs": 1,
+  "outputs": 1,
+  "wavelengths": [
+    1.55e-06
+  ],
+  "hardware": "1x NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "cpu": {
+    "model": "AMD Ryzen Threadripper 9980X 64-Cores",
+    "cores": 64,
+    "threads": 128
+  },
+  "precision": "single",
+  "devices": [
+    "cuda:0"
+  ],
+  "reps": 1,
+  "scene_build_seconds": 0.929935164982453,
+  "gpu_state_before": {
+    "gpus": {
+      "1": {
+        "utilization": 0,
+        "memory_used_mib": 730
+      }
+    },
+    "other_processes": [
+      {
+        "gpu": 1,
+        "pid": 795308,
+        "memory_mib": 143
+      }
+    ],
+    "contended": false
+  },
+  "kernels": "default",
+  "variant": "native",
+  "method": "continuous adjoint (frequency-domain product of forward and adjoint DFT fields)",
+  "seconds_per_gradient": 29.50235713098664,
+  "seconds_all": [
+    29.50235713098664
+  ],
+  "first_call_seconds": 29.50235713098664,
+  "forward_only_seconds": 13.817597250919789,
+  "included": "N forward + M adjoint simulations, S-matrix, objective, gradient for every design sample",
+  "excluded": "mode solves and scene build (scene_build_seconds); for 'native' the session set-up is in first_call_seconds (no warm-up here: it is inside the first timing)",
+  "warmup": 0,
+  "simulations": {
+    "forward": 1,
+    "adjoint": 1
+  },
+  "forward_equivalents": 2.1351293278592824,
+  "sim_seconds": 27.478912180000002,
+  "objective": 0.2128921650072538,
+  "S_abs2": [
+    [
+      [
+        0.2128921650072538
+      ]
+    ]
+  ],
+  "peak_device_bytes": 3080716288,
+  "peak_host_bytes": 2111213568,
+  "grad_l1": 0.2860358095718252,
+  "grad_finite": true,
+  "session_setup_seconds": 1.834223961,
+  "device_names": [
+    "cuda:0 (NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, fused)"
+  ],
+  "fd": {
+    "pixels": [
+      {
+        "ij": [
+          23,
+          33
+        ],
+        "gradient": 0.0004153138578724192,
+        "finite_difference": 0.0004154180791492504,
+        "rel": 0.0002508828624999129
+      },
+      {
+        "ij": [
+          41,
+          48
+        ],
+        "gradient": 0.00018445743327872408,
+        "finite_difference": 0.00018450766811412694,
+        "rel": 0.00027226421490400207
+      },
+      {
+        "ij": [
+          56,
+          28
+        ],
+        "gradient": 6.345467532877078e-05,
+        "finite_difference": 6.350603034204622e-05,
+        "rel": 0.0008086635709843583
+      },
+      {
+        "ij": [
+          35,
+          18
+        ],
+        "gradient": -0.0003410919355952817,
+        "finite_difference": -0.000341303714663857,
+        "rel": 0.0006205003329186412
+      }
+    ],
+    "max_rel_to_largest": 0.0005097974286747514,
+    "max_rel": 0.0008086635709843583,
+    "patch_samples": 4,
+    "step": 0.4,
+    "direction": {
+      "gradient": -0.04149049649499594,
+      "finite_difference": -0.04146528855593169,
+      "rel": 0.0006079287023469475,
+      "step": 0.2
+    }
+  },
+  "gpu_state_after": {
+    "gpus": {
+      "1": {
+        "utilization": 100,
+        "memory_used_mib": 3684
+      }
+    },
+    "other_processes": [
+      {
+        "gpu": 1,
+        "pid": 795308,
+        "memory_mib": 143
+      }
+    ],
+    "contended": true
+  }
+}

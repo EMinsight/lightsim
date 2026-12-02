@@ -1,0 +1,23 @@
+[package]
+name = "lightsim-eo"
+description = "lightsim: electro-optic multiscale pipeline (RF field, Pockels coupling, optical response, gradients)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[features]
+default = []
+# GPU solve of the 3-D grid statics (CUDA kernels of kernels/cuda/src/bin/eo_statics.rs)
+cuda = ["dep:lightsim-cuda"]
+
+[dependencies]
+lightsim-core = { path = "../lightsim-core" }
+lightsim-cuda = { path = "../lightsim-cuda", optional = true }
+lightsim-fem = { path = "../lightsim-fem" }
+anyhow.workspace = true
+rayon.workspace = true
+num-complex.workspace = true
+serde.workspace = true
+serde_json.workspace = true

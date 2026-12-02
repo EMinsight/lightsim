@@ -1,0 +1,162 @@
+[
+ {
+  "metal": "gold_rf",
+  "mesh": "auto (cells by medium)",
+  "cells_per_axis": [
+   142,
+   142,
+   26
+  ],
+  "cells": 524264,
+  "cells_total": 1377800,
+  "min_step": 2.037911621202075e-05,
+  "min_step_axis": "x",
+  "min_step_reason": "auto",
+  "worst_grading": 1.4285714285714284,
+  "dt": 4.0122971483079756e-14,
+  "steps_100ps": 2493,
+  "memory_gb": 0.083090304,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 0.0034348554
+ },
+ {
+  "metal": "gold_rf",
+  "mesh": "geometry, defaults",
+  "cells_per_axis": [
+   212,
+   378,
+   77
+  ],
+  "cells": 6170472,
+  "cells_total": 9582072,
+  "min_step": 1.1333480788281531e-07,
+  "min_step_axis": "z",
+  "min_step_reason": "metal edge: face of structure 3 (gold_rf) at 6.000000e-7 m",
+  "worst_grading": 1.2995404129861998,
+  "dt": 2.293353592268085e-16,
+  "steps_100ps": 436043,
+  "memory_gb": 0.521114496,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 4.178195421096
+ },
+ {
+  "metal": "gold_rf",
+  "mesh": "geometry, guard 0.2 um",
+  "cells_per_axis": [
+   205,
+   358,
+   70
+  ],
+  "cells": 5137300,
+  "cells_total": 8222932,
+  "min_step": 1.888888888888888e-07,
+  "min_step_axis": "z",
+  "min_step_reason": "feature: layer of structure 2 (ln_rf) 6.0000e-7 m thick at 0.000000e0 m",
+  "worst_grading": 1.2990918042787525,
+  "dt": 3.707590579363764e-16,
+  "steps_100ps": 269717,
+  "memory_gb": 0.450346944,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 2.217864550244
+ },
+ {
+  "metal": "gold_rf",
+  "mesh": "geometry, no skin band",
+  "cells_per_axis": [
+   141,
+   170,
+   74
+  ],
+  "cells": 1773780,
+  "cells_total": 3136980,
+  "min_step": 1.6875487853728844e-07,
+  "min_step_axis": "z",
+  "min_step_reason": "grading: kept within the grading bound next to a smaller cell",
+  "worst_grading": 1.2990370383688936,
+  "dt": 5.531928535659864e-16,
+  "steps_100ps": 180769,
+  "memory_gb": 0.176376768,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 0.56706873762
+ },
+ {
+  "metal": "pec",
+  "mesh": "auto (cells by medium)",
+  "cells_per_axis": [
+   142,
+   142,
+   26
+  ],
+  "cells": 524264,
+  "cells_total": 1377800,
+  "min_step": 2.037911621202075e-05,
+  "min_step_axis": "x",
+  "min_step_reason": "auto",
+  "worst_grading": 1.4285714285714284,
+  "dt": 4.0122971483079756e-14,
+  "steps_100ps": 2493,
+  "memory_gb": 0.083090304,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 0.0034348554
+ },
+ {
+  "metal": "pec",
+  "mesh": "geometry, defaults",
+  "cells_per_axis": [
+   141,
+   170,
+   74
+  ],
+  "cells": 1773780,
+  "cells_total": 3136980,
+  "min_step": 1.6875487853728844e-07,
+  "min_step_axis": "z",
+  "min_step_reason": "grading: kept within the grading bound next to a smaller cell",
+  "worst_grading": 1.2990370383688936,
+  "dt": 5.531928535659864e-16,
+  "steps_100ps": 180769,
+  "memory_gb": 0.176376768,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 0.56706873762
+ },
+ {
+  "metal": "pec",
+  "mesh": "geometry, guard 0.2 um",
+  "cells_per_axis": [
+   141,
+   170,
+   66
+  ],
+  "cells": 1582020,
+  "cells_total": 2880900,
+  "min_step": 1.888888888888888e-07,
+  "min_step_axis": "z",
+  "min_step_reason": "feature: layer of structure 2 (ln_rf) 6.0000e-7 m thick at 0.000000e0 m",
+  "worst_grading": 1.2981247803220826,
+  "dt": 6.180538896365361e-16,
+  "steps_100ps": 161799,
+  "memory_gb": 0.16298208,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 0.4661267391
+ },
+ {
+  "metal": "pec",
+  "mesh": "geometry, no skin band",
+  "cells_per_axis": [
+   141,
+   170,
+   74
+  ],
+  "cells": 1773780,
+  "cells_total": 3136980,
+  "min_step": 1.6875487853728844e-07,
+  "min_step_axis": "z",
+  "min_step_reason": "grading: kept within the grading bound next to a smaller cell",
+  "worst_grading": 1.2990370383688936,
+  "dt": 5.531928535659864e-16,
+  "steps_100ps": 180769,
+  "memory_gb": 0.176376768,
+  "fits_rtx_pro_6000": true,
+  "cell_updates_1e12": 0.56706873762
+ }
+]

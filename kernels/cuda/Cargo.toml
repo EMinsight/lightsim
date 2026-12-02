@@ -1,0 +1,42 @@
+[package]
+name = "lightsim-kernels"
+version = "0.1.0"
+edition = "2024"
+description = "lightsim's CUDA GPU kernels (FDTD, RF conformal metal, electro-optic statics), written in Rust and compiled to PTX with NVIDIA cuda-oxide"
+license = "MIT"
+publish = false
+autobins = false
+
+# Standalone cuda-oxide project: built with `cargo oxide build` by
+# scripts/build_kernels.sh, never as part of the host workspace. Each binary
+# target is compiled on its own into one PTX module named after it; the
+# script copies the three into crates/lightsim-cuda/ptx/. The RF and
+# electro-optic kernels are modules of their own so that scenes without them
+# run the same FDTD module, byte for byte.
+[workspace]
+
+# FDTD: the step kernels, materials, sources, monitors, gradients
+# -> lightsim_kernels.ptx
+[[bin]]
+name = "lightsim-kernels"
+path = "src/main.rs"
+
+# RF: the Dey-Mittra correction of cut faces and its surface impedance
+# -> rf_conformal.ptx
+[[bin]]
+name = "rf-conformal"
+path = "src/bin/rf_conformal.rs"
+
+# Electro-optics: 3-D grid statics, matrix-free conjugate gradients
+# -> eo_statics.ptx
+[[bin]]
+name = "eo-statics"
+path = "src/bin/eo_statics.rs"
+
+[dependencies]
+cuda-device = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8046b9e9d696d5ea8e7c068d73061bf8b9b64f64" }
+cuda-host = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8046b9e9d696d5ea8e7c068d73061bf8b9b64f64" }
+cuda-core = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8046b9e9d696d5ea8e7c068d73061bf8b9b64f64" }
+
+[profile.release]
+opt-level = 3

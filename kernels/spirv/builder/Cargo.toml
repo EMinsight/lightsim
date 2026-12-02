@@ -1,0 +1,12 @@
+[package]
+name = "lightsim-spirv-builder"
+version = "0.1.0"
+edition = "2024"
+description = "Builds lightsim's rust-gpu kernels (../) into one SPIR-V module"
+license = "MIT"
+publish = false
+
+[workspace]
+
+[dependencies]
+spirv-builder = "0.11"

@@ -1,0 +1,78 @@
+# Rust checks that fit free runners: clippy on the crates that build without
+# CUDA (warnings are reported, errors fail), every test of lightsim-core
+# and lightsim-fem on the CPU (lightsim-core: about 6 minutes on a 4-core
+# runner, the physics validation cases included) and a build of the
+# command-line program with the portable GPU backend (Vulkan on Linux, Metal
+# on macOS; building needs no GPU, driver or SDK). The CUDA crate's tests and
+# the GPU validation need GPUs and are run by hand (docs/validation.md,
+# docs/guide/portable-gpu.md). There is no rustfmt check: the code base is
+# not rustfmt-formatted. Publishing lives only in workflow.yml.
+
+name: rust
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  clippy:
+    name: clippy (CPU crates)
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - run: cargo clippy --locked -p lightsim-core -p lightsim-fem -p lightsim-cli -p lightsim-py -p lightsim-wgpu --all-targets
+
+  test-core:
+    name: cargo test lightsim-core, lightsim-fem (CPU)
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - run: cargo test --locked -p lightsim-core -p lightsim-fem --no-run
+      - run: cargo test --locked -p lightsim-core -p lightsim-fem
+
+  build-portable:
+    name: build lightsim-cli --features ${{ matrix.feature }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            feature: vulkan
+          - os: macos-15
+            feature: metal
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          key: ${{ matrix.feature }}
+      - run: cargo build --locked -p lightsim-cli --features ${{ matrix.feature }}
+      - run: ./target/debug/lightsim info

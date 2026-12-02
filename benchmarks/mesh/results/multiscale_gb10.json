@@ -1,0 +1,26 @@
+[
+ {
+  "metal": "pec",
+  "device": "cuda:0",
+  "cells_total": 3201000,
+  "dt": 6.001929505085182e-16,
+  "steps": 2000,
+  "seconds": 2.6237096786499023,
+  "mcells_per_s": 2852.4647042747656,
+  "memory_estimate_gb": 0.17972544,
+  "full_run_steps": 166614,
+  "full_run_minutes": 3.11620223965575
+ },
+ {
+  "metal": "gold_rf",
+  "device": "cuda:0",
+  "cells_total": 11265816,
+  "dt": 2.288222848924643e-16,
+  "steps": 2000,
+  "seconds": 8.229944229125977,
+  "mcells_per_s": 3084.5637586858456,
+  "memory_estimate_gb": 0.608883072,
+  "full_run_steps": 437021,
+  "full_run_minutes": 26.602347253979143
+ }
+]

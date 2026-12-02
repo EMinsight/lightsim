@@ -1,0 +1,268 @@
+{
+ "description": "FDTD with the Pockels-perturbed tensor (tensor-grid medium, off-diagonal terms) at +-50 V against the first-order FEM perturbation, the FEM re-solve and the finite-difference mode solver re-solved with the complete tensor (benchmarks/electro_optic/fdtd_perturbation.py). FDTD on one NVIDIA RTX PRO 6000 Blackwell Max-Q; FEM and FD mode solvers on the CPU (Apple M1 Pro).",
+ "meshes": {
+  "40e-9": {
+   "fdtd": {
+    "runs": {
+     "0": {
+      "neff": 1.874453067779541,
+      "seconds": 5.484025478363037,
+      "steps": 3600,
+      "cells": 11610324,
+      "gcells_per_s": 7.621621483143859,
+      "dz": 1.612e-05
+     },
+     "+": {
+      "neff": 1.8736003637313843,
+      "seconds": 5.449357271194458,
+      "steps": 3600,
+      "cells": 11610324,
+      "gcells_per_s": 7.670109394541198,
+      "dz": 1.612e-05
+     },
+     "-": {
+      "neff": 1.875317931175232,
+      "seconds": 5.374798536300659,
+      "steps": 3600,
+      "cells": 11610324,
+      "gcells_per_s": 7.776508480775162,
+      "dz": 1.612e-05
+     },
+     "+d": {
+      "neff": 1.873625636100769,
+      "seconds": 5.623343229293823,
+      "steps": 3600,
+      "cells": 11610324,
+      "gcells_per_s": 7.4327965937175895,
+      "dz": 1.612e-05
+     },
+     "-d": {
+      "neff": 1.8752909898757935,
+      "seconds": 5.167891263961792,
+      "steps": 3600,
+      "cells": 11610324,
+      "gcells_per_s": 8.087857167481808,
+      "dz": 1.612e-05
+     }
+    },
+    "odd": -0.0008587837219238281,
+    "plus": -0.0008527040481567383,
+    "minus": 0.000864863395690918,
+    "odd_diagonal_only": -0.000832676887512207,
+    "dt": 7.626299478123949e-17
+   },
+   "comparison": {
+    "fdtd_odd_vs_first_order": 0.00917667561939206,
+    "fd_odd_vs_first_order": 0.002118359011334281,
+    "fem_resolve_odd_vs_first_order": 1.2914034667632635e-05,
+    "fdtd_diagonal_only_vs_first_order_diagonal_only": 0.010156640045182463,
+    "fd_diagonal_only_vs_first_order_diagonal_only": 0.0039010477174801217,
+    "off_diagonal_share_fem": 0.03134039808543043,
+    "off_diagonal_share_fd": 0.029617229841974124,
+    "off_diagonal_share_fdtd": 0.030399777901165992,
+    "second_order_fdtd": 0.0071443656935853694,
+    "second_order_fd": 0.00088242034839633
+   }
+  },
+  "25e-9": {
+   "fdtd": {
+    "runs": {
+     "0": {
+      "neff": 1.8754483461380005,
+      "seconds": 26.383707523345947,
+      "steps": 5800,
+      "cells": 40449024,
+      "gcells_per_s": 8.89201561199871,
+      "dz": 1.6125e-05
+     },
+     "+": {
+      "neff": 1.8745951652526855,
+      "seconds": 26.153412342071533,
+      "steps": 5800,
+      "cells": 40449024,
+      "gcells_per_s": 8.970314700487673,
+      "dz": 1.6125e-05
+     },
+     "-": {
+      "neff": 1.8763165473937988,
+      "seconds": 26.56889820098877,
+      "steps": 5800,
+      "cells": 40449024,
+      "gcells_per_s": 8.83003643678642,
+      "dz": 1.6125e-05
+     },
+     "+d": {
+      "neff": 1.8746191263198853,
+      "seconds": 26.537254571914673,
+      "steps": 5800,
+      "cells": 40449024,
+      "gcells_per_s": 8.840565574115198,
+      "dz": 1.6125e-05
+     },
+     "-d": {
+      "neff": 1.876291036605835,
+      "seconds": 26.31033945083618,
+      "steps": 5800,
+      "cells": 40449024,
+      "gcells_per_s": 8.916811569017744,
+      "dz": 1.6125e-05
+     }
+    },
+    "odd": -0.0008606910705566406,
+    "plus": -0.0008531808853149414,
+    "minus": 0.0008682012557983398,
+    "odd_diagonal_only": -0.0008359551429748535,
+    "dt": 4.766437173827307e-17
+   },
+   "comparison": {
+    "fdtd_odd_vs_first_order": 0.011418045248752229,
+    "fd_odd_vs_first_order": 0.002118359011334281,
+    "fem_resolve_odd_vs_first_order": 1.2914034667632635e-05,
+    "fdtd_diagonal_only_vs_first_order_diagonal_only": 0.014133634691029684,
+    "fd_diagonal_only_vs_first_order_diagonal_only": 0.0039010477174801217,
+    "off_diagonal_share_fem": 0.03134039808543043,
+    "off_diagonal_share_fd": 0.029617229841974124,
+    "off_diagonal_share_fdtd": 0.028739612188365626,
+    "second_order_fdtd": 0.008825392915605456,
+    "second_order_fd": 0.00088242034839633
+   }
+  },
+  "15e-9": {
+   "fdtd": {
+    "runs": {
+     "0": {
+      "neff": 1.8709160089492798,
+      "seconds": 173.28313660621643,
+      "steps": 9600,
+      "cells": 166872832,
+      "gcells_per_s": 9.244864899003277,
+      "dz": 1.6113098672821697e-05
+     },
+     "+": {
+      "neff": 1.870064616203308,
+      "seconds": 172.98000049591064,
+      "steps": 9600,
+      "cells": 166872832,
+      "gcells_per_s": 9.261065918645732,
+      "dz": 1.6113098672821697e-05
+     },
+     "-": {
+      "neff": 1.871777892112732,
+      "seconds": 173.1650698184967,
+      "steps": 9600,
+      "cells": 166872832,
+      "gcells_per_s": 9.251168199678593,
+      "dz": 1.6113098672821697e-05
+     },
+     "+d": {
+      "neff": 1.8700895309448242,
+      "seconds": 174.29200506210327,
+      "steps": 9600,
+      "cells": 166872832,
+      "gcells_per_s": 9.191352102634811,
+      "dz": 1.6113098672821697e-05
+     },
+     "-d": {
+      "neff": 1.8717514276504517,
+      "seconds": 173.9658818244934,
+      "steps": 9600,
+      "cells": 166872832,
+      "gcells_per_s": 9.20858257032357,
+      "dz": 1.6113098672821697e-05
+     }
+    },
+    "odd": -0.0008566379547119141,
+    "plus": -0.0008513927459716797,
+    "minus": 0.0008618831634521484,
+    "odd_diagonal_only": -0.0008309483528137207,
+    "dt": 2.860045628801605e-17
+   },
+   "comparison": {
+    "fdtd_odd_vs_first_order": 0.006655134786361927,
+    "fd_odd_vs_first_order": 0.002118359011334281,
+    "fem_resolve_odd_vs_first_order": 1.2914034667632635e-05,
+    "fdtd_diagonal_only_vs_first_order_diagonal_only": 0.008059679231917638,
+    "fd_diagonal_only_vs_first_order_diagonal_only": 0.0039010477174801217,
+    "off_diagonal_share_fem": 0.03134039808543043,
+    "off_diagonal_share_fd": 0.029617229841974124,
+    "off_diagonal_share_fdtd": 0.02998886724185912,
+    "second_order_fdtd": 0.006163766480740318,
+    "second_order_fd": 0.00088242034839633
+   }
+  }
+ },
+ "fem": {
+  "seconds": 2.117643117904663,
+  "neff": 1.8644889081431446,
+  "first_order": -0.0008509746040223741,
+  "first_order_diagonal_only": -0.0008243047211717214,
+  "resolve_plus": -0.0008502263507934593,
+  "resolve_minus": 0.0008517448362823643,
+  "resolve_odd": -0.0008509855935379118
+ },
+ "fd_mode_solver": {
+  "step": 2e-08,
+  "seconds": 206.02018427848816,
+  "neff": {
+   "0": 1.8661330765059538,
+   "+": 1.8652810501495172,
+   "-": 1.8669866046970036,
+   "+d": 1.8653055361233737,
+   "-d": 1.8669605768698192
+  },
+  "odd": -0.0008527772737432215,
+  "plus": -0.0008520263564366637,
+  "minus": 0.0008535281910497794,
+  "odd_diagonal_only": -0.0008275203732227565
+ },
+ "V0": 50.0,
+ "wavelength": 1.55e-06,
+ "length": 2.6e-05,
+ "cpu_reference_40nm": {
+  "device": "CPU (Apple M1 Pro)",
+  "runs": {
+   "0": {
+    "neff": 1.874453067779541,
+    "seconds": 712.8146018981934,
+    "steps": 3600,
+    "cells": 11610324,
+    "gcells_per_s": 0.05863679880953058,
+    "dz": 1.612e-05
+   },
+   "+": {
+    "neff": 1.8736003637313843,
+    "seconds": 666.1622040271759,
+    "steps": 3600,
+    "cells": 11610324,
+    "gcells_per_s": 0.06274322702086967,
+    "dz": 1.612e-05
+   },
+   "-": {
+    "neff": 1.875317931175232,
+    "seconds": 686.9499001502991,
+    "steps": 3600,
+    "cells": 11610324,
+    "gcells_per_s": 0.060844562887126294,
+    "dz": 1.612e-05
+   },
+   "+d": {
+    "neff": 1.873625636100769,
+    "seconds": 683.2581839561462,
+    "steps": 3600,
+    "cells": 11610324,
+    "gcells_per_s": 0.06117331249219648,
+    "dz": 1.612e-05
+   },
+   "-d": {
+    "neff": 1.8752909898757935,
+    "seconds": 718.0986738204956,
+    "steps": 3600,
+    "cells": 11610324,
+    "gcells_per_s": 0.058205324593661775,
+    "dz": 1.612e-05
+   }
+  },
+  "odd": -0.0008587837219238281,
+  "max_abs_neff_difference_vs_gpu": 0.0
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "comment": "3-D grid statics of the micro-MZI of wang2018_oe_mzm.json with finite electrodes (60 um long: 0..30 um with an insulating mirror plane at z = 0), a modulator-sized grid for CPU and GPU solves to the same relative residual; the optical overlap at the mid-plane z = 0.",
+ "wavelength": 1.55e-06,
+ "device": {
+  "tfln": {
+   "crystal": "LiNbO3",
+   "cut": "x-cut",
+   "film": 7e-07,
+   "slab": 3e-07,
+   "width_top": 9e-07,
+   "sidewall": 70,
+   "box_thickness": 2e-06,
+   "substrate": 1e-05,
+   "cladding": 1e-06,
+   "gap": 3.5e-06,
+   "signal_width": 1e-05,
+   "ground_width": 2e-05,
+   "metal_thickness": 3e-07,
+   "metal": "Au",
+   "air": 1e-05,
+   "two_arms": true,
+   "rib_size": 3e-08,
+   "metal_size": 8e-08,
+   "max_size": 3e-06
+  }
+ },
+ "rf": {
+  "route": "grid-3d",
+  "drive": {
+   "signal": 1.0,
+   "ground1": 0.0,
+   "ground2": 0.0
+  },
+  "grid": {
+   "h_fine": 2.5e-08,
+   "h_coarse": 2e-07,
+   "fine": [
+    -9e-06,
+    -5e-07,
+    9e-06,
+    9e-07
+   ],
+   "z": [
+    0.0,
+    5e-07,
+    1e-06,
+    1.5e-06,
+    2e-06,
+    2.4999999999999998e-06,
+    3e-06,
+    3.5e-06,
+    4e-06,
+    4.5e-06,
+    4.9999999999999996e-06,
+    5.5e-06,
+    6e-06,
+    6.5e-06,
+    7e-06,
+    7.499999999999999e-06,
+    8e-06,
+    8.5e-06,
+    9e-06,
+    9.499999999999999e-06,
+    9.999999999999999e-06,
+    1.05e-05,
+    1.1e-05,
+    1.15e-05,
+    1.2e-05,
+    1.2499999999999999e-05,
+    1.3e-05,
+    1.35e-05,
+    1.4e-05,
+    1.45e-05,
+    1.4999999999999999e-05,
+    1.55e-05,
+    1.6e-05,
+    1.6499999999999998e-05,
+    1.7e-05,
+    1.75e-05,
+    1.8e-05,
+    1.85e-05,
+    1.8999999999999998e-05,
+    1.95e-05,
+    1.9999999999999998e-05,
+    2.05e-05,
+    2.1e-05,
+    2.1499999999999997e-05,
+    2.2e-05,
+    2.2499999999999998e-05,
+    2.3e-05,
+    2.35e-05,
+    2.4e-05,
+    2.45e-05,
+    2.4999999999999998e-05,
+    2.55e-05,
+    2.6e-05,
+    2.65e-05,
+    2.7e-05,
+    2.7499999999999998e-05,
+    2.8e-05,
+    2.8499999999999998e-05,
+    2.9e-05,
+    2.95e-05,
+    2.9999999999999997e-05,
+    3.05e-05,
+    3.1e-05,
+    3.15e-05,
+    3.2e-05,
+    3.25e-05,
+    3.2999999999999996e-05,
+    3.35e-05,
+    3.4e-05,
+    3.45e-05,
+    3.5e-05,
+    3.5499999999999996e-05,
+    3.6e-05,
+    3.65e-05,
+    3.7e-05,
+    3.75e-05,
+    3.7999999999999995e-05,
+    3.85e-05,
+    3.9e-05,
+    3.95e-05,
+    3.9999999999999996e-05
+   ],
+   "z_sample": 0.0,
+   "tol": 1e-08,
+   "device": "cpu",
+   "solids": [
+    {
+     "name": "signal",
+     "material": "Au",
+     "rect": [
+      -5e-06,
+      3e-07,
+      5e-06,
+      6e-07
+     ],
+     "priority": 0,
+     "z": [
+      0.0,
+      3e-05
+     ]
+    },
+    {
+     "name": "ground1",
+     "material": "Au",
+     "rect": [
+      -2.85e-05,
+      3e-07,
+      -8.5e-06,
+      6e-07
+     ],
+     "priority": 0,
+     "z": [
+      0.0,
+      3e-05
+     ]
+    },
+    {
+     "name": "ground2",
+     "material": "Au",
+     "rect": [
+      8.5e-06,
+      3e-07,
+      2.85e-05,
+      6e-07
+     ],
+     "priority": 0,
+     "z": [
+      0.0,
+      3e-05
+     ]
+    }
+   ]
+  }
+ },
+ "waveguides": [
+  {
+   "name": "arm1",
+   "window": [
+    -8.75e-06,
+    -1.2e-06,
+    -5.75e-06,
+    1.9e-06
+   ],
+   "polarization": "te",
+   "mesh_size": 1e-07,
+   "refine": [
+    [
+     [
+      "rib1"
+     ],
+     2.5e-08
+    ]
+   ]
+  },
+  {
+   "name": "arm2",
+   "window": [
+    5.75e-06,
+    -1.2e-06,
+    8.75e-06,
+    1.9e-06
+   ],
+   "polarization": "te",
+   "mesh_size": 1e-07,
+   "refine": [
+    [
+     [
+      "rib2"
+     ],
+     2.5e-08
+    ]
+   ]
+  }
+ ],
+ "checks": {
+  "diagonal_only": false
+ },
+ "modulator": {
+  "arms": [
+   "arm1",
+   "arm2"
+  ],
+  "length": 0.002
+ }
+}

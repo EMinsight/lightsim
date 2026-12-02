@@ -1,0 +1,18 @@
+{
+  "comment": "x-cut thin-film LiNbO3 micro-MZI of C. Wang, M. Zhang, B. Stern, M. Lipson, M. Loncar, Opt. Express 26, 1547 (2018): top width 900 nm, rib height 400 nm, slab 300 nm, gold electrodes with a 3.5 um gap, SiO2 cladding, push-pull, 2 mm. Not given in the paper (assumed): buried oxide 2 um on Si, cladding 1 um, sidewall 70 deg, electrodes 0.3 um thick, signal 10 um, grounds 20 um wide.",
+  "wavelength": 1.55e-6,
+  "device": {"tfln": {
+    "crystal": "LiNbO3", "cut": "x-cut",
+    "film": 700e-9, "slab": 300e-9, "width_top": 900e-9, "sidewall": 70,
+    "box_thickness": 2e-6, "substrate": 10e-6, "cladding": 1e-6,
+    "gap": 3.5e-6, "signal_width": 10e-6, "ground_width": 20e-6, "metal_thickness": 0.3e-6, "metal": "Au",
+    "air": 10e-6, "two_arms": true, "rib_size": 30e-9, "metal_size": 80e-9, "max_size": 3e-6
+  }},
+  "rf": {"route": "fem-2d", "drive": {"signal": 1.0, "ground1": 0.0, "ground2": 0.0}},
+  "waveguides": [
+    {"name": "arm1", "window": [-8.75e-6, -1.2e-6, -5.75e-6, 1.9e-6], "polarization": "te", "mesh_size": 0.1e-6, "refine": [[["rib1"], 25e-9]]},
+    {"name": "arm2", "window": [5.75e-6, -1.2e-6, 8.75e-6, 1.9e-6], "polarization": "te", "mesh_size": 0.1e-6, "refine": [[["rib2"], 25e-9]]}
+  ],
+  "checks": {"diagonal_only": true, "resolve_voltage": 10.0},
+  "modulator": {"arms": ["arm1", "arm2"], "length": 2e-3}
+}

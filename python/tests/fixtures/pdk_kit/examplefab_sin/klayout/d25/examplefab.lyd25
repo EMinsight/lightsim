@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<klayout-macro>
+ <category>d25</category>
+ <interpreter>dsl</interpreter>
+ <dsl-interpreter-name>d25-dsl-xml</dsl-interpreter-name>
+ <text>
+# synthetic: a 0.3 um nitride core with a partial etch, and a heater
+sin = input(10, 0)
+etch = input(11, 0)
+core = sin - etch
+z(core, zstart: 0.0, zstop: 0.3, name: 'core: sin 10/0')
+z(sin &amp; etch, zstart: 0.0, height: 0.1, name: 'slab: sin 11/0')
+z(input(20), zstart: 1.5, zstop: 1.7, name: 'heater: tin 20/0')
+</text>
+</klayout-macro>

@@ -1,0 +1,41 @@
+[
+ {
+  "device": "cuda:0",
+  "backend": "cuda:0 (NVIDIA GB10, fused)",
+  "step_m": 0.00125,
+  "cells": 23975424,
+  "steps": 10491,
+  "dt_s": 2.3832185869137067e-12,
+  "steps_per_period_1GHz": 419.6006213995715,
+  "seconds": 82.846152234,
+  "gcells_per_s": 3.036063430846627,
+  "gpu_processes_before": [
+   "process, 15476 MiB"
+  ],
+  "gpu_processes_after": [
+   "process, 16697 MiB",
+   "process, 447 MiB"
+  ],
+  "max_directivity": 1.6377485129510085
+ },
+ {
+  "device": "cuda:0",
+  "backend": "cuda:0 (NVIDIA GB10, fused)",
+  "step_m": 0.00125,
+  "cells": 23975424,
+  "steps": 10491,
+  "dt_s": 2.3832185869137067e-12,
+  "steps_per_period_1GHz": 419.6006213995715,
+  "seconds": 80.488756245,
+  "gcells_per_s": 3.1249852143121535,
+  "gpu_processes_before": [
+   "process, 16697 MiB",
+   "process, 170 MiB"
+  ],
+  "gpu_processes_after": [
+   "process, 16697 MiB",
+   "process, 262 MiB"
+  ],
+  "max_directivity": 1.6377485129510085
+ }
+]

@@ -1,0 +1,89 @@
+{
+ "what": "copper cavity energies (two monitors) of the GPU energy monitor: device sums (tip) against the recording reduced on the host (main c4d1554), RTX PRO 6000",
+ "rows": [
+  {
+   "check": "gpu_energy1",
+   "refinement": "m1",
+   "fused": "1",
+   "samples": 24262,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_energy1",
+   "refinement": "m1",
+   "fused": "0",
+   "samples": 24262,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_energy1",
+   "refinement": "m2",
+   "fused": "1",
+   "samples": 27294,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_energy1",
+   "refinement": "m2",
+   "fused": "0",
+   "samples": 27294,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job3",
+   "refinement": "m1",
+   "fused": "1",
+   "samples": 24262,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job3",
+   "refinement": "m1",
+   "fused": "0",
+   "samples": 24262,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job3",
+   "refinement": "m2",
+   "fused": "1",
+   "samples": 27294,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job3",
+   "refinement": "m2",
+   "fused": "0",
+   "samples": 27294,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job5",
+   "refinement": "m1",
+   "fused": "1",
+   "samples": 24262,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job5",
+   "refinement": "m1",
+   "fused": "0",
+   "samples": 24262,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job5",
+   "refinement": "m2",
+   "fused": "1",
+   "samples": 27294,
+   "result": "identical"
+  },
+  {
+   "check": "gpu_job5",
+   "refinement": "m2",
+   "fused": "0",
+   "samples": 27294,
+   "result": "identical"
+  }
+ ]
+}

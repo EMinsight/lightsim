@@ -1,0 +1,27 @@
+{
+  "comment": "z-cut thin-film LiNbO3 microring of I. Krasnokutska, J.-L. J. Tambasco, A. Peruzzo, Sci. Rep. 9, 11086 (2019): 500 nm film on 2 um SiO2 on a LiNbO3 substrate, rib top width 650 nm, bottom 840 nm, height 350 nm (slab 150 nm, sidewall 75 deg), 3 um PECVD SiO2 cladding, top electrode (Cr/Al, 0.5 um) on the cladding 3 um above the waveguide, bottom ground-plane electrode (Cr/Au/Cr), ring radius 70 um, TM mode; measured 3 pm/V. Not given in the paper (assumed): the top electrode covers the whole ring and is 10 um wide; the ground plane lies under the buried oxide.",
+  "wavelength": 1.55e-6,
+  "section": {
+    "shapes": [
+      {"name": "air", "material": "air", "rect": [-20e-6, -8e-6, 20e-6, 12e-6], "priority": 100},
+      {"name": "substrate", "material": "crystal", "rect": [-20e-6, -8e-6, 20e-6, -2.12e-6], "priority": 50},
+      {"name": "ground", "material": "metal", "rect": [-20e-6, -2.12e-6, 20e-6, -2.0e-6], "priority": 0},
+      {"name": "box", "material": "SiO2", "rect": [-20e-6, -2.0e-6, 20e-6, 0.0], "priority": 50},
+      {"name": "cladding", "material": "SiO2", "rect": [-20e-6, 0.0, 20e-6, 3.5e-6], "priority": 60},
+      {"name": "slab", "material": "crystal", "rect": [-20e-6, 0.0, 20e-6, 0.15e-6], "priority": 20},
+      {"name": "rib1", "material": "crystal", "trapezoid": {"center": 0.0, "bottom": 0.15e-6, "top": 0.5e-6, "width_top": 0.65e-6, "angle": 75.0}, "priority": 10},
+      {"name": "signal", "material": "metal", "rect": [-5e-6, 3.5e-6, 5e-6, 4.0e-6], "priority": 0}
+    ],
+    "materials": {
+      "crystal": {"crystal": "LiNbO3", "orientation": "z-cut"},
+      "metal": {"conductor": true, "conductivity": 3.5e7}
+    },
+    "mesh": {"size": 2e-6, "grading": 0.3, "refine": [[["rib1"], 30e-9], [["signal", "ground"], 100e-9]]}
+  },
+  "rf": {"route": "fem-2d", "drive": {"signal": 1.0, "ground": 0.0}},
+  "waveguides": [
+    {"name": "ring", "window": [-1.6e-6, -1.0e-6, 1.6e-6, 1.6e-6], "polarization": "tm", "mesh_size": 0.08e-6, "refine": [[["rib1"], 25e-9]], "bend_radius": 70e-6, "bend_axis": 0.0}
+  ],
+  "checks": {"diagonal_only": true, "group_index": true},
+  "ring": {"waveguide": "ring", "coverage": 1.0}
+}

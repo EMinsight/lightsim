@@ -1,0 +1,20 @@
+[package]
+name = "lightsim-kernels-spirv-f64"
+version = "0.1.0"
+edition = "2024"
+description = "lightsim's double-precision Vulkan kernels (gain media populations), Rust compiled to SPIR-V with rust-gpu"
+license = "MIT"
+publish = false
+
+# A second module: it declares the Float64 capability, which Metal and some
+# Vulkan GPUs lack, so it is loaded only for plans that need it.
+[workspace]
+
+[lib]
+crate-type = ["dylib"]
+
+[dependencies]
+spirv-std = "0.11"
+
+[lints.rust]
+unexpected_cfgs = { level = "allow", check-cfg = ['cfg(target_arch, values("spirv"))'] }

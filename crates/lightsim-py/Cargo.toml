@@ -1,0 +1,41 @@
+[package]
+name = "lightsim-py"
+description = "Python bindings for lightsim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+
+[features]
+default = []
+cuda = ["dep:lightsim-cuda", "dep:cuda-core", "lightsim-eo/cuda"]
+# Double precision on the CPU (lightsim-core/f64), arrays in float64; cannot
+# be combined with cuda.
+f64 = ["lightsim-core/f64"]
+# Portable GPU backend through wgpu: device="vulkan:N" (any Vulkan GPU) and,
+# on macOS, device="metal:N". `vulkan` and `metal` are aliases.
+wgpu = ["dep:lightsim-wgpu"]
+vulkan = ["wgpu"]
+metal = ["wgpu"]
+# Deliberately broken variants for showing that the validation cases catch
+# them (LIGHTSIM_RF_BREAK, see CONTRIBUTING.md); never in a release build.
+break-switches = ["lightsim-core/break-switches"]
+
+[dependencies]
+lightsim-core = { path = "../lightsim-core" }
+lightsim-fem = { path = "../lightsim-fem" }
+lightsim-eo = { path = "../lightsim-eo" }
+lightsim-cuda = { path = "../lightsim-cuda", optional = true }
+lightsim-wgpu = { path = "../lightsim-wgpu", optional = true }
+cuda-core = { workspace = true, optional = true }
+anyhow.workspace = true
+serde_json.workspace = true
+num-complex.workspace = true
+rayon.workspace = true
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py310"] }
+numpy = "0.30"

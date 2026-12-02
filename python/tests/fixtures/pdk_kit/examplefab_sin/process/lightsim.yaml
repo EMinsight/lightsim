@@ -1,0 +1,25 @@
+# Synthetic process description for the examplefab_sin test kit (made-up numbers).
+version: 2
+name: examplefab_sin
+wavelength_um: 1.55
+background: sio2
+layers:
+  box:    {zmin: -2.0, thickness: 2.0, material: sio2}
+  clad:   {zmin: 0.0, thickness: 2.0, material: sio2}
+  core:   {layer: "SIN - SIN_ETCH", zmin: 0.0, thickness: 0.3, material: sin, sidewall_angle: 8.0, width_to_z: 0.0, mesh_order: 1}
+  slab:   {layer: "SIN & SIN_ETCH", zmin: 0.0, thickness: 0.1, material: sin, mesh_order: 2}
+  heater: {layer: HEATER, zmin: 1.5, thickness: 0.2, material: tin, mesh_order: 2}
+materials:
+  sio2: {lightsim: SiO2}
+  sin:  {nk_file: sin_nk.csv}
+cross_sections:
+  strip: {width: 1.0, layer: SIN}
+ports: {convention: pins, pin_layer: PINREC, label_layer: PINTEXT, port_layer: SIN}
+tolerances:
+  source: "synthetic numbers for tests, not from any kit"
+  width: {core: 0.02}
+  thickness: {core: 0.005}
+  etch_depth: {slab: 0.004}
+  sidewall_angle: {core: 1.0}
+  overlay: {heater: 0.05}
+  index: {sin: 0.002}

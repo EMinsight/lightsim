@@ -1,0 +1,20 @@
+[package]
+name = "lightsim-wgpu"
+description = "lightsim portable GPU backend: rust-gpu kernels (Rust -> SPIR-V) run through wgpu on Vulkan (AMD, NVIDIA, Intel) and Metal (Apple)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+lightsim-core = { path = "../lightsim-core" }
+anyhow.workspace = true
+log.workspace = true
+num-complex.workspace = true
+# Vulkan and Metal through wgpu; the kernels are SPIR-V, translated by naga
+# (to MSL on Metal). The Vulkan loader is opened at run time: building needs
+# no SDK.
+wgpu = { version = "30", default-features = false, features = ["vulkan", "metal", "spirv", "std", "parking_lot"] }
+naga = { version = "30", default-features = false, features = ["spv-in"] }
+pollster = "0.4"

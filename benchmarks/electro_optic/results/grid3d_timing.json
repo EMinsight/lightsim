@@ -1,0 +1,9 @@
+{
+ "problem": "3-D grid statics of the micro-MZI (specs/wang2018_oe_mzm_grid3d.json): 60 um electrodes, 14,017,536 nodes, 25 nm cells in the gaps, Jacobi PCG to ||r||/||b|| = 1e-8",
+ "runs": [
+  {"device": "CPU, NVIDIA GB10 (20 Arm cores)", "iterations": 3535, "residual": 9.987892066102986e-09, "solve_seconds": 66.93, "VpiL_Vcm": 1.5771809275826745, "dneff_dV_arm1": 2.4569357865352845e-05, "notes": "outside any GPU reservation, CUDA_VISIBLE_DEVICES empty"},
+  {"device": "GPU, NVIDIA GB10", "iterations": 3535, "residual": 9.987892066089769e-09, "solve_seconds": 35.33, "VpiL_Vcm": 1.577180927582672, "dneff_dV_arm1": 2.4569357865352848e-05, "notes": "one card through the queue; another process held 18 GB of the GPU's memory during the run (it was idle, 0 % before); GPU utilisation 90-100 % in 17 of 20 samples"},
+  {"device": "GPU, NVIDIA RTX PRO 6000 Blackwell Max-Q (one card; both cards held)", "iterations": 3535, "residual": 9.987892066089769e-09, "solve_seconds": 5.20, "VpiL_Vcm": 1.577180927582672, "dneff_dV_arm1": 2.4569357865352875e-05, "notes": "only desktop processes on the cards (about 0.9 GB together), 0 % utilisation before"}
+ ],
+ "two_d_route_VpiL_Vcm": 1.584
+}

@@ -1,0 +1,26 @@
+[package]
+name = "lightsim-kernels-spirv"
+version = "0.1.0"
+edition = "2024"
+description = "lightsim FDTD GPU kernels for Vulkan, written in Rust and compiled to SPIR-V with rust-gpu"
+license = "MIT"
+publish = false
+
+# Standalone rust-gpu project: built by `builder/` (scripts/build_spirv.sh)
+# with the nightly toolchain rust-gpu pins, never as part of the host
+# workspace. The SPIR-V module is copied into crates/lightsim-wgpu/spirv/.
+[workspace]
+
+[lib]
+crate-type = ["dylib"]
+
+[features]
+# The fused-step tiles that only launch-shape sweeps use (LIGHTSIM_TILE):
+# off for the committed module (src/fused.rs).
+tile-sweep = []
+
+[dependencies]
+spirv-std = "0.11"
+
+[lints.rust]
+unexpected_cfgs = { level = "allow", check-cfg = ['cfg(target_arch, values("spirv"))'] }

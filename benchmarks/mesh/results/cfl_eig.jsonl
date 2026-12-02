@@ -1,0 +1,11 @@
+{"mesh": "uniform", "unknowns": 1703, "worst_ratio": 1.0, "dt_exact": 0.586481078566359, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.0260757835906344}
+{"mesh": "graded 1.1", "unknowns": 2402, "worst_ratio": 1.1000000000000008, "dt_exact": 0.6511031503718626, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.1391350882951763}
+{"mesh": "graded 1.1, fine cells apart", "unknowns": 2660, "worst_ratio": 1.1000000000000012, "dt_exact": 0.6511031503721726, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.1391350882957187}
+{"mesh": "graded 1.3", "unknowns": 2402, "worst_ratio": 1.3000000000000005, "dt_exact": 0.6894198493952244, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.206171926160618}
+{"mesh": "graded 1.3, fine cells apart", "unknowns": 2660, "worst_ratio": 1.3000000000000065, "dt_exact": 0.6894198493952249, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.2061719261606192}
+{"mesh": "graded 1.5", "unknowns": 2402, "worst_ratio": 1.5, "dt_exact": 0.709008485945798, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.24044315217738}
+{"mesh": "graded 1.5, fine cells apart", "unknowns": 2660, "worst_ratio": 1.5, "dt_exact": 0.709008485945798, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.24044315217738}
+{"mesh": "graded 2.0", "unknowns": 2402, "worst_ratio": 2.0, "dt_exact": 0.7356889483513493, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.2871218556681339}
+{"mesh": "graded 2.0, fine cells apart", "unknowns": 2660, "worst_ratio": 2.0, "dt_exact": 0.7356889483511605, "dt_formula": 0.5773502691896258, "dt_code": 0.5715767664977296, "margin": 1.2871218556678035}
+{"mesh": "sliver 0.05 between 1", "unknowns": 1886, "worst_ratio": 20.00000000000007, "dt_exact": 0.2158571296046819, "dt_formula": 0.04987546680538146, "dt_code": 0.049376712137327645, "margin": 4.37163837487468}
+{"mesh": "thirds rule, h 0.3 graded 1.3", "unknowns": 2069, "worst_ratio": 1.5838264299802756, "dt_exact": 0.30500563374401274, "dt_formula": 0.2761723853694969, "dt_code": 0.2734106615158019, "margin": 1.1155586693402766}
