@@ -296,7 +296,9 @@ rule above is the same for both choices.
   of every body exactly, wherever its faces fall inside a cell.
 
 ```python
-sim = ls.Simulation(..., subpixel_weighting="tent")
+sim = ls.Simulation(min=[0, -1.5 * um, -1.0 * um], max=[2 * um, 1.5 * um, 1.0 * um],
+                    mesh=ls.UniformMesh(40e-9), run_time=100e-15, background="sio2",
+                    subpixel_weighting="tent")
 ```
 
 On the command line, `lightsim run SPEC.json --subpixel-weighting tent`
@@ -370,7 +372,7 @@ kernels rather than updating cells. `lightsim.run_many` runs a list of
 simulations together and returns their results in the order given, each one
 bit for bit what `sim.run(device)` returns:
 
-```python
+```text
 results = ls.run_many(sims)                       # CPU: one simulation per core
 results = ls.run_many(sims, device="cuda:0", workers=4)   # four at a time on one GPU
 results = ls.run_many(sims, device=["cuda:0", "cuda:1"])

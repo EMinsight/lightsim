@@ -18,8 +18,12 @@ adaptive driver (`Simulation.run_adaptive`) refines.
 
 ```python
 import lightsim as ls
+from lightsim.spec import um
 
-sim = ls.Simulation(min=..., max=..., mesh=ls.GeometryMesh(1.55e-6, steps_per_wavelength=20), run_time=...)
+# a silicon wire in oxide
+sim = ls.Simulation(min=[0, -1.5 * um, -1.0 * um], max=[2 * um, 1.5 * um, 1.0 * um],
+                    mesh=ls.GeometryMesh(1.55 * um, steps_per_wavelength=20), run_time=100e-15, background="sio2")
+sim.add_structure(ls.Box([-1, -0.225 * um, -0.11 * um], [1, 0.225 * um, 0.11 * um]), "si")
 print(sim.mesh_report())       # cells, smallest cell and why, time step, memory
 sim.mesh_report().plot()       # cell size along each axis, coloured by rule
 ```
@@ -330,10 +334,22 @@ every mesh type.
 ## Adaptive refinement
 
 ```python
-res = sim.run_adaptive(lambda r: r.flux("t"), tolerance=1e-3, max_cells=20_000_000)
+# transmission of a thin silicon film at normal incidence, in 2-D
+f0 = ls.C0 / (1.0 * um)
+film = ls.Simulation(min=(0.0, -1.5 * um), max=(0.1 * um, 1.5 * um), mesh=ls.GeometryMesh(1.0 * um, 8),
+                     run_time=80e-15, dimensions=2, polarization="te")
+film.set_boundaries(x=(ls.PERIODIC, ls.PERIODIC), y=(ls.PML(), ls.PML()))
+film.add_structure(ls.Box((-1.0, -0.06 * um, -1.0), (1.0, 0.06 * um, 1.0)), "si")
+film.add_source(ls.PlaneWave(axis=1, position=1.0 * um, direction="-", polarization="Ex",
+                             signal=ls.GaussianPulse(f0, 0.3 * f0)))
+film.add_monitor(ls.FluxMonitor("t", 1, -1.0 * um, (-1.0, -1.0, -1.0), (1.0, 1.0, 1.0), [f0]))
+
+res = film.run_adaptive(lambda r: r.flux("t"), tolerance=0.02, max_passes=4)
 print(res)            # one line per pass: cells, smallest cell, run time, change, error estimate
 res.mesh              # the final mesh: reuse it for related runs
 ```
+
+`max_cells=20_000_000` bounds the size of the refined grid in a 3-D run.
 
 or `lightsim run spec.json --adapt flux:t --tolerance 1e-3 [--check-factor 1.5] --history passes.json`.
 

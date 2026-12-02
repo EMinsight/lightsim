@@ -330,9 +330,16 @@ leaves a few tenths of a per cent of each wave in the other at 3 % detuning;
 give the monitor a profile that follows the band where that matters:
 
 ```python
-mode = ls.solve_modes(sim, 0, x, pmin, pmax, f0, num_modes=1)[0]
-profile = ls.profile_over_band(sim, 0, x, pmin, pmax, mode.profile, freqs)
-sim.add_monitor(ModeMonitor("out", 0, x, pmin, pmax, freqs, [profile]))
+# a silicon wire in oxide, read from 1.50 to 1.60 um on the plane x = 3 um
+wire = ls.Simulation(min=[0, -1.5 * um, -1.0 * um], max=[4 * um, 1.5 * um, 1.0 * um],
+                     mesh=ls.UniformMesh(40e-9), run_time=200e-15, background="sio2")
+wire.add_structure(ls.Box([-1, -0.225 * um, -0.11 * um], [1, 0.225 * um, 0.11 * um]), "si")
+band = ls.C0 / (np.linspace(1.50, 1.60, 11) * um)
+x_out, pmin, pmax = 3 * um, [3 * um, -1.2 * um, -0.8 * um], [3 * um, 1.2 * um, 0.8 * um]
+
+mode = ls.solve_modes(wire, 0, x_out, pmin, pmax, ls.C0 / (1.55 * um), num_modes=1)[0]
+profile = ls.profile_over_band(wire, 0, x_out, pmin, pmax, mode.profile, band)
+wire.add_monitor(ls.ModeMonitor("out", 0, x_out, pmin, pmax, band, [profile]))
 ```
 
 `profile_over_band` solves the same mode at two or three more frequencies
