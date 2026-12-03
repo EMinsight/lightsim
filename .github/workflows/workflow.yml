@@ -213,6 +213,8 @@ jobs:
           source "$RUNNER_TEMP/venv/bin/activate"
           python -m pip install -q dist/*.whl pytest matplotlib
           cp -r python/tests "$RUNNER_TEMP/tests"
+          # the worked examples of the quantum module, with their device data (tests/quantum reads them)
+          mkdir -p "$RUNNER_TEMP/examples" && cp -r examples/quantum "$RUNNER_TEMP/examples/quantum"
           cd "$RUNNER_TEMP"
           python "$GITHUB_WORKSPACE/.github/scripts/smoke_test.py"
           python -m pytest tests -q -p no:cacheprovider --durations=15 -k "$PYTEST_FAST"

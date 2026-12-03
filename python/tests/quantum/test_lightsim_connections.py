@@ -4,8 +4,16 @@ lightsim-examples scripts computed from the same device data."""
 import sys
 from pathlib import Path
 
+import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "examples" / "quantum" / "lightsim"))
+# The worked connections and their device data are in examples/quantum/lightsim
+# of the repository: three folders up from here in a checkout, two when the
+# tests and the examples folder are copied side by side (the wheel tests).
+_here = Path(__file__).resolve()
+_found = [d for d in (_here.parents[k] / "examples" / "quantum" / "lightsim" for k in (3, 2)) if (d / "connections.py").is_file()]
+if not _found:
+    pytest.skip("examples/quantum/lightsim (the worked connections and their data) is not next to the tests", allow_module_level=True)
+sys.path.insert(0, str(_found[0]))
 import connections  # noqa: E402
 
 
