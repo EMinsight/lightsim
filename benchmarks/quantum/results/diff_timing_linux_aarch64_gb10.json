@@ -1,0 +1,71 @@
+{
+ "machine": "aarch64",
+ "rows": [
+  {
+   "case": "3 modes, heralds (2, 2), signal cutoff 20",
+   "route": "state vector",
+   "lightsim_quantum_s": 5.790404975414276e-05,
+   "lightsim_quantum_std_s": 0.00046268373296058586,
+   "fidelity": 0.6191533694689844,
+   "mrmustard_s": 0.008524533128365874,
+   "mrmustard_std_s": 0.5071458065028764,
+   "mrmustard_fidelity": 0.619153369470185
+  },
+  {
+   "case": "3 modes, heralds (2, 2), signal cutoff 20",
+   "route": "density matrix (10 % loss)",
+   "lightsim_quantum_s": 0.0008323187939822674,
+   "lightsim_quantum_std_s": 0.0004185425589068077,
+   "fidelity": 0.37499811694084784,
+   "mrmustard_s": 0.020215477095916867,
+   "mrmustard_std_s": 0.20738916254809742,
+   "mrmustard_fidelity": 0.374998116944522
+  },
+  {
+   "case": "3 modes, heralds (5, 7), signal cutoff 40",
+   "route": "state vector",
+   "lightsim_quantum_s": 8.79999715834856e-05,
+   "lightsim_quantum_std_s": 4.116268046203447e-05,
+   "fidelity": 0.06535469998794616,
+   "mrmustard_s": 0.009136548032984138,
+   "mrmustard_std_s": 0.00029906925011609966,
+   "mrmustard_fidelity": 0.06535469998794664
+  },
+  {
+   "case": "3 modes, heralds (5, 7), signal cutoff 40",
+   "route": "density matrix (10 % loss)",
+   "lightsim_quantum_s": 0.11696440307423472,
+   "lightsim_quantum_std_s": 0.002704444301753042,
+   "fidelity": 0.06027778943301828,
+   "mrmustard_s": 0.8573799210134894,
+   "mrmustard_std_s": 0.004590210354598473,
+   "mrmustard_fidelity": 0.06027778943301843
+  },
+  {
+   "case": "4 modes, heralds (3, 3, 4), signal cutoff 30",
+   "route": "state vector",
+   "lightsim_quantum_s": 0.00019854307174682617,
+   "lightsim_quantum_std_s": 0.00010684977572995367,
+   "fidelity": 0.33371587829866295,
+   "mrmustard_s": 0.009120131842792034,
+   "mrmustard_std_s": 0.17715480914367238,
+   "mrmustard_fidelity": 0.33371595136398663
+  },
+  {
+   "case": "4 modes, heralds (3, 3, 4), signal cutoff 30",
+   "route": "density matrix (10 % loss)",
+   "lightsim_quantum_s": 0.16625164914876223,
+   "lightsim_quantum_std_s": 0.011105180638364319,
+   "fidelity": 0.29203330398266064,
+   "mrmustard_s": 1.8783156839199364,
+   "mrmustard_std_s": 0.2823790437948263,
+   "mrmustard_fidelity": 0.2920333250610071
+  },
+  {
+   "case": "post-selected CNOT, 6 x 6 lossy matrix, value + gradient",
+   "route": "permanents",
+   "lightsim_quantum_s": 0.00021527893841266632,
+   "lightsim_quantum_std_s": 0.0015045778678128316
+  }
+ ]
+}

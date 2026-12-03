@@ -1,0 +1,300 @@
+{
+ "info": {
+  "machine": "aarch64",
+  "cpu_count": 20,
+  "threads": 20,
+  "affinity": 20,
+  "load_before": 0.5048828125,
+  "load_after": 4.14599609375,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.21.0",
+   "perceval": "1.3.1",
+   "strawberryfields": "0.23.0",
+   "numba": "0.68.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 8
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.000179952010512352,
+   "min_s": 0.00017923186533153057,
+   "max_s": 0.0001917281188070774,
+   "calls": 5,
+   "first_s": 0.3180296488571912,
+   "precision": "complex128",
+   "diff": 5.934662972078341e-16,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 12
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0002571039367467165,
+   "min_s": 0.0002460479736328125,
+   "max_s": 0.00026558409444987774,
+   "calls": 21,
+   "first_s": 0.00038816011510789394,
+   "precision": "complex128",
+   "diff": 8.50253631180849e-15,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 16
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.00032953592017292976,
+   "min_s": 0.00032713613472878933,
+   "max_s": 0.0005632480606436729,
+   "calls": 21,
+   "first_s": 0.0005523040890693665,
+   "precision": "complex128",
+   "diff": 7.679053082293443e-15,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 20
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0006898399442434311,
+   "min_s": 0.0006835509557276964,
+   "max_s": 0.000715743051841855,
+   "calls": 21,
+   "first_s": 0.0008811040315777063,
+   "precision": "complex128",
+   "diff": 1.1117358022449512e-13,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 24
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.02256838488392532,
+   "min_s": 0.022221487946808338,
+   "max_s": 0.02315233601257205,
+   "calls": 5,
+   "first_s": 0.02211390412412584,
+   "precision": "complex128",
+   "diff": 6.74931333531867e-12,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 26
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.07719570607878268,
+   "min_s": 0.07709417003206909,
+   "max_s": 0.07870978396385908,
+   "calls": 5,
+   "first_s": 0.07842973712831736,
+   "precision": "complex128",
+   "diff": 2.6569242720352356e-11,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 28
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.3226075021084398,
+   "min_s": 0.32157292612828314,
+   "max_s": 0.33024800778366625,
+   "calls": 5,
+   "first_s": 0.32463798113167286,
+   "precision": "complex128",
+   "diff": 3.356685229476547e-11,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 30
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 1.4224826241843402,
+   "min_s": 1.4149600081145763,
+   "max_s": 1.4435186239425093,
+   "calls": 5,
+   "first_s": 1.4229865479283035,
+   "precision": "complex128",
+   "diff": 5.551228261865047e-10,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 32
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 6.274995354469866,
+   "min_s": 6.270681845955551,
+   "max_s": 6.309296006103978,
+   "calls": 4,
+   "first_s": 6.268583548022434,
+   "precision": "complex128",
+   "diff": 8.767021867677539e-10,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 3,
+    "modes": 6
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0005525429733097553,
+   "min_s": 0.00032752007246017456,
+   "max_s": 0.0008155838586390018,
+   "calls": 21,
+   "first_s": 0.0003634081222116947,
+   "precision": "complex128",
+   "diff": 4.85722573273506e-17,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 4,
+    "modes": 8
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0003508799709379673,
+   "min_s": 0.00033540790900588036,
+   "max_s": 0.000381664140149951,
+   "calls": 21,
+   "first_s": 0.0003229279536753893,
+   "precision": "complex128",
+   "diff": 6.938893903907228e-18,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 5,
+    "modes": 10
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.00038393493741750717,
+   "min_s": 0.00018913601525127888,
+   "max_s": 0.0004933918826282024,
+   "calls": 21,
+   "first_s": 0.00037287897430360317,
+   "precision": "complex128",
+   "diff": 2.6020852139652106e-18,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 6,
+    "modes": 12
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.00042267097160220146,
+   "min_s": 0.00039236806333065033,
+   "max_s": 0.0005745911039412022,
+   "calls": 21,
+   "first_s": 0.000464047072455287,
+   "precision": "complex128",
+   "diff": 1.3010426069826053e-18,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 7,
+    "modes": 14
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0006672958843410015,
+   "min_s": 0.0004980480298399925,
+   "max_s": 0.0008191510569304228,
+   "calls": 21,
+   "first_s": 0.0012971670366823673,
+   "precision": "complex128",
+   "diff": 4.87890977618477e-19,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 8,
+    "modes": 16
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0019723179284483194,
+   "min_s": 0.0019257899839431047,
+   "max_s": 0.0026843019295483828,
+   "calls": 21,
+   "first_s": 0.0018402868881821632,
+   "precision": "complex128",
+   "diff": 9.486769009248164e-20,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 9,
+    "modes": 18
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.011725670890882611,
+   "min_s": 0.010241047944873571,
+   "max_s": 0.012546935118734837,
+   "calls": 21,
+   "first_s": 0.008261129958555102,
+   "precision": "complex128",
+   "diff": 1.6940658945086007e-20,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 10,
+    "modes": 20
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.12136144400574267,
+   "min_s": 0.11592512903735042,
+   "max_s": 0.12401502602733672,
+   "calls": 5,
+   "first_s": 0.08625964703969657,
+   "precision": "complex128",
+   "diff": 2.964615315390051e-21,
+   "diff_kind": "abs"
+  }
+ ]
+}

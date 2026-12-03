@@ -1,0 +1,28 @@
+[package]
+name = "lightsim-quantum-kernels-spirv"
+version = "0.1.0"
+edition = "2024"
+description = "lightsim-quantum GPU kernels for the portable backend (Vulkan, Metal), written in Rust and compiled to SPIR-V with rust-gpu"
+license = "MIT"
+publish = false
+
+# Standalone rust-gpu project: built by `builder/` (scripts/build_spirv.sh)
+# with the nightly toolchain rust-gpu pins, never as part of the host
+# workspace. The SPIR-V modules are copied into
+# crates/lightsim-quantum-wgpu/spirv/.
+[workspace]
+
+[lib]
+crate-type = ["dylib"]
+
+[features]
+default = []
+# Double-precision entry points (a separate module: Metal has no f64, and a
+# module that mentions f64 anywhere is rejected there).
+f64 = []
+
+[dependencies]
+spirv-std = "0.11"
+
+[lints.rust]
+unexpected_cfgs = { level = "allow", check-cfg = ['cfg(target_arch, values("spirv"))'] }

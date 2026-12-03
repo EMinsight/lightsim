@@ -1,0 +1,1108 @@
+{
+  "cases": [
+    {
+      "error": 3.362352468892098e-16,
+      "group": "permanent",
+      "name": "Glynn (Gray code) vs sum over permutations, n=4",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 1.125e-6,
+      "tolerance": 1e-10,
+      "value": 3.362352468892098e-16
+    },
+    {
+      "error": 8.597675001598741e-16,
+      "group": "permanent",
+      "name": "Ryser (Gray code) vs sum over permutations, n=4",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000055291,
+      "tolerance": 1e-10,
+      "value": 8.597675001598741e-16
+    },
+    {
+      "error": 2.6868837706896282e-15,
+      "group": "permanent",
+      "name": "Glynn (Gray code) vs sum over permutations, n=6",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 9.59e-7,
+      "tolerance": 1e-10,
+      "value": 2.6868837706896282e-15
+    },
+    {
+      "error": 1.0261894673643969e-15,
+      "group": "permanent",
+      "name": "Ryser (Gray code) vs sum over permutations, n=6",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 1.083e-6,
+      "tolerance": 1e-10,
+      "value": 1.0261894673643969e-15
+    },
+    {
+      "error": 5.2669302977855015e-15,
+      "group": "permanent",
+      "name": "Glynn (Gray code) vs sum over permutations, n=8",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 2.208e-6,
+      "tolerance": 1e-10,
+      "value": 5.2669302977855015e-15
+    },
+    {
+      "error": 1.7888653444587163e-14,
+      "group": "permanent",
+      "name": "Ryser (Gray code) vs sum over permutations, n=8",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 3.667e-6,
+      "tolerance": 1e-10,
+      "value": 1.7888653444587163e-14
+    },
+    {
+      "error": 3.58269786975578e-12,
+      "group": "permanent",
+      "name": "multithreaded Glynn vs single-thread Ryser, n=20",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.055471708,
+      "tolerance": 1e-9,
+      "value": 3.58269786975578e-12
+    },
+    {
+      "error": 0.0,
+      "group": "permanent",
+      "name": "perm(all-ones n x n) = n!, n=5",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 1.75e-6,
+      "tolerance": 1e-9,
+      "value": 1.0
+    },
+    {
+      "error": 0.0,
+      "group": "permanent",
+      "name": "perm(all-ones n x n) = n!, n=10",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 8.625e-6,
+      "tolerance": 1e-9,
+      "value": 1.0
+    },
+    {
+      "error": 0.0,
+      "group": "permanent",
+      "name": "perm(all-ones n x n) = n!, n=12",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.000040333,
+      "tolerance": 1e-9,
+      "value": 1.0
+    },
+    {
+      "error": 7.148149700286996e-15,
+      "group": "permanent",
+      "name": "repeated rows/columns without expansion vs expanded",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000035125,
+      "tolerance": 1e-10,
+      "value": 7.148149700286996e-15
+    },
+    {
+      "error": 5.773159728050814e-15,
+      "group": "hafnian",
+      "name": "haf(all-ones 2n x 2n) = (2n-1)!!, n=3",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.000283958,
+      "tolerance": 1e-9,
+      "value": 1.0000000000000058
+    },
+    {
+      "error": 3.086420008457935e-14,
+      "group": "hafnian",
+      "name": "haf(all-ones 2n x 2n) = (2n-1)!!, n=5",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.000255667,
+      "tolerance": 1e-9,
+      "value": 1.0000000000000309
+    },
+    {
+      "error": 3.467004461299439e-12,
+      "group": "hafnian",
+      "name": "haf(all-ones 2n x 2n) = (2n-1)!!, n=8",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.000621625,
+      "tolerance": 1e-9,
+      "value": 0.999999999996533
+    },
+    {
+      "error": 3.566476061081273e-15,
+      "group": "hafnian",
+      "name": "eigenvalue-trace hafnian vs sum over perfect matchings, 6x6",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 9.709e-6,
+      "tolerance": 1e-9,
+      "value": 3.566476061081273e-15
+    },
+    {
+      "error": 6.140480502940661e-16,
+      "group": "hafnian",
+      "name": "loop hafnian vs sum over matchings with loops, 6x6",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000010667,
+      "tolerance": 1e-9,
+      "value": 6.140480502940661e-16
+    },
+    {
+      "error": 3.525787095429123e-14,
+      "group": "hafnian",
+      "name": "eigenvalue-trace hafnian vs sum over perfect matchings, 10x10",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000056666,
+      "tolerance": 1e-9,
+      "value": 3.525787095429123e-14
+    },
+    {
+      "error": 6.101643100132326e-14,
+      "group": "hafnian",
+      "name": "loop hafnian vs sum over matchings with loops, 10x10",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000076,
+      "tolerance": 1e-9,
+      "value": 6.101643100132326e-14
+    },
+    {
+      "error": 3.520385056224746e-13,
+      "group": "hafnian",
+      "name": "haf([[0, B], [B^T, 0]]) = perm(B), 6x6",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000142167,
+      "tolerance": 1e-9,
+      "value": 3.520385056224746e-13
+    },
+    {
+      "error": 0.0,
+      "group": "fock",
+      "name": "Hong-Ou-Mandel: P(1,1) through a 50:50 coupler = 0",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000059625,
+      "tolerance": 1e-14,
+      "value": 0.0
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "fock",
+      "name": "Hong-Ou-Mandel: P(2,0) = 1/2",
+      "passed": true,
+      "reference": 0.5,
+      "seconds": 1.333e-6,
+      "tolerance": 1e-14,
+      "value": 0.5000000000000002
+    },
+    {
+      "error": 0.0,
+      "group": "fock",
+      "name": "coincidence (1-2R)^2 for reflectivity R=0.2",
+      "passed": true,
+      "reference": 0.36,
+      "seconds": 2.91e-7,
+      "tolerance": 1e-14,
+      "value": 0.36
+    },
+    {
+      "error": 5.551115123125783e-17,
+      "group": "fock",
+      "name": "coincidence (1-2R)^2 for reflectivity R=0.7",
+      "passed": true,
+      "reference": 0.15999999999999992,
+      "seconds": 2.5e-7,
+      "tolerance": 1e-14,
+      "value": 0.15999999999999998
+    },
+    {
+      "error": 4.851750917452987e-32,
+      "group": "fock",
+      "name": "Fourier suppression law, 4 photons in a 4-mode DFT: forbidden weight",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 4.851750917452987e-32
+    },
+    {
+      "error": 0.0,
+      "group": "fock",
+      "name": "4-photon output distribution sums to 1",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 1.0
+    },
+    {
+      "error": 2.7755575615628914e-17,
+      "group": "fock",
+      "name": "3 photons in a 5-mode Haar interferometer: most likely outcome vs |perm|^2/prod t!",
+      "passed": true,
+      "reference": 0.13023417946594493,
+      "seconds": 2.92e-7,
+      "tolerance": 1e-12,
+      "value": 0.13023417946594495
+    },
+    {
+      "error": 1.1102230246251565e-16,
+      "group": "distinguishability",
+      "name": "fully distinguishable photons: P(1,1,1) = perm(|U|^2)",
+      "passed": true,
+      "reference": 0.5775717742323208,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.5775717742323209
+    },
+    {
+      "error": 1.6653345369377348e-16,
+      "group": "distinguishability",
+      "name": "two photons with overlap |<a|b>|^2 = 0.49: P_c = (1 - 0.49)/2",
+      "passed": true,
+      "reference": 0.255,
+      "seconds": 0.000043917,
+      "tolerance": 1e-12,
+      "value": 0.25500000000000017
+    },
+    {
+      "error": 8.881784197001252e-16,
+      "group": "distinguishability",
+      "name": "HOM dip of Gaussian packets at delay 2 ps: 1/2(1 - exp(-(2 pi sigma tau)^2))",
+      "passed": true,
+      "reference": 0.1116347643855422,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-9,
+      "value": 0.11163476438554132
+    },
+    {
+      "error": 1.1102230246251565e-16,
+      "group": "distinguishability",
+      "name": "HOM dip of Gaussian packets at delay 5 ps: 1/2(1 - exp(-(2 pi sigma tau)^2))",
+      "passed": true,
+      "reference": 0.3969235037880087,
+      "seconds": 8.3e-8,
+      "tolerance": 1e-9,
+      "value": 0.3969235037880086
+    },
+    {
+      "error": 9.992007221626409e-16,
+      "group": "distinguishability",
+      "name": "HOM visibility through a 30:70 coupler = 2RT/(R^2+T^2)",
+      "passed": true,
+      "reference": 0.7241379310344828,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.7241379310344838
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "loss",
+      "name": "pure loss on |4>: binomial photon-number distribution",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 2.220446049250313e-16
+    },
+    {
+      "error": 1.3322676295501878e-15,
+      "group": "loss",
+      "name": "Halmos dilation of a lossy 4x4 matrix is unitary",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 2e-6,
+      "tolerance": 1e-10,
+      "value": 1.3322676295501878e-15
+    },
+    {
+      "error": 4.440892098500626e-16,
+      "group": "loss",
+      "name": "lossy evolution keeps trace 1 (lost photons traced out)",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-12,
+      "value": 1.0000000000000004
+    },
+    {
+      "error": 5.551115123125783e-17,
+      "group": "loss",
+      "name": "squeezed vacuum through loss: Var(x) = eta e^{-2r} + 1 - eta",
+      "passed": true,
+      "reference": 0.4413275625962587,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.44132756259625877
+    },
+    {
+      "error": 7.632783294297951e-17,
+      "group": "gaussian",
+      "name": "two-mode squeezed vacuum: p(2,2) = tanh^4 r / cosh^2 r",
+      "passed": true,
+      "reference": 0.059194294741268,
+      "seconds": 0.000067625,
+      "tolerance": 1e-12,
+      "value": 0.059194294741268076
+    },
+    {
+      "error": 1.5800200316711757e-16,
+      "group": "gaussian",
+      "name": "two-mode squeezed vacuum: p(1,2) = 0",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 9.417e-6,
+      "tolerance": 1e-14,
+      "value": 1.5800200316711757e-16
+    },
+    {
+      "error": 1.734723475976807e-17,
+      "group": "gaussian",
+      "name": "TMSV marginal is thermal with nbar = sinh^2 r: p(3)",
+      "passed": true,
+      "reference": 0.017072950931347895,
+      "seconds": 8.542e-6,
+      "tolerance": 1e-12,
+      "value": 0.017072950931347912
+    },
+    {
+      "error": 1.1102230246251565e-16,
+      "group": "gaussian",
+      "name": "TMSV photon-number covariance = nbar (nbar + 1)",
+      "passed": true,
+      "reference": 0.5696183958706882,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 0.5696183958706881
+    },
+    {
+      "error": 1.734723475976807e-18,
+      "group": "gaussian",
+      "name": "coherent state: Poisson p(4)",
+      "passed": true,
+      "reference": 0.005702236516936742,
+      "seconds": 0.000021708,
+      "tolerance": 1e-12,
+      "value": 0.005702236516936744
+    },
+    {
+      "error": 2.5326962749261384e-16,
+      "group": "gaussian",
+      "name": "squeezed vacuum: p(4) = 4!/(2^2 2!)^2 tanh^4 r / cosh r",
+      "passed": true,
+      "reference": 0.015166122952961573,
+      "seconds": 0.00001925,
+      "tolerance": 1e-12,
+      "value": 0.01516612295296132
+    },
+    {
+      "error": 9.845667436559613e-17,
+      "group": "gaussian",
+      "name": "squeezed vacuum: p(3) = 0",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 9.584e-6,
+      "tolerance": 1e-14,
+      "value": 9.845667436559613e-17
+    },
+    {
+      "error": 1.6653345369377348e-16,
+      "group": "gaussian",
+      "name": "homodyne variance of the squeezed quadrature = e^{-2r}",
+      "passed": true,
+      "reference": 0.36787944117144233,
+      "seconds": 6.66e-7,
+      "tolerance": 1e-12,
+      "value": 0.36787944117144217
+    },
+    {
+      "error": 4.440892098500626e-16,
+      "group": "gaussian",
+      "name": "homodyne variance of the anti-squeezed quadrature = e^{2r}",
+      "passed": true,
+      "reference": 2.718281828459045,
+      "seconds": 3.75e-7,
+      "tolerance": 1e-12,
+      "value": 2.7182818284590455
+    },
+    {
+      "error": 0.0,
+      "group": "gaussian",
+      "name": "heterodyne outcome variance of vacuum = 1/2 per quadrature of alpha",
+      "passed": true,
+      "reference": 0.5,
+      "seconds": 0.0,
+      "tolerance": 1e-14,
+      "value": 0.5
+    },
+    {
+      "error": 0.0,
+      "group": "gaussian",
+      "name": "fidelity of vacuum and thermal (nbar 0.5) = 1/(1+nbar)",
+      "passed": true,
+      "reference": 0.6666666666666666,
+      "seconds": 0.000020417,
+      "tolerance": 1e-9,
+      "value": 0.6666666666666666
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "gaussian",
+      "name": "mean photons through a 4-mode interferometer = sum |U|^2 sinh^2 r",
+      "passed": true,
+      "reference": 0.3199234776691863,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 0.3199234776691865
+    },
+    {
+      "error": 3.3306690738754696e-16,
+      "group": "gaussian",
+      "name": "threshold detection: all-click probability = Tor(O)/sqrt(det Q)",
+      "passed": true,
+      "reference": 0.054880340354333756,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-10,
+      "value": 0.05488034035433342
+    },
+    {
+      "error": 0.0,
+      "group": "gaussian",
+      "name": "GBS threshold distribution sums to 1 (16 patterns)",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-10,
+      "value": 1.0
+    },
+    {
+      "error": 1.3350447480853234e-7,
+      "group": "gaussian",
+      "name": "lossy 2-mode GBS: PNR probabilities sum to 1 (cutoff 12, truncated tail)",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-6,
+      "value": 0.9999998664955252
+    },
+    {
+      "error": 1.1102230246251565e-16,
+      "group": "gaussian",
+      "name": "threshold click of a coherent state through loss 1/2: 1 - exp(-eta |alpha|^2)",
+      "passed": true,
+      "reference": 0.3934693402873666,
+      "seconds": 2.333e-6,
+      "tolerance": 1e-12,
+      "value": 0.3934693402873667
+    },
+    {
+      "error": 6.661338147750939e-16,
+      "group": "squeezing",
+      "name": "ring squeezer at zero offset, no loss: S_- S_+ = 1 (pure)",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.9999999999999993
+    },
+    {
+      "error": 1.6653345369377348e-16,
+      "group": "squeezing",
+      "name": "S_-(0) = ((1-eps)/(1+eps))^2",
+      "passed": true,
+      "reference": 0.18367346938775514,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-12,
+      "value": 0.18367346938775497
+    },
+    {
+      "error": 0.00015996864614531425,
+      "group": "squeezing",
+      "name": "far outside the linewidth the noise returns to shot noise",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.0,
+      "tolerance": 0.001,
+      "value": 0.9998400313538547
+    },
+    {
+      "error": 4.163336342344337e-17,
+      "group": "gates",
+      "name": "post-selected CNOT (Ralph et al. 2002): success 1/9",
+      "passed": true,
+      "reference": 0.1111111111111111,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.11111111111111115
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "gates",
+      "name": "post-selected CNOT: process fidelity 1",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 1.0000000000000002
+    },
+    {
+      "error": 2.7755575615628914e-17,
+      "group": "gates",
+      "name": "KLM nonlinear sign gate: success 1/4",
+      "passed": true,
+      "reference": 0.25,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-12,
+      "value": 0.24999999999999997
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "gates",
+      "name": "KLM nonlinear sign gate: fidelity 1",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 1.25e-7,
+      "tolerance": 1e-12,
+      "value": 1.0000000000000002
+    },
+    {
+      "error": 1.1102230246251565e-16,
+      "group": "gates",
+      "name": "type-I fusion (Browne-Rudolph): success 1/2",
+      "passed": true,
+      "reference": 0.5,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-12,
+      "value": 0.5000000000000001
+    },
+    {
+      "error": 0.0,
+      "group": "gates",
+      "name": "type-I fusion: fidelity 1 with feed-forward",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 1.0
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "gates",
+      "name": "type-II fusion: success 1/2 over the logical basis",
+      "passed": true,
+      "reference": 0.5,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 0.4999999999999998
+    },
+    {
+      "error": 3.3306690738754696e-16,
+      "group": "gates",
+      "name": "dual-rail Bell-state measurement: success 1/2",
+      "passed": true,
+      "reference": 0.5,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 0.49999999999999967
+    },
+    {
+      "error": 0.0,
+      "group": "gates",
+      "name": "dual-rail Bell-state measurement: error 0",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.0
+    },
+    {
+      "error": 2.7755575615628914e-16,
+      "group": "gates",
+      "name": "GHZ-3 from two Bell pairs by type-I fusion: success 1/2",
+      "passed": true,
+      "reference": 0.5,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 0.4999999999999997
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "gates",
+      "name": "GHZ-3 from two Bell pairs: fidelity 1",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 1.0000000000000002
+    },
+    {
+      "error": 2.7755575615628914e-16,
+      "group": "gates",
+      "name": "Bell measurement with threshold detectors of efficiency 0.9: success 0.9^2 / 2",
+      "passed": true,
+      "reference": 0.405,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.40499999999999975
+    },
+    {
+      "error": 2.1744549454904517e-15,
+      "group": "circuits",
+      "name": "Clements decomposition of a 6x6 Haar unitary: reconstruction error",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000027542,
+      "tolerance": 1e-9,
+      "value": 2.1744549454904517e-15
+    },
+    {
+      "error": 2.7326845143888474e-15,
+      "group": "circuits",
+      "name": "Clements mesh built from 50:50 couplers and phase shifters reproduces U",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000115083,
+      "tolerance": 1e-9,
+      "value": 2.7326845143888474e-15
+    },
+    {
+      "error": 2.220446049250313e-16,
+      "group": "circuits",
+      "name": "all-pass ring transmission on resonance = ((r - a)/(1 - r a))^2",
+      "passed": true,
+      "reference": 0.6709693691847985,
+      "seconds": 7.5e-7,
+      "tolerance": 1e-12,
+      "value": 0.6709693691847988
+    },
+    {
+      "error": 1.0408340855860843e-17,
+      "group": "circuits",
+      "name": "ring from resonance data, critical coupling (escape 1/2): kappa^2 = 1 - a^2",
+      "passed": true,
+      "reference": 0.030381476892078263,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 0.030381476892078273
+    },
+    {
+      "error": 0.0,
+      "group": "detectors",
+      "name": "threshold detector, 3 photons, efficiency 0.7: P(click) = 1 - 0.3^3",
+      "passed": true,
+      "reference": 0.973,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-12,
+      "value": 0.973
+    },
+    {
+      "error": 0.0,
+      "group": "detectors",
+      "name": "2-bin multiplexed detector, 2 photons: P(2 clicks) = 1/2",
+      "passed": true,
+      "reference": 0.5,
+      "seconds": 3.75e-7,
+      "tolerance": 1e-12,
+      "value": 0.5
+    },
+    {
+      "error": 0.0,
+      "group": "detectors",
+      "name": "dark counts: P(0 | 0 photons) = 1 - p_dark",
+      "passed": true,
+      "reference": 0.99,
+      "seconds": 2.08e-7,
+      "tolerance": 1e-12,
+      "value": 0.99
+    },
+    {
+      "error": 0.00013360459447992625,
+      "group": "sources",
+      "name": "SFWM ring: pairs per pulse from the JSA vs the time-domain integral (relative)",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.0,
+      "tolerance": 0.01,
+      "value": 0.00013360459447992625
+    },
+    {
+      "error": 0.008112501762493651,
+      "group": "sources",
+      "name": "SFWM ring: long-pulse limit = CW pair rate (Langevin low-gain flux) x duration (relative)",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000587959,
+      "tolerance": 0.02,
+      "value": 0.008112501762493651
+    },
+    {
+      "error": 0.002932374760551526,
+      "group": "sources",
+      "name": "SFWM ring, equal linewidths, Gaussian pump: best purity over durations = 0.92",
+      "passed": true,
+      "reference": 0.92,
+      "seconds": 4.2e-8,
+      "tolerance": 0.01,
+      "value": 0.9170676252394485
+    },
+    {
+      "error": 4.440892098500626e-16,
+      "group": "sources",
+      "name": "single-Schmidt-mode pair source: unheralded g2 = 2",
+      "passed": true,
+      "reference": 2.0,
+      "seconds": 0.0,
+      "tolerance": 1e-9,
+      "value": 2.0000000000000004
+    },
+    {
+      "error": 0.0,
+      "group": "sources",
+      "name": "single-mode pair source with an ideal threshold herald: heralding efficiency 1",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.0,
+      "tolerance": 1e-12,
+      "value": 1.0
+    },
+    {
+      "error": 5.551115123125783e-16,
+      "group": "sources",
+      "name": "single-mode pair source, threshold herald: heralded g2 = 2 mu / (1 + mu)",
+      "passed": true,
+      "reference": 0.09523809523809523,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-9,
+      "value": 0.09523809523809579
+    },
+    {
+      "error": 0.0003459696185991179,
+      "group": "sources",
+      "name": "emitter with pure dephasing: photon purity = T2/(2 T1) (Bylander 2003)",
+      "passed": true,
+      "reference": 0.7142857142857143,
+      "seconds": 0.173638834,
+      "tolerance": 0.02,
+      "value": 0.7146316839043134
+    },
+    {
+      "error": 0.0,
+      "group": "sources",
+      "name": "emitter two-photon admixture p2 = 0.01: g2 = 2 p2 / (p1 + 2 p2)^2",
+      "passed": true,
+      "reference": 0.02,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.02
+    },
+    {
+      "error": 0.0,
+      "group": "spec",
+      "name": "JSON document: qINTERCONNECT-style mask [1, 200] on HOM output: P = 0",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 2.09e-7,
+      "tolerance": 1e-14,
+      "value": 0.0
+    },
+    {
+      "error": 1.3652267783150726e-10,
+      "group": "gradient",
+      "name": "tape: inverse, log det, matrix sqrt, products vs finite differences",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.0006145,
+      "tolerance": 1e-6,
+      "value": 1.3652267783150726e-10
+    },
+    {
+      "error": 3.173722760891689e-10,
+      "group": "gradient",
+      "name": "Gaussian: purity and photon numbers through a lossy complex 3x3 T",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000815334,
+      "tolerance": 1e-6,
+      "value": 3.173722760891689e-10
+    },
+    {
+      "error": 1.714996449716591e-10,
+      "group": "gradient",
+      "name": "Gaussian: homodyne-conditioned state and outcome density",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000939958,
+      "tolerance": 1e-6,
+      "value": 1.714996449716591e-10
+    },
+    {
+      "error": 4.4318832202474056e-10,
+      "group": "gradient",
+      "name": "Gaussian: heterodyne-conditioned state and outcome density",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000827416,
+      "tolerance": 1e-6,
+      "value": 4.4318832202474056e-10
+    },
+    {
+      "error": 7.878364574283969e-9,
+      "group": "gradient",
+      "name": "Gaussian: Uhlmann fidelity of two mixed states (Banchi et al.)",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.001569417,
+      "tolerance": 1e-6,
+      "value": 7.878364574283969e-9
+    },
+    {
+      "error": 8.422805489807109e-10,
+      "group": "gradient",
+      "name": "Gaussian: photon-number probability (loop hafnian) of pattern (2, 1, 1)",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.011659167,
+      "tolerance": 1e-6,
+      "value": 8.422805489807109e-10
+    },
+    {
+      "error": 1.1102230246251565e-16,
+      "group": "gradient",
+      "name": "Gaussian: d(squeezing variance)/d(eta) through loss = e^-2r - 1",
+      "passed": true,
+      "reference": -0.7981034820053446,
+      "seconds": 0.0000135,
+      "tolerance": 1e-12,
+      "value": -0.7981034820053445
+    },
+    {
+      "error": 0.0,
+      "group": "fock",
+      "name": "Bargmann recurrence: squeezed coherent state vs operator exponentials (1 - |overlap|)",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.016822291,
+      "tolerance": 1e-12,
+      "value": 0.0
+    },
+    {
+      "error": 1.0755285551056204e-16,
+      "group": "fock",
+      "name": "density matrix of a lossy three-mode state: diagonal vs loop-hafnian probabilities",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.005501458,
+      "tolerance": 1e-12,
+      "value": 1.0755285551056204e-16
+    },
+    {
+      "error": 1.4435278962193733e-10,
+      "group": "gradient",
+      "name": "Bargmann recurrence gradient (lower-index amplitudes) vs finite differences",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000308625,
+      "tolerance": 1e-6,
+      "value": 1.4435278962193733e-10
+    },
+    {
+      "error": 1.3877787807814457e-17,
+      "group": "fock",
+      "name": "heralded single photon from a two-mode squeezer: P = tanh^2 r / cosh^2 r",
+      "passed": true,
+      "reference": 0.12352105383470635,
+      "seconds": 3.75e-7,
+      "tolerance": 1e-14,
+      "value": 0.12352105383470634
+    },
+    {
+      "error": 1.1102230246251565e-15,
+      "group": "fock",
+      "name": "heralded single photon from a two-mode squeezer: fidelity with |1> = 1",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 4.1e-8,
+      "tolerance": 1e-12,
+      "value": 1.000000000000001
+    },
+    {
+      "error": 5.551115123125783e-17,
+      "group": "gradient",
+      "name": "heralded single photon: dP/dr analytic",
+      "passed": true,
+      "reference": 0.462471352789054,
+      "seconds": 4.2e-8,
+      "tolerance": 1e-12,
+      "value": 0.46247135278905394
+    },
+    {
+      "error": 1.3526915523335887e-9,
+      "group": "gradient",
+      "name": "heralded cat-like state: fidelity x sqrt(probability) wrt lossy T, r, alpha",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.002847042,
+      "tolerance": 1e-6,
+      "value": 1.3526915523335887e-9
+    },
+    {
+      "error": 1.4657418391659362e-10,
+      "group": "gradient",
+      "name": "post-selected CNOT on a lossy 6-mode T: success and process fidelity",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.057944709,
+      "tolerance": 1e-6,
+      "value": 1.4657418391659362e-10
+    },
+    {
+      "error": 2.4074833535388943e-16,
+      "group": "encodings",
+      "name": "cat state (alpha = 1.3 + 0.4i, phase 0.7) as 4 Gaussians vs its Fock vector: |rho - rho_Fock|",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000138,
+      "tolerance": 1e-12,
+      "value": 2.4074833535388943e-16
+    },
+    {
+      "error": 5.551115123125783e-17,
+      "group": "encodings",
+      "name": "odd cat: Wigner function at the origin = -1/(2 pi) (parity -1)",
+      "passed": true,
+      "reference": -0.15915494309189535,
+      "seconds": 0.000013458,
+      "tolerance": 1e-13,
+      "value": -0.1591549430918953
+    },
+    {
+      "error": 3.608224830031759e-14,
+      "group": "encodings",
+      "name": "finite-energy GKP |0>, 10 dB: x readout error = 1D series of the peak width (model exact here)",
+      "passed": true,
+      "reference": 0.00007391233834252997,
+      "seconds": 0.000332,
+      "tolerance": 1e-12,
+      "value": 0.00007391233837861222
+    },
+    {
+      "error": 7.105427357601002e-15,
+      "group": "encodings",
+      "name": "GKP effective squeezing from the stabiliser <exp(i l x)> of a 10 dB state: 10 dB",
+      "passed": true,
+      "reference": 10.0,
+      "seconds": 0.0000515,
+      "tolerance": 1e-9,
+      "value": 9.999999999999993
+    },
+    {
+      "error": 5.551115123125783e-16,
+      "group": "encodings",
+      "name": "cat through a lossy coupler: homodyne density integrates to 1 (Simpson, 2000 points)",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.014378334,
+      "tolerance": 1e-9,
+      "value": 0.9999999999999994
+    },
+    {
+      "error": 1.7151282991496578e-10,
+      "group": "gradient",
+      "name": "cat through a lossy coupler, homodyne, fidelity with a cat: vs finite differences",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.000791,
+      "tolerance": 1e-6,
+      "value": 1.7151282991496578e-10
+    },
+    {
+      "error": 4.3089917671081944e-11,
+      "group": "gradient",
+      "name": "exact GKP readout through loss and squeezing (sum of Gaussians): vs finite differences",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.001060667,
+      "tolerance": 1e-6,
+      "value": 4.3089917671081944e-11
+    },
+    {
+      "error": 1.5612511283791264e-16,
+      "group": "gkp",
+      "name": "Gaussian-noise parity series vs closed-form logical error, variance 0.3",
+      "passed": true,
+      "reference": 0.02212424214161184,
+      "seconds": 0.000011792,
+      "tolerance": 1e-12,
+      "value": 0.022124242141611683
+    },
+    {
+      "error": 0.13326244474714893,
+      "group": "gkp",
+      "name": "correlated two-form parity vs Monte Carlo (400k samples), |difference| / 5 sigma",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.013971042,
+      "tolerance": 1.0,
+      "value": 0.13326244474714893
+    },
+    {
+      "error": 0.011929474075461632,
+      "group": "distill",
+      "name": "15-to-1, magic-state errors only (p = 1e-3): P(accept and wrong) / 35 p^3",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.008288792,
+      "tolerance": 0.02,
+      "value": 0.9880705259245384
+    },
+    {
+      "error": 0.00010458104832622439,
+      "group": "distill",
+      "name": "15-to-1, magic-state errors only (p = 1e-3): acceptance vs 1 - 15 p",
+      "passed": true,
+      "reference": 0.985,
+      "seconds": 0.008148292,
+      "tolerance": 0.0002,
+      "value": 0.9851045810483262
+    },
+    {
+      "error": 4.440892098500626e-16,
+      "group": "distill",
+      "name": "X error on a freshly prepared |+> (a stabiliser) is harmless through the T layer: acceptance",
+      "passed": true,
+      "reference": 1.0,
+      "seconds": 0.000015709,
+      "tolerance": 1e-12,
+      "value": 1.0000000000000004
+    },
+    {
+      "error": 0.21148563727150005,
+      "group": "distill",
+      "name": "15-to-1 with Clifford faults: first-order model vs Monte Carlo (1e6 configurations), output error, |diff| / (5 sigma + 10 %)",
+      "passed": true,
+      "reference": 0.0,
+      "seconds": 0.835355084,
+      "tolerance": 1.0,
+      "value": 0.21148563727150005
+    }
+  ],
+  "device": "cpu",
+  "failed": 0,
+  "passed": 110,
+  "seconds": 6.339759542
+}

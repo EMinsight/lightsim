@@ -13,13 +13,13 @@ path = "src/main.rs"
 
 [features]
 default = []
-cuda = ["dep:lightsim-cuda", "dep:cuda-core", "lightsim-eo/cuda"]
+cuda = ["dep:lightsim-cuda", "dep:cuda-core", "lightsim-eo/cuda", "lightsim-quantum-cli/cuda"]
 # Double precision on the CPU (lightsim-core/f64); cannot be combined with cuda.
 f64 = ["lightsim-core/f64"]
 # Portable GPU backend through wgpu: --device vulkan:N (any Vulkan GPU:
 # AMD, NVIDIA, Intel) and, on macOS, --device metal:N (Apple GPUs). Needs only
 # a driver at run time, no SDK to build. `vulkan` and `metal` are aliases.
-wgpu = ["dep:lightsim-wgpu"]
+wgpu = ["dep:lightsim-wgpu", "lightsim-quantum-cli/wgpu"]
 vulkan = ["wgpu"]
 metal = ["wgpu"]
 # Deliberately broken variants for showing that the validation cases catch
@@ -29,6 +29,8 @@ break-switches = ["lightsim-core/break-switches"]
 [dependencies]
 lightsim-core = { path = "../lightsim-core" }
 lightsim-eo = { path = "../lightsim-eo" }
+# the `lightsim quantum ...` commands
+lightsim-quantum-cli = { path = "../lightsim-quantum-cli" }
 lightsim-cuda = { path = "../lightsim-cuda", optional = true }
 lightsim-wgpu = { path = "../lightsim-wgpu", optional = true }
 cuda-core = { workspace = true, optional = true }

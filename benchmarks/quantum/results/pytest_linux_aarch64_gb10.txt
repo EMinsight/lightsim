@@ -1,0 +1,2 @@
+.................................                                        [100%]
+33 passed, 1 skipped (MrMustard cross-checks, run in a Python 3.11 environment: 5 passed)

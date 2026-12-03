@@ -51,9 +51,15 @@ backend cannot run).
 numpy and scipy are installed with the package. Optional extras:
 
 ```bash
-pip install "lightsim[gds]"     # gdsfactory: layout import, port-driven S-parameters
-pip install "lightsim[plot]"    # matplotlib
+pip install "lightsim[gds]"      # gdsfactory: layout import, port-driven S-parameters
+pip install "lightsim[plot]"     # matplotlib
+pip install "lightsim[quantum]"  # quantum light: the same package (see below)
 ```
+
+[Quantum light](../quantum/overview.md) (`lightsim.quantum`) is part of every
+wheel and every source build, with its GPU kernels in the builds that have a
+GPU backend. `pip install "lightsim[quantum]"` installs the same files as
+`pip install lightsim`: the name is there to say what is wanted.
 
 Other platforms (Windows, Linux on other architectures, older glibc) have no
 wheel; pip then builds the package from the source distribution, which
@@ -250,6 +256,15 @@ pytest python/tests
 It uses the CPU unless the environment variable `LIGHTSIM_DEVICE` names
 another device, for example `LIGHTSIM_DEVICE=cuda:0`.
 
+The quantum module has its own validation suite, 118 cases against analytic
+results and independent computations:
+
+```bash
+lightsim quantum validate                 # command-line program
+python -m lightsim.quantum validate       # the same suite from the Python package
+lightsim quantum validate --gpu 0         # adds the GPU kernels against the CPU (cuda:N, vulkan:N, metal:N)
+```
+
 ## A snapshot for another project
 
 To test another project against a particular commit of lightsim (before a
@@ -293,3 +308,8 @@ Rebuild the command-line program and the Python package afterwards.
 The kernels of the portable backend (`kernels/spirv/src`) are rebuilt with
 `scripts/build_spirv.sh` (rust-gpu, with the nightly toolchain it pins); see
 [Vulkan and Metal](portable-gpu.md#rebuilding-the-kernels).
+
+The kernels of the quantum module are separate kernel projects
+(`kernels/quantum-cuda`, `kernels/quantum-spirv`) with their own scripts,
+`scripts/build_quantum_kernels.sh` and `scripts/build_quantum_spirv.sh`; see
+[Quantum kernels on GPUs](../quantum/guide/gpu.md#building-and-rebuilding-the-kernels).

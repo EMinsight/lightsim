@@ -1,0 +1,22 @@
+{
+  "format": "lightsim-quantum/1",
+  "name": "Hong-Ou-Mandel dip of a 50:50 coupler",
+  "circuit": {
+    "kind": "netlist",
+    "instances": {
+      "dc": {"model": "beam_splitter", "cross": 0.5}
+    },
+    "connections": [],
+    "ports": [["in0", "dc.in0"], ["in1", "dc.in1"], ["out0", "dc.out0"], ["out1", "dc.out1"]],
+    "inputs": ["in0", "in1"],
+    "outputs": ["out0", "out1"]
+  },
+  "wavelength": 1.55e-6,
+  "sweep": {"pointer": "/tasks/0/photons/1/delay", "values": [-6e-12, -4e-12, -3e-12, -2e-12, -1e-12, 0, 1e-12, 2e-12, 3e-12, 4e-12, 6e-12]},
+  "tasks": [
+    {"id": "hom", "type": "hom",
+     "grid": {"span": 1e12, "points": 201},
+     "photons": [{"mode": 0, "shape": "gaussian", "sigma": 50e9},
+                 {"mode": 1, "shape": "gaussian", "sigma": 50e9, "delay": 0}]}
+  ]
+}

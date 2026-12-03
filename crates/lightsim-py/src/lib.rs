@@ -718,5 +718,7 @@ fn _core(m: &Bound<'_, PyModule>) -> PyResult<()> {
     polygon::register(m)?;
     circuit::register(m)?;
     eo::register(m)?;
+    // quantum light: the submodule `quantum` (python/lightsim/quantum)
+    lightsim_quantum_py::register(m)?;
     Ok(())
 }

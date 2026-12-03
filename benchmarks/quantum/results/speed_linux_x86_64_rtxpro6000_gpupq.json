@@ -1,0 +1,138 @@
+{
+ "info": {
+  "machine": "x86_64",
+  "cpu_count": 128,
+  "threads": 64,
+  "affinity": 64,
+  "load_before": 5.76611328125,
+  "load_after": 3.93798828125,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "2.5.5",
+   "piquasso": "8.1.0",
+   "tensorflow": "2.21.0",
+   "jax": "0.12.1",
+   "numba": "0.68.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 3,
+    "modes": 6
+   },
+   "tool": "Piquasso (pure-Fock simulator, jax)",
+   "device": "gpu",
+   "median_s": 0.00891667406540364,
+   "min_s": 0.008641140069812536,
+   "max_s": 0.01106582791544497,
+   "calls": 5,
+   "first_s": 1.3507943479344249,
+   "precision": "complex128",
+   "diff": 6.938893903907228e-17,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 4,
+    "modes": 8
+   },
+   "tool": "Piquasso (pure-Fock simulator, jax)",
+   "device": "gpu",
+   "median_s": 0.01268311298917979,
+   "min_s": 0.011692618019878864,
+   "max_s": 0.014380950015038252,
+   "calls": 5,
+   "first_s": 1.1099756619660184,
+   "precision": "complex128",
+   "diff": 1.0408340855860843e-17,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 5,
+    "modes": 10
+   },
+   "tool": "Piquasso (pure-Fock simulator, jax)",
+   "device": "gpu",
+   "median_s": 0.0377996260067448,
+   "min_s": 0.03630189993418753,
+   "max_s": 0.040236781002022326,
+   "calls": 5,
+   "first_s": 2.0778728709556162,
+   "precision": "complex128",
+   "diff": 1.734723475976807e-18,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 6,
+    "modes": 12
+   },
+   "tool": "Piquasso (pure-Fock simulator, jax)",
+   "device": "gpu",
+   "median_s": 0.256624303990975,
+   "min_s": 0.2414719759253785,
+   "max_s": 0.26188121805898845,
+   "calls": 5,
+   "first_s": 2.84009054210037,
+   "precision": "complex128",
+   "diff": 6.505213034913027e-19,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.0
+   },
+   "tool": "Piquasso (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.05535406700801104,
+   "min_s": 0.05368471296969801,
+   "max_s": 0.06067785306368023,
+   "calls": 5,
+   "first_s": 1.1778919339412823,
+   "precision": "complex128",
+   "diff": 1.1970424651508438e-12,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; total-photon-number cutoff"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.0
+   },
+   "tool": "Piquasso (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.943513334961608,
+   "min_s": 0.9231599570484832,
+   "max_s": 1.133830425911583,
+   "calls": 5,
+   "first_s": 1.7797528329538181,
+   "precision": "complex128",
+   "diff": 2.914335439641036e-16,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; total-photon-number cutoff"
+  }
+ ]
+}

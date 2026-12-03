@@ -1,0 +1,114 @@
+{
+ "info": {
+  "machine": "x86_64",
+  "cpu_count": 128,
+  "threads": 64,
+  "affinity": 64,
+  "load_before": 6.32177734375,
+  "load_after": 6.04443359375,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.21.0",
+   "perceval": "1.3.1",
+   "strawberryfields": "0.23.0",
+   "numba": "0.68.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.09999999999999998
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0005503259599208832,
+   "min_s": 0.0005356629844754934,
+   "max_s": 0.0005777670303359628,
+   "calls": 21,
+   "first_s": 0.0009496939601376653,
+   "precision": "complex128",
+   "diff": 0.0,
+   "diff_kind": "abs",
+   "note": "GPU recurrence; gradient agrees with the CPU to 1e-15"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.09999999999999998
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.001467740978114307,
+   "min_s": 0.001461170963011682,
+   "max_s": 0.0015871499199420214,
+   "calls": 5,
+   "first_s": 0.010949101997539401,
+   "precision": "complex128",
+   "diff": 0.0,
+   "diff_kind": "abs",
+   "note": "GPU recurrence; gradient agrees with the CPU to 7e-16"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.09999999999999998
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.0018175760051235557,
+   "min_s": 0.0017439150251448154,
+   "max_s": 0.002193820080719888,
+   "calls": 5,
+   "first_s": 0.01751215395051986,
+   "precision": "complex128",
+   "diff": 2.220446049250313e-16,
+   "diff_kind": "abs",
+   "note": "GPU recurrence; gradient agrees with the CPU to 2e-15"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 4,
+    "herald": [
+     5,
+     5,
+     6
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.09999999999999998
+   },
+   "tool": "lightsim-quantum",
+   "device": "gpu",
+   "median_s": 0.014748389017768204,
+   "min_s": 0.014701448031701148,
+   "max_s": 0.015004804008640349,
+   "calls": 5,
+   "first_s": 0.17048079194501042,
+   "precision": "complex128",
+   "diff": 0.0,
+   "diff_kind": "abs",
+   "note": "GPU recurrence; gradient agrees with the CPU to 2e-15"
+  }
+ ]
+}

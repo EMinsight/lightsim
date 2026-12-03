@@ -1,0 +1,30 @@
+[package]
+name = "lightsim-quantum-py"
+description = "Python bindings of lightsim-quantum: the `quantum` submodule of lightsim's extension module"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lib]
+name = "lightsim_quantum_py"
+
+[features]
+default = []
+cuda = ["dep:lightsim-quantum-cuda"]
+# Portable GPU backend (Vulkan: AMD, NVIDIA, Intel; Metal: Apple GPUs).
+wgpu = ["dep:lightsim-quantum-wgpu"]
+vulkan = ["wgpu"]
+metal = ["wgpu"]
+
+[dependencies]
+lightsim-quantum = { path = "../lightsim-quantum" }
+lightsim-quantum-cuda = { path = "../lightsim-quantum-cuda", optional = true }
+lightsim-quantum-wgpu = { path = "../lightsim-quantum-wgpu", optional = true }
+anyhow.workspace = true
+serde_json.workspace = true
+num-complex.workspace = true
+rayon.workspace = true
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py310", "num-complex"] }
+numpy = "0.30"

@@ -1,0 +1,21 @@
+{
+ "c3d_per_mm": 37.754343461351546,
+ "c3d_fit_per_mm": 38.51118875676186,
+ "ceim_per_mm": 46.71842729268094,
+ "ceim_fit_per_mm": 48.58659923067407,
+ "coupling_length_um": 41.60571162899159,
+ "length_3d_um": 80.91371632153195,
+ "two_c_z": 6.109688473474967,
+ "total_transmission_3d": 0.9950837006956256,
+ "total_transmission_eim": 0.9904500151279466,
+ "tv_distance_3d": 0.06420866042418989,
+ "similarity": 0.9715818609105145,
+ "correlation_from": "3-D",
+ "unitarity_dev_eim": 0.009549984872053496,
+ "unitarity_dev_3d": 0.019445035370142236,
+ "similarity_eim": 0.906087219719213,
+ "neff_3d": 1.6373025379819575,
+ "neff_eim": 1.6524129514357064,
+ "spread_sites": 4.4377551194843905,
+ "mode_overlap_nn": 0.09190286459425649
+}

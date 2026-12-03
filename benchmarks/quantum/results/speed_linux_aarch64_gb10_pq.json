@@ -1,0 +1,1156 @@
+{
+ "info": {
+  "machine": "aarch64",
+  "cpu_count": 20,
+  "threads": 20,
+  "affinity": 20,
+  "load_before": 10.23974609375,
+  "load_after": 2.02880859375,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "2.5.5",
+   "piquasso": "8.1.0",
+   "tensorflow": "2.21.0",
+   "numba": "0.68.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 8
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.00016268808394670486,
+   "min_s": 7.311999797821045e-05,
+   "max_s": 0.00020087999291718006,
+   "calls": 21,
+   "first_s": 0.0033909929916262627,
+   "precision": "complex128",
+   "diff": 107.21595944034863,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 12
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.00015739211812615395,
+   "min_s": 7.235212251543999e-05,
+   "max_s": 0.00018694414757192135,
+   "calls": 21,
+   "first_s": 0.0001661921851336956,
+   "precision": "complex128",
+   "diff": 3673.7040078185432,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 16
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0006037759594619274,
+   "min_s": 0.0003682090900838375,
+   "max_s": 0.0008588798809796572,
+   "calls": 21,
+   "first_s": 0.00028977589681744576,
+   "precision": "complex128",
+   "diff": 205.73095797648,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 20
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.004538642009720206,
+   "min_s": 0.0032641610596328974,
+   "max_s": 0.005474864970892668,
+   "calls": 21,
+   "first_s": 0.0033225768711417913,
+   "precision": "complex128",
+   "diff": 2035.3485779556665,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 24
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.040813900064677,
+   "min_s": 0.03766655479557812,
+   "max_s": 0.04381993296556175,
+   "calls": 5,
+   "first_s": 0.04033769201487303,
+   "precision": "complex128",
+   "diff": 16046.249770131108,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 26
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.16343411104753613,
+   "min_s": 0.1568596779834479,
+   "max_s": 0.16983803384937346,
+   "calls": 5,
+   "first_s": 0.1660451041534543,
+   "precision": "complex128",
+   "diff": 3114.2966249315796,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 28
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.6422906909137964,
+   "min_s": 0.6126082681585103,
+   "max_s": 0.665040812920779,
+   "calls": 5,
+   "first_s": 0.6692034879233688,
+   "precision": "complex128",
+   "diff": 9352.273722405589,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 30
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 2.636082223849371,
+   "min_s": 2.6139489531051368,
+   "max_s": 2.6681634129490703,
+   "calls": 5,
+   "first_s": 2.6472479559015483,
+   "precision": "complex128",
+   "diff": 29754.567577103866,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent",
+   "size": {
+    "n": 32
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 10.622620181529783,
+   "min_s": 10.598189258016646,
+   "max_s": 10.64705110504292,
+   "calls": 2,
+   "first_s": 10.772238509962335,
+   "precision": "complex128",
+   "diff": 50559.2383522957,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent_repeated",
+   "size": {
+    "matrix": 8,
+    "photons": 8
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0010853121057152748,
+   "min_s": 0.0004140320234000683,
+   "max_s": 0.0034778250847011805,
+   "calls": 21,
+   "first_s": 0.0011008318979293108,
+   "precision": "complex128",
+   "diff": 87.25676443179526,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent_repeated",
+   "size": {
+    "matrix": 8,
+    "photons": 12
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0004003518261015415,
+   "min_s": 0.0002835518680512905,
+   "max_s": 0.0006991371046751738,
+   "calls": 21,
+   "first_s": 0.000398912001401186,
+   "precision": "complex128",
+   "diff": 322.7750166721275,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent_repeated",
+   "size": {
+    "matrix": 8,
+    "photons": 16
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0006173599977046251,
+   "min_s": 0.0005301281344145536,
+   "max_s": 0.0018059678841382265,
+   "calls": 21,
+   "first_s": 0.0005733119323849678,
+   "precision": "complex128",
+   "diff": 279.4090349559357,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent_repeated",
+   "size": {
+    "matrix": 8,
+    "photons": 20
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.00047735986299812794,
+   "min_s": 0.0004422878846526146,
+   "max_s": 0.0019935520831495523,
+   "calls": 21,
+   "first_s": 0.0017226559575647116,
+   "precision": "complex128",
+   "diff": 287.80111635629703,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent_repeated",
+   "size": {
+    "matrix": 8,
+    "photons": 24
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.000910912174731493,
+   "min_s": 0.000704111997038126,
+   "max_s": 0.0027064168825745583,
+   "calls": 21,
+   "first_s": 0.0016827208455651999,
+   "precision": "complex128",
+   "diff": 890.4205815437177,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent_repeated",
+   "size": {
+    "matrix": 8,
+    "photons": 28
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.001249935943633318,
+   "min_s": 0.0009348639287054539,
+   "max_s": 0.001708432100713253,
+   "calls": 21,
+   "first_s": 0.0012763841077685356,
+   "precision": "complex128",
+   "diff": 889.857272107979,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "permanent_repeated",
+   "size": {
+    "matrix": 8,
+    "photons": 32
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.002581105101853609,
+   "min_s": 0.0019304000306874514,
+   "max_s": 0.004059327999129891,
+   "calls": 21,
+   "first_s": 0.0025783691089600325,
+   "precision": "complex128",
+   "diff": 2801.4079060145164,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 8
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 7.2319526225328445e-06,
+   "min_s": 6.800051778554916e-06,
+   "max_s": 9.184004738926888e-06,
+   "calls": 21,
+   "first_s": 7.072021253407001e-05,
+   "precision": "complex128",
+   "diff": 8.542622073570043e-14,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 12
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 2.595200203359127e-05,
+   "min_s": 2.5135930627584457e-05,
+   "max_s": 2.8895912691950798e-05,
+   "calls": 21,
+   "first_s": 7.04638659954071e-05,
+   "precision": "complex128",
+   "diff": 1.897905160165928e-14,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 16
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.00011614407412707806,
+   "min_s": 0.00011537596583366394,
+   "max_s": 0.00012231990694999695,
+   "calls": 21,
+   "first_s": 0.00016481592319905758,
+   "precision": "complex128",
+   "diff": 1.5051199049416106e-13,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 20
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0006595200393348932,
+   "min_s": 0.0006354080978780985,
+   "max_s": 0.0009043680038303137,
+   "calls": 21,
+   "first_s": 0.0016933439765125513,
+   "precision": "complex128",
+   "diff": 9.8158144511845e-12,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 24
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.001716336002573371,
+   "min_s": 0.0013415198773145676,
+   "max_s": 0.002579776104539633,
+   "calls": 21,
+   "first_s": 0.0032209439668804407,
+   "precision": "complex128",
+   "diff": 7.720060491736959e-11,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 28
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.004952496150508523,
+   "min_s": 0.003687296062707901,
+   "max_s": 0.005616544978693128,
+   "calls": 21,
+   "first_s": 0.006018177140504122,
+   "precision": "complex128",
+   "diff": 9.988368497989095e-11,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 32
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.010319153079763055,
+   "min_s": 0.009777840925380588,
+   "max_s": 0.011359361000359058,
+   "calls": 5,
+   "first_s": 0.012118496932089329,
+   "precision": "complex128",
+   "diff": 3.0603838923615684e-10,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "hafnian",
+   "size": {
+    "n": 36
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.034791812067851424,
+   "min_s": 0.03364605107344687,
+   "max_s": 0.039485716028138995,
+   "calls": 5,
+   "first_s": 0.04172939597629011,
+   "precision": "complex128",
+   "diff": 3.1275567720305973e-10,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 8
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 8.383998647332191e-06,
+   "min_s": 8.176080882549286e-06,
+   "max_s": 1.2160046026110649e-05,
+   "calls": 21,
+   "first_s": 4.260800778865814e-05,
+   "precision": "complex128",
+   "diff": 8.581605517926144e-15,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 12
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 3.2159965485334396e-05,
+   "min_s": 3.179209306836128e-05,
+   "max_s": 3.510410897433758e-05,
+   "calls": 21,
+   "first_s": 8.294405415654182e-05,
+   "precision": "complex128",
+   "diff": 4.696126934346699e-14,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 16
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.00014899205416440964,
+   "min_s": 0.0001479519996792078,
+   "max_s": 0.00015329592861235142,
+   "calls": 21,
+   "first_s": 0.00016948790289461613,
+   "precision": "complex128",
+   "diff": 3.302074446996495e-14,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 20
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0016673929058015347,
+   "min_s": 0.0010885440278798342,
+   "max_s": 0.00205212808214128,
+   "calls": 21,
+   "first_s": 0.0009966399520635605,
+   "precision": "complex128",
+   "diff": 4.337663651508658e-13,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 24
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0019525920506566763,
+   "min_s": 0.0013508638367056847,
+   "max_s": 0.0029025122057646513,
+   "calls": 21,
+   "first_s": 0.0016505441162735224,
+   "precision": "complex128",
+   "diff": 1.1557503357492912e-12,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 28
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.003767776070162654,
+   "min_s": 0.003184833098202944,
+   "max_s": 0.00410528015345335,
+   "calls": 21,
+   "first_s": 0.003401041030883789,
+   "precision": "complex128",
+   "diff": 8.524768387172595e-12,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 32
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.01419102493673563,
+   "min_s": 0.01325808116234839,
+   "max_s": 0.014333825092762709,
+   "calls": 5,
+   "first_s": 0.013671186054125428,
+   "precision": "complex128",
+   "diff": 1.4653958802607014e-10,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "loop_hafnian",
+   "size": {
+    "n": 36
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.04396133194677532,
+   "min_s": 0.041780180064961314,
+   "max_s": 0.04652787605300546,
+   "calls": 5,
+   "first_s": 0.04670757311396301,
+   "precision": "complex128",
+   "diff": 2.2123760238992477e-10,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 6
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 5.728099495172501e-06,
+   "min_s": 5.552079528570175e-06,
+   "max_s": 1.164805144071579e-05,
+   "calls": 21,
+   "first_s": 4.560011439025402e-05,
+   "precision": "complex128",
+   "diff": 8.982873844856837e-13,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 8
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 2.3600179702043533e-05,
+   "min_s": 2.3311935365200043e-05,
+   "max_s": 2.825586125254631e-05,
+   "calls": 21,
+   "first_s": 3.2768119126558304e-05,
+   "precision": "complex128",
+   "diff": 1.2209675287202088e-11,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 10
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.00011180783621966839,
+   "min_s": 0.00010897614993155003,
+   "max_s": 0.00013009598478674889,
+   "calls": 21,
+   "first_s": 0.00013457611203193665,
+   "precision": "complex128",
+   "diff": 3.4651219844680173e-10,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 12
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.000535840867087245,
+   "min_s": 0.0005278561729937792,
+   "max_s": 0.0005775999743491411,
+   "calls": 21,
+   "first_s": 0.0010427040979266167,
+   "precision": "complex128",
+   "diff": 3.0717066289601968e-09,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 14
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0023897760547697544,
+   "min_s": 0.002375184092670679,
+   "max_s": 0.002403263933956623,
+   "calls": 21,
+   "first_s": 0.002396736992523074,
+   "precision": "complex128",
+   "diff": 1.381216678350279e-07,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 16
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.009864432970061898,
+   "min_s": 0.009845328982919455,
+   "max_s": 0.009890223853290081,
+   "calls": 5,
+   "first_s": 0.010050656972452998,
+   "precision": "complex128",
+   "diff": 2.5698017609490237e-06,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 18
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.04121806798502803,
+   "min_s": 0.041160803055390716,
+   "max_s": 0.04127741185948253,
+   "calls": 5,
+   "first_s": 0.041536835953593254,
+   "precision": "complex128",
+   "diff": 5.407352437707694e-06,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "torontonian",
+   "size": {
+    "modes": 20
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.1748729278333485,
+   "min_s": 0.17400492704473436,
+   "max_s": 0.17556659108959138,
+   "calls": 5,
+   "first_s": 0.1740241590887308,
+   "precision": "complex128",
+   "diff": 0.0009007656004524545,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 3,
+    "modes": 6
+   },
+   "tool": "Piquasso (pure-Fock simulator, numpy)",
+   "device": "cpu",
+   "median_s": 0.003684624098241329,
+   "min_s": 0.001604096032679081,
+   "max_s": 0.0038755200803279877,
+   "calls": 5,
+   "first_s": 0.0854182958137244,
+   "precision": "complex128",
+   "diff": 1.3877787807814457e-17,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 3,
+    "modes": 6
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.00012636813335120678,
+   "min_s": 0.00012112013064324856,
+   "max_s": 0.0002233439590781927,
+   "calls": 21,
+   "first_s": 0.0004947839770466089,
+   "precision": "complex128",
+   "diff": 5526.5772484557465,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 4,
+    "modes": 8
+   },
+   "tool": "Piquasso (pure-Fock simulator, numpy)",
+   "device": "cpu",
+   "median_s": 0.005094449035823345,
+   "min_s": 0.0031939041800796986,
+   "max_s": 0.006568529177457094,
+   "calls": 21,
+   "first_s": 0.007461536908522248,
+   "precision": "complex128",
+   "diff": 1.0408340855860843e-17,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 4,
+    "modes": 8
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.0001467361580580473,
+   "min_s": 0.00013822410255670547,
+   "max_s": 0.00020329607650637627,
+   "calls": 21,
+   "first_s": 0.0003778079990297556,
+   "precision": "complex128",
+   "diff": 920.620060007643,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 5,
+    "modes": 10
+   },
+   "tool": "Piquasso (pure-Fock simulator, numpy)",
+   "device": "cpu",
+   "median_s": 0.11067487299442291,
+   "min_s": 0.11047236202284694,
+   "max_s": 0.1109946658834815,
+   "calls": 5,
+   "first_s": 0.1128095940221101,
+   "precision": "complex128",
+   "diff": 2.168404344971009e-18,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 5,
+    "modes": 10
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.00018606404773890972,
+   "min_s": 0.0001789601519703865,
+   "max_s": 0.00027851201593875885,
+   "calls": 21,
+   "first_s": 0.0005280638579279184,
+   "precision": "complex128",
+   "diff": 493.4627647203834,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 6,
+    "modes": 12
+   },
+   "tool": "Piquasso (pure-Fock simulator, numpy)",
+   "device": "cpu",
+   "median_s": 5.121740595903248,
+   "min_s": 4.881156733958051,
+   "max_s": 5.1829536410514265,
+   "calls": 5,
+   "first_s": 5.099127172958106,
+   "precision": "complex128",
+   "diff": 1.3010426069826053e-18,
+   "diff_kind": "abs",
+   "note": "evolves the state in the Fock space of up to N photons in 2N modes"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 6,
+    "modes": 12
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.0004137598443776369,
+   "min_s": 0.000404528109356761,
+   "max_s": 0.0005749119445681572,
+   "calls": 21,
+   "first_s": 0.0007702880539000034,
+   "precision": "complex128",
+   "diff": 291.741045616719,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 7,
+    "modes": 14
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.0017586881294846535,
+   "min_s": 0.0017456000205129385,
+   "max_s": 0.0024761760141700506,
+   "calls": 21,
+   "first_s": 0.0027804640121757984,
+   "precision": "complex128",
+   "diff": 5.571202594445318,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 8,
+    "modes": 16
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.01162763312458992,
+   "min_s": 0.011545631801709533,
+   "max_s": 0.012626767857000232,
+   "calls": 5,
+   "first_s": 0.013356256997212768,
+   "precision": "complex128",
+   "diff": 3.638565736652482,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 9,
+    "modes": 18
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.13458531419746578,
+   "min_s": 0.1326223690994084,
+   "max_s": 0.13497896119952202,
+   "calls": 5,
+   "first_s": 0.13448721705935895,
+   "precision": "complex128",
+   "diff": 7.8245146355458886,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "distribution",
+   "size": {
+    "photons": 10,
+    "modes": 20
+   },
+   "tool": "Piquasso (SamplingSimulator)",
+   "device": "cpu",
+   "median_s": 0.8783886039163917,
+   "min_s": 0.8723745378665626,
+   "max_s": 0.902394118020311,
+   "calls": 5,
+   "first_s": 0.889461309183389,
+   "precision": "complex128",
+   "diff": 9.018710192986248,
+   "diff_kind": "abs",
+   "note": "computes every occupation up to the cutoff, lower photon numbers included"
+  },
+  {
+   "workload": "threshold_distribution",
+   "size": {
+    "modes": 6,
+    "patterns": 64
+   },
+   "tool": "Piquasso (per pattern)",
+   "device": "cpu",
+   "median_s": 0.002440062817186117,
+   "min_s": 0.0024387838784605265,
+   "max_s": 0.0024674879387021065,
+   "calls": 5,
+   "first_s": 0.010083022993057966,
+   "precision": "complex128",
+   "diff": 1.403391292065237e-15,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "threshold_distribution",
+   "size": {
+    "modes": 8,
+    "patterns": 256
+   },
+   "tool": "Piquasso (per pattern)",
+   "device": "cpu",
+   "median_s": 0.011117167072370648,
+   "min_s": 0.011102479882538319,
+   "max_s": 0.01114886300638318,
+   "calls": 5,
+   "first_s": 0.011329967994242907,
+   "precision": "complex128",
+   "diff": 2.2149979333335734e-15,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "threshold_distribution",
+   "size": {
+    "modes": 10,
+    "patterns": 1024
+   },
+   "tool": "Piquasso (per pattern)",
+   "device": "cpu",
+   "median_s": 0.0505064120516181,
+   "min_s": 0.050494028022512794,
+   "max_s": 0.05064372415654361,
+   "calls": 5,
+   "first_s": 0.05084412498399615,
+   "precision": "complex128",
+   "diff": 4.539210600820222e-15,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "threshold_distribution",
+   "size": {
+    "modes": 12,
+    "patterns": 4096
+   },
+   "tool": "Piquasso (per pattern)",
+   "device": "cpu",
+   "median_s": 0.24950147001072764,
+   "min_s": 0.24932406283915043,
+   "max_s": 0.2498390709515661,
+   "calls": 5,
+   "first_s": 0.2502488309983164,
+   "precision": "complex128",
+   "diff": 7.037959489286302e-15,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "threshold_distribution",
+   "size": {
+    "modes": 14,
+    "patterns": 16384
+   },
+   "tool": "Piquasso (per pattern)",
+   "device": "cpu",
+   "median_s": 1.3862590508069843,
+   "min_s": 1.385568814817816,
+   "max_s": 1.3877981810364872,
+   "calls": 5,
+   "first_s": 1.387230986962095,
+   "precision": "complex128",
+   "diff": 1.366713351962895e-14,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "threshold_distribution",
+   "size": {
+    "modes": 16,
+    "patterns": 65536
+   },
+   "tool": "Piquasso (per pattern)",
+   "device": "cpu",
+   "median_s": 8.859428020892665,
+   "min_s": 8.854272630997002,
+   "max_s": 8.864025651942939,
+   "calls": 3,
+   "first_s": 8.88998447288759,
+   "precision": "complex128",
+   "diff": 2.4036198165792215e-14,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "threshold_distribution",
+   "size": {
+    "modes": 18,
+    "patterns": 262144
+   },
+   "tool": "Piquasso (per pattern)",
+   "device": "cpu",
+   "median_s": 66.52397026703693,
+   "min_s": 66.52397026703693,
+   "max_s": 66.52397026703693,
+   "calls": 1,
+   "first_s": 66.52397026703693,
+   "precision": "complex128",
+   "diff": 3.257661226935667e-14,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "pnr_probability",
+   "size": {
+    "modes": 8,
+    "photons": 8
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.00019950419664382935,
+   "min_s": 0.00019752001389861107,
+   "max_s": 0.00024112011305987835,
+   "calls": 21,
+   "first_s": 0.0003719199448823929,
+   "precision": "complex128",
+   "diff": 1.486043072983141e-11,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "pnr_probability",
+   "size": {
+    "modes": 12,
+    "photons": 12
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.0015699360519647598,
+   "min_s": 0.0015293429605662823,
+   "max_s": 0.001810592133551836,
+   "calls": 21,
+   "first_s": 0.002105951076373458,
+   "precision": "complex128",
+   "diff": 2.894828439082508e-11,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "pnr_probability",
+   "size": {
+    "modes": 16,
+    "photons": 16
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.012470507994294167,
+   "min_s": 0.012398045044392347,
+   "max_s": 0.012712541036307812,
+   "calls": 5,
+   "first_s": 0.012518924893811345,
+   "precision": "complex128",
+   "diff": 5.12510038602801e-08,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "pnr_probability",
+   "size": {
+    "modes": 20,
+    "photons": 20
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 0.16148400492966175,
+   "min_s": 0.16141224489547312,
+   "max_s": 0.16177699691616,
+   "calls": 5,
+   "first_s": 0.16763952397741377,
+   "precision": "complex128",
+   "diff": 9.7664306799364e-07,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "pnr_probability",
+   "size": {
+    "modes": 24,
+    "photons": 24
+   },
+   "tool": "Piquasso",
+   "device": "cpu",
+   "median_s": 3.333916581934318,
+   "min_s": 3.329242912121117,
+   "max_s": 3.353254410903901,
+   "calls": 5,
+   "first_s": 3.3648197948932648,
+   "precision": "complex128",
+   "diff": 7.42922624668198e-05,
+   "diff_kind": "rel"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.0
+   },
+   "tool": "Piquasso (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.05261972500011325,
+   "min_s": 0.04024467314593494,
+   "max_s": 0.05822471505962312,
+   "calls": 5,
+   "first_s": 0.08582204906269908,
+   "precision": "complex128",
+   "diff": 1.1973755320582313e-12,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; total-photon-number cutoff"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.0
+   },
+   "tool": "Piquasso (TensorFlow)",
+   "device": "cpu",
+   "median_s": 1.499561253003776,
+   "min_s": 1.198672582861036,
+   "max_s": 1.6285046190023422,
+   "calls": 5,
+   "first_s": 1.5046909868251532,
+   "precision": "complex128",
+   "diff": 1.3877787807814457e-16,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; total-photon-number cutoff"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "Piquasso (TensorFlow)",
+   "device": "cpu",
+   "median_s": 104.02260360703804,
+   "min_s": 104.02260360703804,
+   "max_s": 104.02260360703804,
+   "calls": 1,
+   "first_s": 104.02260360703804,
+   "precision": "complex128",
+   "diff": 7.306532245898723e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; total-photon-number cutoff"
+  }
+ ]
+}

@@ -64,6 +64,7 @@ product for that job, as Ansys's public product page lists them (not run).
 | Heat (`lightsim.fem`): steady and transient conduction, heaters, thermo-optic phase shifters | ✅ | femwell | HEAT |
 | Electrostatics (`lightsim.fem`): capacitance matrices, anisotropic dielectrics, electro-optic (Pockels) modulators | ✅ | femwell, Palace, Elmer | CHARGE |
 | Circuits (`lightsim.circuit`): S-matrix of a gdsfactory netlist from component models, models interchangeable with SAX | ✅ frequency domain ([Circuit simulation](modules/circuit.md)) | SAX | INTERCONNECT (also time domain) |
+| Quantum light (`lightsim.quantum`): photons (permanents, all outcomes at once, partly distinguishable photons) and Gaussian states (hafnians, threshold detection) through lossy, frequency-dependent circuits; sources, detectors, heralded gates; gradients for inverse design | ✅ 118 validation cases, cross-checked against The Walrus, Strawberry Fields and Perceval ([Quantum light](quantum/overview.md), [what is missing](quantum/features.md)) | Strawberry Fields, The Walrus, Perceval | qINTERCONNECT |
 | Charge transport (drift-diffusion) for carrier-depletion modulators and photodetectors | ❌ not started (carrier-plasma index changes are imported, `lightsim.eo`) | DEVSIM | CHARGE |
 
 ## In Lumerical FDTD, not in lightsim

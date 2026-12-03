@@ -1,0 +1,29 @@
+[package]
+name = "lightsim-quantum-cli"
+description = "The `lightsim quantum` commands: run JSON circuit documents, validate, benchmark"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lib]
+name = "lightsim_quantum_cli"
+
+[features]
+default = []
+cuda = ["dep:lightsim-quantum-cuda"]
+# Portable GPU backend through wgpu: --gpu vulkan:N (any Vulkan GPU: AMD,
+# NVIDIA, Intel) and, on macOS, --gpu metal:N (Apple GPUs). Needs only a
+# driver at run time, no SDK to build. `vulkan` and `metal` are aliases.
+wgpu = ["dep:lightsim-quantum-wgpu"]
+vulkan = ["wgpu"]
+metal = ["wgpu"]
+
+[dependencies]
+lightsim-quantum = { path = "../lightsim-quantum" }
+lightsim-quantum-cuda = { path = "../lightsim-quantum-cuda", optional = true }
+lightsim-quantum-wgpu = { path = "../lightsim-quantum-wgpu", optional = true }
+serde_json.workspace = true
+anyhow.workspace = true
+rayon.workspace = true

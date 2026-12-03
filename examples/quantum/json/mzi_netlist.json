@@ -1,0 +1,23 @@
+{
+  "format": "lightsim-quantum/1",
+  "name": "Lossy MZI from two couplers and a phase shifter",
+  "circuit": {
+    "kind": "netlist",
+    "instances": {
+      "dc1": {"model": "beam_splitter", "cross": 0.5, "loss_db": 0.1},
+      "ps":  {"model": "phase_shifter", "phase": 1.2},
+      "wg":  {"model": "waveguide", "length": 1e-4, "neff": 2.4, "ng": 4.2, "loss_db_per_m": 200},
+      "dc2": {"model": "beam_splitter", "cross": 0.5, "loss_db": 0.1}
+    },
+    "connections": [["dc1.out0", "ps.in"], ["ps.out", "dc2.in0"], ["dc1.out1", "wg.in"], ["wg.out", "dc2.in1"]],
+    "ports": [["in0", "dc1.in0"], ["in1", "dc1.in1"], ["out0", "dc2.out0"], ["out1", "dc2.out1"]],
+    "inputs": ["in0", "in1"],
+    "outputs": ["out0", "out1"]
+  },
+  "wavelengths": [1.54e-6, 1.55e-6, 1.56e-6],
+  "tasks": [
+    {"id": "T", "type": "transfer"},
+    {"id": "two_photons", "type": "distribution", "input": [1, 1]},
+    {"id": "herald", "type": "fock", "input": [1, 1], "measure": [100, 1]}
+  ]
+}

@@ -1,0 +1,114 @@
+{
+ "info": {
+  "machine": "aarch64",
+  "cpu_count": 20,
+  "threads": 20,
+  "affinity": 20,
+  "load_before": 1.1787109375,
+  "load_after": 2.74658203125,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.21.0",
+   "strawberryfields": "0.23.0",
+   "tensorflow": "2.15.1",
+   "numba": "0.68.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.05024817795492709,
+   "min_s": 0.04957579402253032,
+   "max_s": 0.0762121460866183,
+   "calls": 5,
+   "first_s": 1.399025903083384,
+   "precision": "complex128",
+   "diff": 4.461572863601049e-06,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.2798846811056137,
+   "min_s": 0.26665795291773975,
+   "max_s": 0.29762863903306425,
+   "calls": 5,
+   "first_s": 0.282577863894403,
+   "precision": "complex128",
+   "diff": 1.3033324031130888e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.5465849679894745,
+   "min_s": 0.5121091019827873,
+   "max_s": 0.6098773148842156,
+   "calls": 5,
+   "first_s": 0.6296921041794121,
+   "precision": "complex128",
+   "diff": 2.8366283150171867e-07,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     5,
+     5,
+     6
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.5751722790300846,
+   "min_s": 0.5184866320341825,
+   "max_s": 0.6025985488668084,
+   "calls": 5,
+   "first_s": 0.5668390360660851,
+   "precision": "complex128",
+   "diff": 8.728333833663005e-05,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  }
+ ]
+}

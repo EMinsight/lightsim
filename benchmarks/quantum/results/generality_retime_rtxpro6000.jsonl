@@ -1,0 +1,132 @@
+{"threads": 64, "round": 1, "build": "old", "case": "loop hafnian real 18x18", "median_ms": 0.1183070708066225, "min_ms": 0.0908559886738658, "load": 5.10009765625}
+{"threads": 64, "round": 1, "build": "old", "case": "hafnian real 22x22", "median_ms": 0.2647479996085167, "min_ms": 0.2247580559924245, "load": 5.01171875}
+{"threads": 64, "round": 1, "build": "old", "case": "loop hafnian banded 18x18", "median_ms": 0.10828289669007063, "min_ms": 0.08264498319476843, "load": 4.7705078125}
+{"threads": 64, "round": 1, "build": "old", "case": "loop hafnian random 18x18", "median_ms": 0.106489984318614, "min_ms": 0.0831950455904007, "load": 4.5712890625}
+{"threads": 64, "round": 1, "build": "old", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.19077607430517673, "min_ms": 0.19014498684555292, "load": 4.76611328125}
+{"threads": 64, "round": 1, "build": "old", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.1272810623049736, "min_ms": 0.12550805695354939, "load": 4.2666015625}
+{"threads": 64, "round": 1, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.20121200941503048, "min_ms": 0.16787205822765827, "load": 4.0048828125}
+{"threads": 64, "round": 1, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.21464203018695116, "min_ms": 0.18173304852098227, "load": 4.00439453125}
+{"threads": 64, "round": 1, "build": "old", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.011045951396226883, "min_ms": 0.010865973308682442, "load": 3.84375}
+{"threads": 64, "round": 1, "build": "old", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.2581679727882147, "min_ms": 0.24679000489413738, "load": 3.8564453125}
+{"threads": 64, "round": 1, "build": "old", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.2673310227692127, "min_ms": 0.22490799892693758, "load": 4.125}
+{"threads": 64, "round": 1, "build": "ref", "case": "loop hafnian real 18x18", "median_ms": 0.08980499114841223, "min_ms": 0.06985501386225224, "load": 4.4072265625}
+{"threads": 64, "round": 1, "build": "ref", "case": "hafnian real 22x22", "median_ms": 0.1996000064536929, "min_ms": 0.16420695465058088, "load": 4.61669921875}
+{"threads": 64, "round": 1, "build": "ref", "case": "loop hafnian banded 18x18", "median_ms": 0.10146189015358686, "min_ms": 0.080329948104918, "load": 4.56689453125}
+{"threads": 64, "round": 1, "build": "ref", "case": "loop hafnian random 18x18", "median_ms": 0.09760702960193157, "min_ms": 0.07779698353260756, "load": 4.60205078125}
+{"threads": 64, "round": 1, "build": "ref", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.24479697458446026, "min_ms": 0.2387790009379387, "load": 4.884765625}
+{"threads": 64, "round": 1, "build": "ref", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.1433350844308734, "min_ms": 0.1412419369444251, "load": 4.89404296875}
+{"threads": 64, "round": 1, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.04724098835140467, "min_ms": 0.0464289914816618, "load": 4.90283203125}
+{"threads": 64, "round": 1, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.2891939366236329, "min_ms": 0.1784380292519927, "load": 4.91064453125}
+{"threads": 64, "round": 1, "build": "ref", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.009834999218583107, "min_ms": 0.009624054655432701, "load": 5.0908203125}
+{"threads": 64, "round": 1, "build": "ref", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.4859290784224868, "min_ms": 0.3374869702383876, "load": 4.92333984375}
+{"threads": 64, "round": 1, "build": "ref", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.5312269786372781, "min_ms": 0.3524189814925194, "load": 4.84912109375}
+{"threads": 64, "round": 2, "build": "old", "case": "loop hafnian real 18x18", "median_ms": 0.11462194379419088, "min_ms": 0.09067601058632135, "load": 4.861328125}
+{"threads": 64, "round": 2, "build": "old", "case": "hafnian real 22x22", "median_ms": 0.23395102471113205, "min_ms": 0.20499806851148605, "load": 4.95263671875}
+{"threads": 64, "round": 2, "build": "old", "case": "loop hafnian banded 18x18", "median_ms": 0.1012519933283329, "min_ms": 0.08253403939306736, "load": 4.8759765625}
+{"threads": 64, "round": 2, "build": "old", "case": "loop hafnian random 18x18", "median_ms": 0.10886299423873425, "min_ms": 0.08535792585462332, "load": 4.8056640625}
+{"threads": 64, "round": 2, "build": "old", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.18999504391103983, "min_ms": 0.18935499247163534, "load": 4.68115234375}
+{"threads": 64, "round": 2, "build": "old", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.12516789138317108, "min_ms": 0.1238860422745347, "load": 4.70703125}
+{"threads": 64, "round": 2, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.2063000574707985, "min_ms": 0.17807690892368555, "load": 4.73095703125}
+{"threads": 64, "round": 2, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.23778597824275494, "min_ms": 0.1935199834406376, "load": 4.7529296875}
+{"threads": 64, "round": 2, "build": "old", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.011135940439999104, "min_ms": 0.010755960829555988, "load": 4.6123046875}
+{"threads": 64, "round": 2, "build": "old", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.27980003505945206, "min_ms": 0.25976006872951984, "load": 4.48291015625}
+{"threads": 64, "round": 2, "build": "old", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.3137210151180625, "min_ms": 0.30175200663506985, "load": 4.28369140625}
+{"threads": 64, "round": 2, "build": "ref", "case": "loop hafnian real 18x18", "median_ms": 0.08744094520807266, "min_ms": 0.07418100722134113, "load": 4.2607421875}
+{"threads": 64, "round": 2, "build": "ref", "case": "hafnian real 22x22", "median_ms": 0.20359503105282784, "min_ms": 0.1725279726088047, "load": 4.375}
+{"threads": 64, "round": 2, "build": "ref", "case": "loop hafnian banded 18x18", "median_ms": 0.08720101322978735, "min_ms": 0.0673510367050767, "load": 4.3447265625}
+{"threads": 64, "round": 2, "build": "ref", "case": "loop hafnian random 18x18", "median_ms": 0.09554298594594002, "min_ms": 0.080890953540802, "load": 4.67333984375}
+{"threads": 64, "round": 2, "build": "ref", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.24235399905592203, "min_ms": 0.240771914832294, "load": 4.85986328125}
+{"threads": 64, "round": 2, "build": "ref", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.1257380936294794, "min_ms": 0.12450700160115957, "load": 4.71044921875}
+{"threads": 64, "round": 2, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.046940986067056656, "min_ms": 0.04648999311029911, "load": 4.6533203125}
+{"threads": 64, "round": 2, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.2639859449118376, "min_ms": 0.17755699809640646, "load": 4.84130859375}
+{"threads": 64, "round": 2, "build": "ref", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.00867305789142847, "min_ms": 0.008372939191758633, "load": 4.95263671875}
+{"threads": 64, "round": 2, "build": "ref", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.46912406105548143, "min_ms": 0.29744592029601336, "load": 5.03662109375}
+{"threads": 64, "round": 2, "build": "ref", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.5424349801614881, "min_ms": 0.3446181071922183, "load": 5.251953125}
+{"threads": 64, "round": 3, "build": "old", "case": "loop hafnian real 18x18", "median_ms": 0.10829197708517313, "min_ms": 0.08113204967230558, "load": 5.39208984375}
+{"threads": 64, "round": 3, "build": "old", "case": "hafnian real 22x22", "median_ms": 0.25192799512296915, "min_ms": 0.21497299894690514, "load": 5.2802734375}
+{"threads": 64, "round": 3, "build": "old", "case": "loop hafnian banded 18x18", "median_ms": 0.11126697063446045, "min_ms": 0.09165809024125338, "load": 5.09765625}
+{"threads": 64, "round": 3, "build": "old", "case": "loop hafnian random 18x18", "median_ms": 0.10513688903301954, "min_ms": 0.0839160056784749, "load": 5.08935546875}
+{"threads": 64, "round": 3, "build": "old", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.249334960244596, "min_ms": 0.24612899869680405, "load": 5.08203125}
+{"threads": 64, "round": 3, "build": "old", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.12462702579796314, "min_ms": 0.12358603999018669, "load": 4.99560546875}
+{"threads": 64, "round": 3, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.19239902030676603, "min_ms": 0.15736592467874289, "load": 4.99609375}
+{"threads": 64, "round": 3, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.26542891282588243, "min_ms": 0.20396604668349028, "load": 4.99658203125}
+{"threads": 64, "round": 3, "build": "old", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.011196942068636417, "min_ms": 0.01097691711038351, "load": 5.00341796875}
+{"threads": 64, "round": 3, "build": "old", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.25228806771337986, "min_ms": 0.2402900718152523, "load": 5.0029296875}
+{"threads": 64, "round": 3, "build": "old", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.28447702061384916, "min_ms": 0.2745320089161396, "load": 5.1630859375}
+{"threads": 64, "round": 3, "build": "ref", "case": "loop hafnian real 18x18", "median_ms": 0.09939901065081358, "min_ms": 0.07723609451204538, "load": 5.310546875}
+{"threads": 64, "round": 3, "build": "ref", "case": "hafnian real 22x22", "median_ms": 0.20330608822405338, "min_ms": 0.1746920170262456, "load": 5.28564453125}
+{"threads": 64, "round": 3, "build": "ref", "case": "loop hafnian banded 18x18", "median_ms": 0.08731090929359198, "min_ms": 0.06992497947067022, "load": 5.3095703125}
+{"threads": 64, "round": 3, "build": "ref", "case": "loop hafnian random 18x18", "median_ms": 0.08692999836057425, "min_ms": 0.0697550131008029, "load": 5.181640625}
+{"threads": 64, "round": 3, "build": "ref", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.25185802951455116, "min_ms": 0.24109205696731806, "load": 5.0869140625}
+{"threads": 64, "round": 3, "build": "ref", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.14403602108359337, "min_ms": 0.142353936098516, "load": 5.07958984375}
+{"threads": 64, "round": 3, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.04712992813438177, "min_ms": 0.04685006570070982, "load": 4.91259765625}
+{"threads": 64, "round": 3, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.2048569731414318, "min_ms": 0.16762199811637402, "load": 4.75927734375}
+{"threads": 64, "round": 3, "build": "ref", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.009724986739456654, "min_ms": 0.009463983587920666, "load": 4.6982421875}
+{"threads": 64, "round": 3, "build": "ref", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.5083730211481452, "min_ms": 0.3364949952811003, "load": 4.64208984375}
+{"threads": 64, "round": 3, "build": "ref", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.5748029798269272, "min_ms": 0.3672919701784849, "load": 4.43017578125}
+{"threads": 1, "round": 1, "build": "old", "case": "loop hafnian real 18x18", "median_ms": 1.5959650045260787, "min_ms": 1.5876030083745718, "load": 4.47607421875}
+{"threads": 1, "round": 1, "build": "old", "case": "hafnian real 22x22", "median_ms": 5.922990036197007, "min_ms": 5.913926055654883, "load": 4.75830078125}
+{"threads": 1, "round": 1, "build": "old", "case": "loop hafnian banded 18x18", "median_ms": 1.677488093264401, "min_ms": 1.6220839461311698, "load": 5.10986328125}
+{"threads": 1, "round": 1, "build": "old", "case": "loop hafnian random 18x18", "median_ms": 1.6819849843159318, "min_ms": 1.67264009360224, "load": 5.42138671875}
+{"threads": 1, "round": 1, "build": "old", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.24794205091893673, "min_ms": 0.2457990776747465, "load": 5.57763671875}
+{"threads": 1, "round": 1, "build": "old", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.12534798588603735, "min_ms": 0.12413598597049713, "load": 5.37109375}
+{"threads": 1, "round": 1, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 3.495306009426713, "min_ms": 3.480363986454904, "load": 5.26123046875}
+{"threads": 1, "round": 1, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 4.295588005334139, "min_ms": 4.2782609816640615, "load": 5.16015625}
+{"threads": 1, "round": 1, "build": "old", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.008533010259270668, "min_ms": 0.008261995390057564, "load": 5.2275390625}
+{"threads": 1, "round": 1, "build": "old", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.27711503207683563, "min_ms": 0.27208798564970493, "load": 5.12890625}
+{"threads": 1, "round": 1, "build": "old", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.2794890897348523, "min_ms": 0.2783070085570216, "load": 5.1181640625}
+{"threads": 1, "round": 1, "build": "ref", "case": "loop hafnian real 18x18", "median_ms": 0.2445071004331112, "min_ms": 0.24170195683836937, "load": 5.18896484375}
+{"threads": 1, "round": 1, "build": "ref", "case": "hafnian real 22x22", "median_ms": 0.6259789224714041, "min_ms": 0.6222639931365848, "load": 5.314453125}
+{"threads": 1, "round": 1, "build": "ref", "case": "loop hafnian banded 18x18", "median_ms": 0.2428150037303567, "min_ms": 0.24183292407542467, "load": 5.208984375}
+{"threads": 1, "round": 1, "build": "ref", "case": "loop hafnian random 18x18", "median_ms": 0.24294503964483738, "min_ms": 0.24187297094613314, "load": 5.11181640625}
+{"threads": 1, "round": 1, "build": "ref", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.1923880772665143, "min_ms": 0.18581899348646402, "load": 5.0224609375}
+{"threads": 1, "round": 1, "build": "ref", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.10963506065309048, "min_ms": 0.10864296928048134, "load": 5.0205078125}
+{"threads": 1, "round": 1, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.04659988917410374, "min_ms": 0.04637904930859804, "load": 5.0185546875}
+{"threads": 1, "round": 1, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.7358740549534559, "min_ms": 0.7293150993064046, "load": 4.9365234375}
+{"threads": 1, "round": 1, "build": "ref", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.008803093805909157, "min_ms": 0.008422997780144215, "load": 4.94189453125}
+{"threads": 1, "round": 1, "build": "ref", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.24210300762206316, "min_ms": 0.23753696586936712, "load": 5.02685546875}
+{"threads": 1, "round": 1, "build": "ref", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.3734799101948738, "min_ms": 0.3680319059640169, "load": 5.0244140625}
+{"threads": 1, "round": 2, "build": "old", "case": "loop hafnian real 18x18", "median_ms": 1.2316779466345906, "min_ms": 1.2260100338608027, "load": 5.02197265625}
+{"threads": 1, "round": 2, "build": "old", "case": "hafnian real 22x22", "median_ms": 5.924372002482414, "min_ms": 5.915988935157657, "load": 4.93994140625}
+{"threads": 1, "round": 2, "build": "old", "case": "loop hafnian banded 18x18", "median_ms": 1.6284349840134382, "min_ms": 1.6196410870179534, "load": 5.02490234375}
+{"threads": 1, "round": 2, "build": "old", "case": "loop hafnian random 18x18", "median_ms": 1.6757950652390718, "min_ms": 1.6698059625923634, "load": 5.0205078125}
+{"threads": 1, "round": 2, "build": "old", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.24632003623992205, "min_ms": 0.24581898469477892, "load": 5.0185546875}
+{"threads": 1, "round": 2, "build": "old", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.12472702655941248, "min_ms": 0.12398592662066221, "load": 5.0166015625}
+{"threads": 1, "round": 2, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 3.5161380656063557, "min_ms": 3.490698989480734, "load": 5.01513671875}
+{"threads": 1, "round": 2, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 3.3369880402460694, "min_ms": 3.3061819849535823, "load": 5.09423828125}
+{"threads": 1, "round": 2, "build": "old", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.011096009984612465, "min_ms": 0.010845949873328209, "load": 5.20263671875}
+{"threads": 1, "round": 2, "build": "old", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.21033489610999823, "min_ms": 0.20948494784533978, "load": 5.10595703125}
+{"threads": 1, "round": 2, "build": "old", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.3631850704550743, "min_ms": 0.3610720159485936, "load": 5.01708984375}
+{"threads": 1, "round": 2, "build": "ref", "case": "loop hafnian real 18x18", "median_ms": 0.23987004533410072, "min_ms": 0.23902906104922295, "load": 4.85546875}
+{"threads": 1, "round": 2, "build": "ref", "case": "hafnian real 22x22", "median_ms": 0.8128300542011857, "min_ms": 0.8088439935818315, "load": 4.8037109375}
+{"threads": 1, "round": 2, "build": "ref", "case": "loop hafnian banded 18x18", "median_ms": 0.24003093130886555, "min_ms": 0.23911800235509872, "load": 4.81982421875}
+{"threads": 1, "round": 2, "build": "ref", "case": "loop hafnian random 18x18", "median_ms": 0.18532807007431984, "min_ms": 0.1841159537434578, "load": 4.83447265625}
+{"threads": 1, "round": 2, "build": "ref", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.21901901345700026, "min_ms": 0.21667499095201492, "load": 4.92822265625}
+{"threads": 1, "round": 2, "build": "ref", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.12611900456249714, "min_ms": 0.12383598368614912, "load": 4.93408203125}
+{"threads": 1, "round": 2, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.04657893441617489, "min_ms": 0.04640908446162939, "load": 4.939453125}
+{"threads": 1, "round": 2, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.6414930103346705, "min_ms": 0.5626039346680045, "load": 4.9443359375}
+{"threads": 1, "round": 2, "build": "ref", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.007731025107204914, "min_ms": 0.007472001016139984, "load": 5.029296875}
+{"threads": 1, "round": 2, "build": "ref", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.2744019730016589, "min_ms": 0.27230894193053246, "load": 4.78662109375}
+{"threads": 1, "round": 2, "build": "ref", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.3731199540197849, "min_ms": 0.3694649785757065, "load": 4.8037109375}
+{"threads": 1, "round": 3, "build": "old", "case": "loop hafnian real 18x18", "median_ms": 1.598539063706994, "min_ms": 1.5883240848779678, "load": 4.81982421875}
+{"threads": 1, "round": 3, "build": "old", "case": "hafnian real 22x22", "median_ms": 7.689171005040407, "min_ms": 7.678134017623961, "load": 4.75390625}
+{"threads": 1, "round": 3, "build": "old", "case": "loop hafnian banded 18x18", "median_ms": 1.6245589358732104, "min_ms": 1.4153450028970838, "load": 4.77392578125}
+{"threads": 1, "round": 3, "build": "old", "case": "loop hafnian random 18x18", "median_ms": 1.4333711005747318, "min_ms": 1.2856089742854238, "load": 4.95263671875}
+{"threads": 1, "round": 3, "build": "old", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.24654995650053024, "min_ms": 0.24582806508988142, "load": 5.72705078125}
+{"threads": 1, "round": 3, "build": "old", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.12449698988348246, "min_ms": 0.12379593681544065, "load": 5.91650390625}
+{"threads": 1, "round": 3, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 3.5129219759255648, "min_ms": 3.4897669684141874, "load": 6.08349609375}
+{"threads": 1, "round": 3, "build": "old", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 4.294425016269088, "min_ms": 3.7309289909899235, "load": 6.07666015625}
+{"threads": 1, "round": 3, "build": "old", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.008622999303042889, "min_ms": 0.008433009497821331, "load": 6.0703125}
+{"threads": 1, "round": 3, "build": "old", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.275042955763638, "min_ms": 0.2724380465224385, "load": 6.064453125}
+{"threads": 1, "round": 3, "build": "old", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.36408589221537113, "min_ms": 0.36165304481983185, "load": 6.1396484375}
+{"threads": 1, "round": 3, "build": "ref", "case": "loop hafnian real 18x18", "median_ms": 0.24051102809607983, "min_ms": 0.23939006496220827, "load": 6.12841796875}
+{"threads": 1, "round": 3, "build": "ref", "case": "hafnian real 22x22", "median_ms": 0.817736960016191, "min_ms": 0.8118980331346393, "load": 6.03759765625}
+{"threads": 1, "round": 3, "build": "ref", "case": "loop hafnian banded 18x18", "median_ms": 0.24234398733824492, "min_ms": 0.23959006648510695, "load": 6.11474609375}
+{"threads": 1, "round": 3, "build": "ref", "case": "loop hafnian random 18x18", "median_ms": 0.1848780084401369, "min_ms": 0.18398696556687355, "load": 6.18603515625}
+{"threads": 1, "round": 3, "build": "ref", "case": "permanent repeated 6x6 rows [4, 4, 4, 4, 4, 4]", "median_ms": 0.19220903050154448, "min_ms": 0.18749095033854246, "load": 6.25146484375}
+{"threads": 1, "round": 3, "build": "ref", "case": "permanent repeated 8x8 rows [8, 0, 8, 0, 8, 0, 8, 0]", "median_ms": 0.1432750141248107, "min_ms": 0.14114193618297577, "load": 6.99462890625}
+{"threads": 1, "round": 3, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 1.0 displacement 0.0", "median_ms": 0.046900007873773575, "min_ms": 0.046410015784204006, "load": 7.1552734375}
+{"threads": 1, "round": 3, "build": "ref", "case": "PNR probability 10 modes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] eta 0.9 displacement 0.05", "median_ms": 0.7346520433202386, "min_ms": 0.7293450180441141, "load": 7.30322265625}
+{"threads": 1, "round": 3, "build": "ref", "case": "Fock ket 2 modes cutoff 20", "median_ms": 0.01007493119686842, "min_ms": 0.00978400930762291, "load": 7.439453125}
+{"threads": 1, "round": 3, "build": "ref", "case": "distribution 6 photons 10 modes bunched loss 0.0", "median_ms": 0.27987000066787004, "min_ms": 0.2724889200180769, "load": 7.484375}
+{"threads": 1, "round": 3, "build": "ref", "case": "distribution 7 photons 9 modes  loss 0.0", "median_ms": 0.285728950984776, "min_ms": 0.2844668924808502, "load": 7.4453125}

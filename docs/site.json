@@ -264,6 +264,159 @@
           "summary": "How each test of FDTDX's simulation suite maps to a lightsim check."
         }
       ]
+    },
+    {
+      "id": "quantum",
+      "title": "Quantum light",
+      "pages": [
+        {
+          "file": "quantum/overview.md",
+          "title": "Quantum light",
+          "summary": "Photons and Gaussian states through circuits built from simulated or measured S-matrices."
+        },
+        {
+          "file": "quantum/guide/quickstart.md",
+          "title": "Quantum quick start",
+          "summary": "Hong-Ou-Mandel interference, a gate and Gaussian boson sampling in Python, JSON and Rust."
+        },
+        {
+          "file": "quantum/guide/circuits.md",
+          "title": "Circuits",
+          "summary": "Components, S-parameter tables from lightsim and files, mode circuits, netlists, loss and Clements meshes."
+        },
+        {
+          "file": "quantum/guide/photons.md",
+          "title": "Photons",
+          "summary": "Fock states, partially distinguishable photons with spectra, measurement masks and detectors."
+        },
+        {
+          "file": "quantum/guide/gaussian.md",
+          "title": "Gaussian states",
+          "summary": "Squeezed, coherent and thermal states, photon statistics, threshold detection, homodyne, ring squeezers."
+        },
+        {
+          "file": "quantum/guide/sources.md",
+          "title": "Photon sources and detectors",
+          "summary": "Microring SFWM and SPDC pair sources, emitters, detector models."
+        },
+        {
+          "file": "quantum/guide/gates.md",
+          "title": "Gates",
+          "summary": "Heralded linear-optical gates, their Choi matrices, success and fidelity."
+        },
+        {
+          "file": "quantum/guide/lightsim.md",
+          "title": "From classical simulations",
+          "summary": "Three devices simulated with lightsim and their quantum figures."
+        },
+        {
+          "file": "quantum/guide/inverse-design.md",
+          "title": "Inverse design of quantum figures of merit",
+          "summary": "Quantum figures of merit with exact gradients as lightsim inverse-design objectives."
+        },
+        {
+          "file": "quantum/guide/gpu.md",
+          "title": "Quantum kernels on GPUs",
+          "summary": "The CUDA kernels and when they pay."
+        },
+        {
+          "file": "quantum/guide/cli.md",
+          "title": "Quantum command line",
+          "summary": "run, validate, bench, info, catalog."
+        }
+      ]
+    },
+    {
+      "id": "quantum-methods",
+      "title": "Quantum methods",
+      "pages": [
+        {
+          "file": "quantum/modules/permanent.md",
+          "title": "Permanents",
+          "summary": "Glynn and Ryser with Gray codes, threads, repeated rows, GPU."
+        },
+        {
+          "file": "quantum/modules/hafnian.md",
+          "title": "Hafnians",
+          "summary": "Eigenvalue-trace hafnians, loop hafnians, torontonians."
+        },
+        {
+          "file": "quantum/modules/slos.md",
+          "title": "SLOS",
+          "summary": "All output amplitudes at once, on CPU and GPU."
+        },
+        {
+          "file": "quantum/modules/spectral.md",
+          "title": "Spectral engine",
+          "summary": "Multiphoton interference with spectra and frequency-dependent circuits."
+        },
+        {
+          "file": "quantum/modules/sources.md",
+          "title": "Source physics",
+          "summary": "Coupled-mode model of ring SFWM, threshold, squeezing, multi-pair statistics."
+        },
+        {
+          "file": "quantum/modules/differentiable.md",
+          "title": "Differentiable simulation",
+          "summary": "Reverse-mode tape, Gaussian and Fock layers with adjoints, checked against finite differences and MrMustard."
+        },
+        {
+          "file": "quantum/modules/encodings.md",
+          "title": "Cat and GKP states",
+          "summary": "Sums of Gaussians, exact binned GKP decoding, and the GKP noise model measured against exact simulation."
+        },
+        {
+          "file": "quantum/modules/distillation.md",
+          "title": "Distillation",
+          "summary": "The 15-to-1 protocol's coherent fault model, its checks, and the differentiable factory figure of merit."
+        }
+      ]
+    },
+    {
+      "id": "quantum-reference",
+      "title": "Quantum reference",
+      "pages": [
+        {
+          "file": "quantum/reference/json-spec.md",
+          "title": "Quantum JSON format",
+          "summary": "The `lightsim-quantum/1` document and result format, sweeps and streaming."
+        },
+        {
+          "file": "quantum/reference/gamma.md",
+          "title": "API for gamma",
+          "summary": "The JSON/CLI, Rust and Python surfaces for the desktop app."
+        },
+        {
+          "file": "quantum/reference/rust-api.md",
+          "title": "Quantum Rust API",
+          "summary": "Modules and entry points of the Rust crates."
+        },
+        {
+          "file": "quantum/reference/python-api.md",
+          "title": "Quantum Python API",
+          "summary": "Functions and classes of the Python package."
+        },
+        {
+          "file": "quantum/validation.md",
+          "title": "Quantum validation",
+          "summary": "Every model against an analytic result, per machine."
+        },
+        {
+          "file": "quantum/benchmarks.md",
+          "title": "Quantum benchmarks",
+          "summary": "Against The Walrus, Strawberry Fields and Perceval on the same machines."
+        },
+        {
+          "file": "quantum/design/quantum-factories.md",
+          "title": "Encodings and factories",
+          "summary": "Cat and GKP states and a differentiable 15-to-1 magic-state factory model: what is exact, what is modelled."
+        },
+        {
+          "file": "quantum/features.md",
+          "title": "Quantum features",
+          "summary": "What qINTERCONNECT and the open packages offer, what lightsim.quantum offers, and what it does not have."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,15 @@
+[package]
+name = "lightsim-quantum-cuda"
+description = "lightsim-quantum CUDA backend: cuda-oxide kernels (Rust -> PTX) for permanent and hafnian batches"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+lightsim-quantum = { path = "../lightsim-quantum" }
+cuda-core.workspace = true
+anyhow.workspace = true
+num-complex.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,309 @@
+{
+ "info": {
+  "machine": "aarch64",
+  "cpu_count": 20,
+  "threads": 20,
+  "affinity": 20,
+  "load_before": 2.02880859375,
+  "load_after": 2.02880859375,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.19.0",
+   "mrmustard": "0.7.3",
+   "tensorflow": "2.15.1",
+   "numba": "0.59.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 2,
+    "cutoff": 10
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00015680002979934216,
+   "min_s": 0.00013670395128428936,
+   "max_s": 0.0008275678846985102,
+   "calls": 5,
+   "first_s": 0.5331018581055105,
+   "precision": "complex128",
+   "diff": 4.17488514772616e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 2,
+    "cutoff": 20
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00013209600001573563,
+   "min_s": 0.00012902403250336647,
+   "max_s": 0.00015782401897013187,
+   "calls": 21,
+   "first_s": 0.00018646381795406342,
+   "precision": "complex128",
+   "diff": 4.775249788392736e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 2,
+    "cutoff": 30
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00013609579764306545,
+   "min_s": 0.00013319985009729862,
+   "max_s": 0.0001433761790394783,
+   "calls": 21,
+   "first_s": 0.00017779204063117504,
+   "precision": "complex128",
+   "diff": 4.775249788392736e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 3,
+    "cutoff": 8
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00014759995974600315,
+   "min_s": 0.0001415521837770939,
+   "max_s": 0.000912016024813056,
+   "calls": 5,
+   "first_s": 0.13865809002891183,
+   "precision": "complex128",
+   "diff": 1.3947004136484323e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 3,
+    "cutoff": 12
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00014857598580420017,
+   "min_s": 0.00014406396076083183,
+   "max_s": 0.00015907199122011662,
+   "calls": 21,
+   "first_s": 0.00020542391575872898,
+   "precision": "complex128",
+   "diff": 1.3947004136484323e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 3,
+    "cutoff": 16
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.0001691039651632309,
+   "min_s": 0.00016652792692184448,
+   "max_s": 0.0001757279969751835,
+   "calls": 21,
+   "first_s": 0.00021483213640749454,
+   "precision": "complex128",
+   "diff": 1.3947004136484323e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 4,
+    "cutoff": 6
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.0001656000968068838,
+   "min_s": 0.00015075202099978924,
+   "max_s": 0.0009029589127749205,
+   "calls": 5,
+   "first_s": 0.18303385889157653,
+   "precision": "complex128",
+   "diff": 2.221293368593219e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 4,
+    "cutoff": 8
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00018192012794315815,
+   "min_s": 0.0001793599221855402,
+   "max_s": 0.00019492791034281254,
+   "calls": 21,
+   "first_s": 0.00025400007143616676,
+   "precision": "complex128",
+   "diff": 2.220568044727919e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 4,
+    "cutoff": 10
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00025496003217995167,
+   "min_s": 0.00025158398784697056,
+   "max_s": 0.0002648639492690563,
+   "calls": 21,
+   "first_s": 0.00030803214758634567,
+   "precision": "complex128",
+   "diff": 2.2209792821923494e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 1,
+    "cutoff": 30
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00019336002878844738,
+   "min_s": 0.00017913593910634518,
+   "max_s": 0.0008515359368175268,
+   "calls": 5,
+   "first_s": 0.11922947503626347,
+   "precision": "complex128",
+   "diff": 6.656546997027347e-17,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 1,
+    "cutoff": 60
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00020039989612996578,
+   "min_s": 0.000197855057194829,
+   "max_s": 0.00021944008767604828,
+   "calls": 21,
+   "first_s": 0.0002647358924150467,
+   "precision": "complex128",
+   "diff": 6.656546997027347e-17,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 2,
+    "cutoff": 8
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00023553590290248394,
+   "min_s": 0.0002262401394546032,
+   "max_s": 0.0013058388140052557,
+   "calls": 5,
+   "first_s": 0.1309204618446529,
+   "precision": "complex128",
+   "diff": 2.6380337248991486e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 2,
+    "cutoff": 12
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.0004278880078345537,
+   "min_s": 0.00042406399734318256,
+   "max_s": 0.0004423030186444521,
+   "calls": 21,
+   "first_s": 0.0005345118697732687,
+   "precision": "complex128",
+   "diff": 2.6380337248991486e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 2,
+    "cutoff": 16
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.0009893111418932676,
+   "min_s": 0.000985807040706277,
+   "max_s": 0.0010061750654131174,
+   "calls": 21,
+   "first_s": 0.0011391679290682077,
+   "precision": "complex128",
+   "diff": 2.6380337248991486e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 3,
+    "cutoff": 5
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.00044334307312965393,
+   "min_s": 0.0004328479990363121,
+   "max_s": 0.0011988310143351555,
+   "calls": 5,
+   "first_s": 0.15251270704902709,
+   "precision": "complex128",
+   "diff": 6.206335383118183e-17,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 3,
+    "cutoff": 7
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.002089295070618391,
+   "min_s": 0.002081966958940029,
+   "max_s": 0.002114847069606185,
+   "calls": 21,
+   "first_s": 0.0023025108966976404,
+   "precision": "complex128",
+   "diff": 6.206335383118183e-17,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 3,
+    "cutoff": 9
+   },
+   "tool": "MrMustard (numpy)",
+   "device": "cpu",
+   "median_s": 0.009015755960717797,
+   "min_s": 0.008988682879135013,
+   "max_s": 0.009061899036169052,
+   "calls": 21,
+   "first_s": 0.009596443036571145,
+   "precision": "complex128",
+   "diff": 6.206335383118183e-17,
+   "diff_kind": "abs"
+  }
+ ]
+}

@@ -7,7 +7,7 @@ name = "lightsim"
 # The version is set in one place, [workspace.package] in Cargo.toml; maturin
 # copies it here (see RELEASING.md).
 dynamic = ["version"]
-description = "Rust-native simulation engine for photonic chips: FDTD on GPUs, mode solvers, eigenmode expansion, finite elements, circuits and inverse design, with a Python API"
+description = "Rust-native simulation engine for photonic chips: FDTD on GPUs, mode solvers, eigenmode expansion, finite elements, circuits, inverse design and quantum light, with a Python API"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -28,6 +28,8 @@ keywords = [
     "eigenmode-expansion",
     "finite-elements",
     "photonic-integrated-circuits",
+    "quantum-optics",
+    "boson-sampling",
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -50,7 +52,14 @@ dependencies = ["numpy>=1.24", "scipy>=1.10"]
 [project.optional-dependencies]
 gds = ["gdsfactory>=8"]
 plot = ["matplotlib>=3.7"]
+# Quantum light (lightsim.quantum) is part of every build and needs nothing
+# more; the extra exists so that `pip install "lightsim[quantum]"` says what
+# is wanted and keeps working if the module gains dependencies.
+quantum = []
 test = ["pytest>=7", "gdsfactory>=8", "matplotlib>=3.7"]
+# packages the quantum tests compare with (python/tests/quantum/test_crosscheck*.py);
+# never runtime dependencies
+quantum-crosscheck = ["thewalrus", "strawberryfields", "perceval-quandela"]
 
 [project.urls]
 Homepage = "https://developer.su3labs.com/lightsim/"
@@ -65,10 +74,10 @@ manifest-path = "crates/lightsim-py/Cargo.toml"
 # drop the debug info of the release profile from the extension module
 strip = true
 # The sdist holds only the crates the default build needs; lightsim-cuda is an
-# optional path dependency (as is lightsim-wgpu), which cargo must still find to resolve the
+# optional path dependency (as are lightsim-wgpu and the GPU crates of lightsim-quantum), which cargo must still find to resolve the
 # workspace (and which a source build with --features cuda compiles; its
 # kernels are the committed PTX, so no kernel compiler is needed).
-include = [{ path = "crates/lightsim-cuda/**/*", format = "sdist" }, { path = "crates/lightsim-wgpu/**/*", format = "sdist" }]
+include = [{ path = "crates/lightsim-cuda/**/*", format = "sdist" }, { path = "crates/lightsim-wgpu/**/*", format = "sdist" }, { path = "crates/lightsim-quantum-cuda/**/*", format = "sdist" }, { path = "crates/lightsim-quantum-wgpu/**/*", format = "sdist" }]
 # Wheels built with --locked use exactly the dependency versions of Cargo.lock.
 # GPU support: maturin build --release --features cuda (see docs/guide/install.md);
 # the published Linux wheels are built that way, the macOS wheels without it.

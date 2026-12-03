@@ -1,0 +1,642 @@
+[
+ {
+  "case": "Z readout of |0>",
+  "dB": 6.0,
+  "terms": 49,
+  "exact": 0.012397896155559363,
+  "model": 0.012395146106473687,
+  "abs_error": 2.7500490856757764e-06,
+  "rel_error": 0.0002218157864181353,
+  "seconds_exact": 0.0026947511360049248
+ },
+ {
+  "case": "X readout of |+>",
+  "dB": 6.0,
+  "terms": 225,
+  "exact": 0.011369644958449776,
+  "model": 0.012395146106473687,
+  "abs_error": 0.0010255011480239107,
+  "rel_error": 0.09019640910262297,
+  "seconds_exact": 0.0006323710549622774
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.95 (rescaled)",
+  "dB": 6.0,
+  "terms": 49,
+  "exact": 0.022980913123482716,
+  "model": 0.022978222762031486,
+  "abs_error": 2.6903614512296947e-06,
+  "rel_error": 0.00011706938870416717,
+  "seconds_exact": 8.449680171906948e-05
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.9 (rescaled)",
+  "dB": 6.0,
+  "terms": 49,
+  "exact": 0.03732529245439459,
+  "model": 0.03732268299445518,
+  "abs_error": 2.6094599394066442e-06,
+  "rel_error": 6.991130592198248e-05,
+  "seconds_exact": 6.704009138047695e-05
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.0",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.08590168526101843,
+  "model": 0.07405245052033388,
+  "abs_error": 0.011849234740684556,
+  "rel_error": 0.13793949099694383,
+  "seconds_exact": 0.04823888395912945
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.0",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.09277300337328909,
+  "model": 0.0810458279680158,
+  "abs_error": 0.011727175405273293,
+  "rel_error": 0.1264071979871867,
+  "seconds_exact": 0.04075802816078067
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.03",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.08942402309178726,
+  "model": 0.07863510833147364,
+  "abs_error": 0.010788914760313628,
+  "rel_error": 0.12064895301388522,
+  "seconds_exact": 0.04190208204090595
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.03",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.09623757719682446,
+  "model": 0.08510224895927948,
+  "abs_error": 0.011135328237544984,
+  "rel_error": 0.11570665598502218,
+  "seconds_exact": 0.04280901490710676
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.03, loss 1.0",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.09017479423008046,
+  "model": 0.07888308236456226,
+  "abs_error": 0.011291711865518195,
+  "rel_error": 0.12522026761389063,
+  "seconds_exact": 0.03990284004248679
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.03, loss 1.0",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.08734583425468229,
+  "model": 0.07888308236456232,
+  "abs_error": 0.008462751890119968,
+  "rel_error": 0.09688787063896309,
+  "seconds_exact": 0.038661856204271317
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.0, loss 0.95",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.10761562204687225,
+  "model": 0.09438892195988052,
+  "abs_error": 0.013226700086991727,
+  "rel_error": 0.12290687760212737,
+  "seconds_exact": 0.037973116151988506
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.0, loss 0.95",
+  "dB": 6.0,
+  "terms": 11025,
+  "exact": 0.10835595861380765,
+  "model": 0.09438892195988058,
+  "abs_error": 0.013967036653927067,
+  "rel_error": 0.12889957167659877,
+  "seconds_exact": 0.037699739914387465
+ },
+ {
+  "case": "Z readout of |0>",
+  "dB": 8.0,
+  "terms": 81,
+  "exact": 0.0016428922300243398,
+  "model": 0.0016428893294058722,
+  "abs_error": 2.9006184676383384e-09,
+  "rel_error": 1.765556142167259e-06,
+  "seconds_exact": 0.0005051379557698965
+ },
+ {
+  "case": "X readout of |+>",
+  "dB": 8.0,
+  "terms": 361,
+  "exact": 0.0016196424523896025,
+  "model": 0.0016428893294058722,
+  "abs_error": 2.3246877016269707e-05,
+  "rel_error": 0.01435309193209373,
+  "seconds_exact": 0.0011689821258187294
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.95 (rescaled)",
+  "dB": 8.0,
+  "terms": 81,
+  "exact": 0.006378037629752531,
+  "model": 0.00637803475669424,
+  "abs_error": 2.8730582912750435e-09,
+  "rel_error": 4.504611697291787e-07,
+  "seconds_exact": 0.0005256349686533213
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.9 (rescaled)",
+  "dB": 8.0,
+  "terms": 81,
+  "exact": 0.01578752196892097,
+  "model": 0.015787519150629536,
+  "abs_error": 2.8182914335594944e-09,
+  "rel_error": 1.7851385664625087e-07,
+  "seconds_exact": 0.0005785310640931129
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.0",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.0284256392253337,
+  "model": 0.025669198746100297,
+  "abs_error": 0.002756440479233402,
+  "rel_error": 0.09697021964511487,
+  "seconds_exact": 0.15110804699361324
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.0",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.034985569840759845,
+  "model": 0.03220777200504521,
+  "abs_error": 0.002777797835714635,
+  "rel_error": 0.07939838763118756,
+  "seconds_exact": 0.1348041989840567
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.03",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.031582287720652136,
+  "model": 0.029128754068998286,
+  "abs_error": 0.0024535336516538497,
+  "rel_error": 0.07768701473925992,
+  "seconds_exact": 0.13578396383672953
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.03",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.03756808472630069,
+  "model": 0.03488302946389338,
+  "abs_error": 0.00268505526240731,
+  "rel_error": 0.07147171014889547,
+  "seconds_exact": 0.13866263604722917
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.03, loss 1.0",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.03192891145069737,
+  "model": 0.029239659545351793,
+  "abs_error": 0.00268925190534558,
+  "rel_error": 0.08422623206237878,
+  "seconds_exact": 0.13292850903235376
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.03, loss 1.0",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.03004228247229923,
+  "model": 0.029239659545352015,
+  "abs_error": 0.0008026229269472163,
+  "rel_error": 0.02671644298955255,
+  "seconds_exact": 0.2824229139368981
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.0, loss 0.95",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.04455561460742696,
+  "model": 0.04127842368920093,
+  "abs_error": 0.003277190918226036,
+  "rel_error": 0.07355281589314587,
+  "seconds_exact": 0.12048852094449103
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.0, loss 0.95",
+  "dB": 8.0,
+  "terms": 29241,
+  "exact": 0.044858160986195994,
+  "model": 0.04127842368920087,
+  "abs_error": 0.0035797372969951224,
+  "rel_error": 0.07980124950054683,
+  "seconds_exact": 0.08537113294005394
+ },
+ {
+  "case": "Z readout of |0>",
+  "dB": 10.0,
+  "terms": 169,
+  "exact": 7.391233837866773e-05,
+  "model": 7.391233834580513e-05,
+  "abs_error": 3.2862601528904634e-14,
+  "rel_error": 4.44615909194253e-10,
+  "seconds_exact": 0.0007399078458547592
+ },
+ {
+  "case": "X readout of |+>",
+  "dB": 10.0,
+  "terms": 625,
+  "exact": 7.385419518263214e-05,
+  "model": 7.391233834580513e-05,
+  "abs_error": 5.8143163172985624e-08,
+  "rel_error": 0.0007872696064076643,
+  "seconds_exact": 0.0017290010582655668
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.95 (rescaled)",
+  "dB": 10.0,
+  "terms": 169,
+  "exact": 0.0013364989400002636,
+  "model": 0.0013364989399671234,
+  "abs_error": 3.314015728506092e-14,
+  "rel_error": 2.479624659115284e-11,
+  "seconds_exact": 0.0013420870527625084
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.9 (rescaled)",
+  "dB": 10.0,
+  "terms": 169,
+  "exact": 0.0063768124783711855,
+  "model": 0.006376812478338489,
+  "abs_error": 3.269606807521086e-14,
+  "rel_error": 5.1273372372339765e-12,
+  "seconds_exact": 0.0006760039832442999
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.0",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.005233717361116996,
+  "model": 0.005058033716947796,
+  "abs_error": 0.00017568364416920002,
+  "rel_error": 0.03356765985767811,
+  "seconds_exact": 0.7789537031203508
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.0",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.009032088532418214,
+  "model": 0.008848430844579702,
+  "abs_error": 0.0001836576878385121,
+  "rel_error": 0.020333911384872172,
+  "seconds_exact": 0.6446123220957816
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.03",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.006999259557886162,
+  "model": 0.006843688123234382,
+  "abs_error": 0.00015557143465178003,
+  "rel_error": 0.022226841763068432,
+  "seconds_exact": 0.7482781608123332
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.03",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.010168198465029032,
+  "model": 0.009989308858851187,
+  "abs_error": 0.00017888960617784555,
+  "rel_error": 0.01759304824675595,
+  "seconds_exact": 0.6768820958677679
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.03, loss 1.0",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.007040960295133181,
+  "model": 0.006865028227433789,
+  "abs_error": 0.0001759320676993914,
+  "rel_error": 0.024986942167675386,
+  "seconds_exact": 0.7324437559582293
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.03, loss 1.0",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.006296944382077174,
+  "model": 0.0068650282274339,
+  "abs_error": 0.0005680838453567261,
+  "rel_error": 0.09021579529488112,
+  "seconds_exact": 1.0714024619664997
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.0, loss 0.95",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.013668590759942256,
+  "model": 0.013441596339439477,
+  "abs_error": 0.00022699442050277963,
+  "rel_error": 0.016607009785384676,
+  "seconds_exact": 0.6005917489528656
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.0, loss 0.95",
+  "dB": 10.0,
+  "terms": 105625,
+  "exact": 0.013685192525584589,
+  "model": 0.013441596339439366,
+  "abs_error": 0.00024359618614522294,
+  "rel_error": 0.017799982403595545,
+  "seconds_exact": 0.35042267199605703
+ },
+ {
+  "case": "Z readout of |0>",
+  "dB": 12.0,
+  "terms": 225,
+  "exact": 6.05252934604561e-07,
+  "model": 6.052529343825164e-07,
+  "abs_error": 2.220446049250313e-16,
+  "rel_error": 3.668625003364966e-10,
+  "seconds_exact": 0.0018560101743787527
+ },
+ {
+  "case": "X readout of |+>",
+  "dB": 12.0,
+  "terms": 961,
+  "exact": 6.052481323903791e-07,
+  "model": 6.052529343825164e-07,
+  "abs_error": 4.801992137259958e-12,
+  "rel_error": 7.933923097449098e-06,
+  "seconds_exact": 0.003298081923276186
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.95 (rescaled)",
+  "dB": 12.0,
+  "terms": 225,
+  "exact": 0.00022943118650631256,
+  "model": 0.00022943118650631256,
+  "abs_error": 0.0,
+  "rel_error": 0.0,
+  "seconds_exact": 0.0017204568721354008
+ },
+ {
+  "case": "Z readout of |0> after loss eta=0.9 (rescaled)",
+  "dB": 12.0,
+  "terms": 225,
+  "exact": 0.0026750256043113763,
+  "model": 0.002675025604311154,
+  "abs_error": 2.220446049250313e-16,
+  "rel_error": 8.300653442986074e-14,
+  "seconds_exact": 0.0018969860393553972
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.0",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.0004202796172980694,
+  "model": 0.00041841435153228135,
+  "abs_error": 1.865265765788049e-06,
+  "rel_error": 0.004438154240692503,
+  "seconds_exact": 2.3819905819837004
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.0",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.0016132550131125467,
+  "model": 0.0016111847513167188,
+  "abs_error": 2.0702617958279212e-06,
+  "rel_error": 0.0012832824190849063,
+  "seconds_exact": 1.9920113920234144
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=1.0, SUM gain 1.03",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.0009689905487199613,
+  "model": 0.0009672688922980344,
+  "abs_error": 1.7216564219268982e-06,
+  "rel_error": 0.0017767525433568059,
+  "seconds_exact": 2.1702395188622177
+ },
+ {
+  "case": "Steane EC (x errors): data loss eta=0.97, SUM gain 1.03",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.001918959205991999,
+  "model": 0.001916943723107578,
+  "abs_error": 2.0154828844209938e-06,
+  "rel_error": 0.0010503000158250352,
+  "seconds_exact": 1.8846726359333843
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.03, loss 1.0",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.0009708577023962439,
+  "model": 0.000968910570940118,
+  "abs_error": 1.9471314561259057e-06,
+  "rel_error": 0.002005578625291894,
+  "seconds_exact": 2.016779698897153
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.03, loss 1.0",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.0008272438525956938,
+  "model": 0.0009689105709400625,
+  "abs_error": 0.00014166671834436873,
+  "rel_error": 0.17125146098076446,
+  "seconds_exact": 2.151055733906105
+ },
+ {
+  "case": "Bell pair ZZ parity: SUM gain 1.0, loss 0.95",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.0032318347220633425,
+  "model": 0.0032292021962125883,
+  "abs_error": 2.6325258507542415e-06,
+  "rel_error": 0.0008145607919805762,
+  "seconds_exact": 1.500194835010916
+ },
+ {
+  "case": "Bell pair XX parity: SUM gain 1.0, loss 0.95",
+  "dB": 12.0,
+  "terms": 216225,
+  "exact": 0.003231964718725444,
+  "model": 0.003229202196212644,
+  "abs_error": 2.7625225128002917e-06,
+  "rel_error": 0.0008547502071401691,
+  "seconds_exact": 2.1576152408961207
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.0, loss 1.0): output infidelity",
+  "dB": 6.0,
+  "terms": 50625,
+  "exact": 0.12991895429381817,
+  "model": 0.129960815115726,
+  "abs_error": 4.186082190782425e-05,
+  "rel_error": 0.0003222071955193999,
+  "seconds_exact": 0.2395760421641171
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.02, loss 0.97): output infidelity",
+  "dB": 6.0,
+  "terms": 50625,
+  "exact": 0.1461105695705731,
+  "model": 0.14865560449779602,
+  "abs_error": 0.002545034927222911,
+  "rel_error": 0.017418554555655396,
+  "seconds_exact": 0.20774956699460745
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.0, loss 1.0): output infidelity",
+  "dB": 8.0,
+  "terms": 130321,
+  "exact": 0.05654092092281626,
+  "model": 0.05527011923566427,
+  "abs_error": 0.00127080168715199,
+  "rel_error": 0.0224757868533262,
+  "seconds_exact": 0.63170818798244
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.02, loss 0.97): output infidelity",
+  "dB": 8.0,
+  "terms": 130321,
+  "exact": 0.07314430773723091,
+  "model": 0.07363905432107754,
+  "abs_error": 0.0004947465838466281,
+  "rel_error": 0.006763979305457272,
+  "seconds_exact": 0.6311105040367693
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.0, loss 1.0): output infidelity",
+  "dB": 10.0,
+  "terms": 390625,
+  "exact": 0.015571365988484076,
+  "model": 0.015457517778120988,
+  "abs_error": 0.00011384821036308779,
+  "rel_error": 0.0073113823441877295,
+  "seconds_exact": 4.878575481940061
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.02, loss 0.97): output infidelity",
+  "dB": 10.0,
+  "terms": 390625,
+  "exact": 0.02795586814411155,
+  "model": 0.02868349467015252,
+  "abs_error": 0.0007276265260409698,
+  "rel_error": 0.02602768485993995,
+  "seconds_exact": 4.251389124896377
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.0, loss 1.0): output infidelity",
+  "dB": 12.0,
+  "terms": 923521,
+  "exact": 0.0023734135696849012,
+  "model": 0.002372081947954241,
+  "abs_error": 1.3316217306602596e-06,
+  "rel_error": 0.0005610576039796756,
+  "seconds_exact": 13.708209907868877
+ },
+ {
+  "case": "T gadget (magic |A>, SUM gain 1.02, loss 0.97): output infidelity",
+  "dB": 12.0,
+  "terms": 923521,
+  "exact": 0.00863290388557536,
+  "model": 0.008943000219940878,
+  "abs_error": 0.0003100963343655172,
+  "rel_error": 0.03592028111000452,
+  "seconds_exact": 12.641978099010885
+ },
+ {
+  "case": "GHZ Z0Z1 parity (two SUMs gain 1.02, loss 0.97)",
+  "dB": 6.0,
+  "terms": 540225,
+  "exact": 0.1009263718685422,
+  "model": 0.08845777519144293,
+  "abs_error": 0.012468596677099264,
+  "rel_error": 0.12354151294906113,
+  "seconds_exact": 2.5621697129681706
+ },
+ {
+  "case": "GHZ X0X1X2 parity (two SUMs gain 1.02, loss 0.97)",
+  "dB": 6.0,
+  "terms": 540225,
+  "exact": 0.18213955703585694,
+  "model": 0.16150143081138107,
+  "abs_error": 0.02063812622447586,
+  "rel_error": 0.11330941263029938,
+  "seconds_exact": 43.68797810492106
+ },
+ {
+  "case": "GHZ Z0Z1 parity (two SUMs gain 1.02, loss 0.97)",
+  "dB": 8.0,
+  "terms": 2368521,
+  "exact": 0.03947341275796362,
+  "model": 0.036401395899169575,
+  "abs_error": 0.0030720168587940466,
+  "rel_error": 0.07782496227601395,
+  "seconds_exact": 13.927646487019956
+ },
+ {
+  "case": "GHZ X0X1X2 parity (two SUMs gain 1.02, loss 0.97)",
+  "dB": 8.0,
+  "terms": 2368521,
+  "exact": 0.08746574992864592,
+  "model": 0.08421995863696996,
+  "abs_error": 0.003245791291675959,
+  "rel_error": 0.03710928328315778,
+  "seconds_exact": 189.67461219010875
+ },
+ {
+  "case": "Knill EC, Z basis: Bell SUM gain 1.0, loss 1.0",
+  "dB": 6.0,
+  "terms": 540225,
+  "exact": 0.1345122539643142,
+  "model": 0.12013485411921965,
+  "abs_error": 0.014377399845094563,
+  "rel_error": 0.10688542806597273,
+  "seconds_exact": 2.3560257849749178
+ },
+ {
+  "case": "Knill EC, Z basis: Bell SUM gain 1.02, loss 0.95",
+  "dB": 6.0,
+  "terms": 540225,
+  "exact": 0.17398250119392733,
+  "model": 0.16071934742926985,
+  "abs_error": 0.013263153764657476,
+  "rel_error": 0.0762326881935895,
+  "seconds_exact": 2.1176096100825816
+ },
+ {
+  "case": "Knill EC, Z basis: Bell SUM gain 1.0, loss 1.0",
+  "dB": 8.0,
+  "terms": 2368521,
+  "exact": 0.04811237470167412,
+  "model": 0.044564080679311946,
+  "abs_error": 0.003548294022362175,
+  "rel_error": 0.07375013277485779,
+  "seconds_exact": 12.371213302016258
+ },
+ {
+  "case": "Knill EC, Z basis: Bell SUM gain 1.02, loss 0.95",
+  "dB": 8.0,
+  "terms": 2368521,
+  "exact": 0.0862915576102557,
+  "model": 0.08279159561539662,
+  "abs_error": 0.00349996199485908,
+  "rel_error": 0.040559726719350715,
+  "seconds_exact": 11.116696920013055
+ }
+]

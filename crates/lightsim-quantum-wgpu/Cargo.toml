@@ -1,0 +1,20 @@
+[package]
+name = "lightsim-quantum-wgpu"
+description = "lightsim-quantum portable GPU backend: rust-gpu kernels (Rust -> SPIR-V) run through wgpu on Vulkan (AMD, NVIDIA, Intel) and Metal (Apple)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+lightsim-quantum = { path = "../lightsim-quantum" }
+anyhow.workspace = true
+num-complex.workspace = true
+serde_json.workspace = true
+# Vulkan and Metal through wgpu; the kernels are SPIR-V, translated by naga
+# (to MSL on Metal). The Vulkan loader is opened at run time: building needs
+# no SDK.
+wgpu = { version = "30", default-features = false, features = ["vulkan", "metal", "spirv", "std", "parking_lot"] }
+naga = { version = "30", default-features = false, features = ["spv-in", "msl-out"] }
+pollster = "0.4"

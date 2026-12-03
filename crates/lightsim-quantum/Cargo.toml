@@ -1,0 +1,21 @@
+[package]
+name = "lightsim-quantum"
+description = "Quantum light in photonic integrated circuits: Fock and Gaussian states through circuits built from classical S-matrices"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lib]
+name = "lightsim_quantum"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+rayon.workspace = true
+wide.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+num-complex.workspace = true
+nalgebra.workspace = true

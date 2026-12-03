@@ -1,0 +1,309 @@
+{
+ "info": {
+  "machine": "x86_64",
+  "cpu_count": 128,
+  "threads": 64,
+  "affinity": 64,
+  "load_before": 5.37353515625,
+  "load_after": 5.423828125,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.19.0",
+   "mrmustard": "0.7.3",
+   "tensorflow": "2.15.1",
+   "numba": "0.59.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 2,
+    "cutoff": 10
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.004142063087783754,
+   "min_s": 0.0034910659305751324,
+   "max_s": 0.004777444992214441,
+   "calls": 5,
+   "first_s": 1.0508697769837454,
+   "precision": "complex128",
+   "diff": 2.5589376332604516e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 2,
+    "cutoff": 20
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.0030118869617581367,
+   "min_s": 0.002835653955116868,
+   "max_s": 0.0061769140884280205,
+   "calls": 21,
+   "first_s": 0.007376474095508456,
+   "precision": "complex128",
+   "diff": 2.355138688025663e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 2,
+    "cutoff": 30
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.0031857790891081095,
+   "min_s": 0.0029415420722216368,
+   "max_s": 0.003764726920053363,
+   "calls": 21,
+   "first_s": 0.003202563035301864,
+   "precision": "complex128",
+   "diff": 2.355138688025663e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 3,
+    "cutoff": 8
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.002923024003393948,
+   "min_s": 0.002837075968272984,
+   "max_s": 0.00416627898812294,
+   "calls": 5,
+   "first_s": 0.3876580659998581,
+   "precision": "complex128",
+   "diff": 1.6184142622847341e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 3,
+    "cutoff": 12
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.0031263689743354917,
+   "min_s": 0.002883104025386274,
+   "max_s": 0.00961423001717776,
+   "calls": 21,
+   "first_s": 0.00476922292727977,
+   "precision": "complex128",
+   "diff": 1.6184142622847341e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 3,
+    "cutoff": 16
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.003449984942562878,
+   "min_s": 0.003018907969817519,
+   "max_s": 0.006354380981065333,
+   "calls": 21,
+   "first_s": 0.004843604983761907,
+   "precision": "complex128",
+   "diff": 2.22628221529095e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 4,
+    "cutoff": 6
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.003274852060712874,
+   "min_s": 0.0030424230499193072,
+   "max_s": 0.00660885195247829,
+   "calls": 5,
+   "first_s": 0.19408790592569858,
+   "precision": "complex128",
+   "diff": 2.2367692040662795e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 4,
+    "cutoff": 8
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.002993499976582825,
+   "min_s": 0.0027195479488000274,
+   "max_s": 0.003841852070763707,
+   "calls": 21,
+   "first_s": 0.008095482015050948,
+   "precision": "complex128",
+   "diff": 2.2511074177073284e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_state_vector",
+   "size": {
+    "modes": 4,
+    "cutoff": 10
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.003050666069611907,
+   "min_s": 0.002904266002587974,
+   "max_s": 0.004980299039743841,
+   "calls": 21,
+   "first_s": 0.0058652369771152735,
+   "precision": "complex128",
+   "diff": 2.2599644892068817e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 1,
+    "cutoff": 30
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.0034124579979106784,
+   "min_s": 0.0027159739984199405,
+   "max_s": 0.004619958926923573,
+   "calls": 21,
+   "first_s": 0.003278317046351731,
+   "precision": "complex128",
+   "diff": 8.39288343778875e-17,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 1,
+    "cutoff": 60
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.003436514991335571,
+   "min_s": 0.0027113270480185747,
+   "max_s": 0.006388762034475803,
+   "calls": 21,
+   "first_s": 0.005702401977032423,
+   "precision": "complex128",
+   "diff": 8.39288343778875e-17,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 2,
+    "cutoff": 8
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.0036286619724705815,
+   "min_s": 0.0030763440299779177,
+   "max_s": 0.0046532690757885575,
+   "calls": 21,
+   "first_s": 0.0034192980965599418,
+   "precision": "complex128",
+   "diff": 2.388896423815543e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 2,
+    "cutoff": 12
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.004012297955341637,
+   "min_s": 0.003402002970688045,
+   "max_s": 0.007538076024502516,
+   "calls": 21,
+   "first_s": 0.0035889630671590567,
+   "precision": "complex128",
+   "diff": 2.388896423815543e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 2,
+    "cutoff": 16
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.004783775075338781,
+   "min_s": 0.004404205945320427,
+   "max_s": 0.0060472500044852495,
+   "calls": 21,
+   "first_s": 0.006194942048750818,
+   "precision": "complex128",
+   "diff": 2.388896423815543e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 3,
+    "cutoff": 5
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.003962402930483222,
+   "min_s": 0.0038928890135139227,
+   "max_s": 0.004429584019817412,
+   "calls": 5,
+   "first_s": 0.20858682307880372,
+   "precision": "complex128",
+   "diff": 2.7487255711604247e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 3,
+    "cutoff": 7
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.005710555007681251,
+   "min_s": 0.005243625026196241,
+   "max_s": 0.0064064390026032925,
+   "calls": 21,
+   "first_s": 0.00696828099898994,
+   "precision": "complex128",
+   "diff": 2.7487255711604247e-16,
+   "diff_kind": "abs"
+  },
+  {
+   "workload": "fock_density_matrix",
+   "size": {
+    "modes": 3,
+    "cutoff": 9
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.014714180026203394,
+   "min_s": 0.014253798988647759,
+   "max_s": 0.015281470026820898,
+   "calls": 5,
+   "first_s": 0.016762831946834922,
+   "precision": "complex128",
+   "diff": 2.7487255711604247e-16,
+   "diff_kind": "abs"
+  }
+ ]
+}

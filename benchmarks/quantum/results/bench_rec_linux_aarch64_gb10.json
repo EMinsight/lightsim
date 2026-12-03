@@ -1,0 +1,369 @@
+{
+  "device": "NVIDIA GB10",
+  "rows": [
+    {
+      "cpu_1thread_s": 7.344e-6,
+      "cpu_threads_s": 0.000018864,
+      "kernel": "permanent",
+      "n": 10,
+      "threads": 20
+    },
+    {
+      "cpu_1thread_s": 0.000182944,
+      "cpu_threads_s": 0.000042624,
+      "kernel": "permanent",
+      "n": 16,
+      "threads": 20
+    },
+    {
+      "cpu_1thread_s": 0.003574337,
+      "cpu_threads_s": 0.00052992,
+      "kernel": "permanent",
+      "n": 20,
+      "threads": 20
+    },
+    {
+      "cpu_1thread_s": 0.068286104,
+      "cpu_threads_s": 0.008396451,
+      "kernel": "permanent",
+      "n": 24,
+      "threads": 20
+    },
+    {
+      "cpu_1thread_s": 0.294802727,
+      "cpu_threads_s": 0.025459529,
+      "kernel": "permanent",
+      "n": 26,
+      "threads": 20
+    },
+    {
+      "cpu_1thread_s": 1.26902812,
+      "cpu_threads_s": 0.113261928,
+      "kernel": "permanent",
+      "n": 28,
+      "threads": 20
+    },
+    {
+      "cpu_1thread_s": 5.36011646,
+      "cpu_threads_s": 0.453827308,
+      "kernel": "permanent",
+      "n": 30,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 5.808e-6,
+      "kernel": "hafnian",
+      "n": 12,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 0.000334416,
+      "kernel": "hafnian",
+      "n": 20,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 0.0007016,
+      "kernel": "hafnian",
+      "n": 24,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 0.002290721,
+      "kernel": "hafnian",
+      "n": 28,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 0.007641635,
+      "kernel": "hafnian",
+      "n": 32,
+      "threads": 20
+    },
+    {
+      "cpu_permanents_s": 0.000429553,
+      "cpu_threads_s": 0.00001232,
+      "kernel": "distribution",
+      "modes": 8,
+      "outcomes": 330.0,
+      "photons": 4,
+      "threads": 20
+    },
+    {
+      "cpu_permanents_s": 0.000644384,
+      "cpu_threads_s": 0.000071136,
+      "kernel": "distribution",
+      "modes": 10,
+      "outcomes": 2002.0,
+      "photons": 5,
+      "threads": 20
+    },
+    {
+      "cpu_permanents_s": 0.002936976,
+      "cpu_threads_s": 0.000390736,
+      "kernel": "distribution",
+      "modes": 12,
+      "outcomes": 12376.0,
+      "photons": 6,
+      "threads": 20
+    },
+    {
+      "cpu_permanents_s": 0.017418166,
+      "cpu_threads_s": 0.001371857,
+      "kernel": "distribution",
+      "modes": 14,
+      "outcomes": 77520.0,
+      "photons": 7,
+      "threads": 20
+    },
+    {
+      "cpu_permanents_s": 0.131427933,
+      "cpu_threads_s": 0.006447538,
+      "kernel": "distribution",
+      "modes": 16,
+      "outcomes": 490314.0,
+      "photons": 8,
+      "threads": 20
+    },
+    {
+      "cpu_permanents_s": null,
+      "cpu_threads_s": 0.370436112,
+      "kernel": "distribution",
+      "modes": 20,
+      "outcomes": 20030010.0,
+      "photons": 10,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 0.000165104,
+      "kernel": "threshold_distribution",
+      "modes": 8,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 0.000936528,
+      "kernel": "threshold_distribution",
+      "modes": 12,
+      "threads": 20
+    },
+    {
+      "cpu_threads_s": 0.020010551,
+      "kernel": "threshold_distribution",
+      "modes": 16,
+      "threads": 20
+    },
+    {
+      "f32_flops": 28798973394273.184,
+      "f64_flops": 406067310707.4041,
+      "gpu": "NVIDIA GB10",
+      "kernel": "fma_rate"
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.00022952,
+      "kernel": "permanent",
+      "n": 10
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.000328545,
+      "kernel": "permanent",
+      "n": 16
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.00068752,
+      "kernel": "permanent",
+      "n": 20
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.022090296,
+      "kernel": "permanent",
+      "n": 24
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.077558043,
+      "kernel": "permanent",
+      "n": 26
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.325345039,
+      "kernel": "permanent",
+      "n": 28
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 1.435988315,
+      "kernel": "permanent",
+      "n": 30
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 6.435106506,
+      "kernel": "permanent",
+      "n": 32
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_permanents_s": 0.000334048,
+      "kernel": "distribution",
+      "modes": 8,
+      "photons": 4
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_permanents_s": 0.000830288,
+      "kernel": "distribution",
+      "modes": 10,
+      "photons": 5
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_permanents_s": 0.004710098,
+      "kernel": "distribution",
+      "modes": 12,
+      "photons": 6
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_permanents_s": 0.07004204,
+      "kernel": "distribution",
+      "modes": 14,
+      "photons": 7
+    },
+    {
+      "gpu": "NVIDIA GB10",
+      "gpu_permanents_s": 0.691950938,
+      "kernel": "distribution",
+      "modes": 16,
+      "photons": 8
+    },
+    {
+      "cpu_threads_s": 0.000741952,
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.00058432,
+      "kernel": "slos",
+      "modes": 12,
+      "photons": 6,
+      "total_probability": 1.000000000000002
+    },
+    {
+      "cpu_threads_s": 0.007767298,
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.002755953,
+      "kernel": "slos",
+      "modes": 16,
+      "photons": 8,
+      "total_probability": 1.000000000000001
+    },
+    {
+      "cpu_threads_s": 0.124963722,
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.051683442,
+      "kernel": "slos",
+      "modes": 20,
+      "photons": 10,
+      "total_probability": 0.9999999999999593
+    },
+    {
+      "cpu_threads_s": 1.926576443,
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 0.594050345,
+      "kernel": "slos",
+      "modes": 22,
+      "photons": 11,
+      "total_probability": 0.9999999999997746
+    },
+    {
+      "cpu_threads_s": 13.389980311,
+      "gpu": "NVIDIA GB10",
+      "gpu_s": 3.393300725,
+      "kernel": "slos",
+      "modes": 24,
+      "photons": 12,
+      "total_probability": 0.9999999999993106
+    },
+    {
+      "amplitudes": 3686400,
+      "cpu_first_s": 0.022410695,
+      "cpu_threads_s": 0.022440263,
+      "gpu": "NVIDIA GB10",
+      "gpu_first_s": 0.015501093,
+      "gpu_s": 0.008381267,
+      "herald": [
+        5,
+        7
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 3,
+      "signal_cutoff": 40
+    },
+    {
+      "amplitudes": 5760000,
+      "cpu_first_s": 0.04734616,
+      "cpu_threads_s": 0.046921696,
+      "gpu": "NVIDIA GB10",
+      "gpu_first_s": 0.020840279,
+      "gpu_s": 0.011910164,
+      "herald": [
+        3,
+        3,
+        4
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 4,
+      "signal_cutoff": 30
+    },
+    {
+      "amplitudes": 23619600,
+      "cpu_first_s": 0.309923958,
+      "cpu_threads_s": 0.280777646,
+      "gpu": "NVIDIA GB10",
+      "gpu_first_s": 0.087289037,
+      "gpu_s": 0.050471569,
+      "herald": [
+        8,
+        8
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 3,
+      "signal_cutoff": 60
+    },
+    {
+      "amplitudes": 57153600,
+      "cpu_first_s": 1.223768038,
+      "cpu_threads_s": 1.208703361,
+      "gpu": "NVIDIA GB10",
+      "gpu_first_s": 0.216591896,
+      "gpu_s": 0.12748441,
+      "herald": [
+        5,
+        5,
+        6
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 4,
+      "signal_cutoff": 30
+    },
+    {
+      "amplitudes": 298598400,
+      "cpu_first_s": null,
+      "cpu_threads_s": null,
+      "gpu": "NVIDIA GB10",
+      "gpu_first_s": 1.837457232,
+      "gpu_s": 0.595868341,
+      "herald": [
+        5,
+        5,
+        7
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 4,
+      "signal_cutoff": 60
+    }
+  ],
+  "version": "0.1.0"
+}

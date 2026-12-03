@@ -37,6 +37,10 @@ RTX PRO 6000 it runs at 22–27 Gcells/s, 2.2–2.4× faster than FDTDX from
 - **Fabrication Monte Carlo:** width, thickness, etch, sidewall and overlay
   spreads and tiny defects (line-edge roughness, particles, missing
   elements) per sample, run in batches on CPUs and GPUs, with yield.
+- **Quantum light** (`lightsim.quantum`): photons and Gaussian states through
+  circuits built from simulated or measured S-matrices, with loss, partly
+  distinguishable photons, sources, detectors and heralded gates; permanents
+  and hafnians on CPUs and GPUs; gradients for inverse design.
 
 ## Install
 

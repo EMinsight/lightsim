@@ -15,6 +15,7 @@
 //! lightsim run SPEC.json --adapt flux:NAME[,mode:NAME] [--tolerance T] [--max-passes N] [--max-cells N]
 //!              [--indicator restriction|jump] [--check-factor R] [--history H.json] [--out RESULTS.json]
 //! lightsim electro-optic SPEC.json [--out RESULTS.json]
+//! lightsim quantum <run|validate|bench|info|catalog> ...   (crates/lightsim-quantum-cli)
 //! lightsim sparams LAYOUT.gds --technology TECH --ports PORTS [--cell NAME] --out S.s3p   (runs `python -m lightsim sparams`)
 //! lightsim layout-spec LAYOUT.gds --technology TECH --ports PORTS [--cell NAME] --out spec.json
 //! ```
@@ -944,8 +945,10 @@ fn run_cli() -> Result<()> {
         Some("mesh") => cmd_mesh(&a),
         Some("sparams") | Some("layout-spec") => cmd_sparams(),
         Some("electro-optic") => cmd_electro_optic(&a),
+        // quantum light: `lightsim quantum <run|validate|bench|info|catalog> ...`
+        Some("quantum") => lightsim_quantum_cli::run(std::env::args().skip(2)),
         _ => {
-            eprintln!("usage: lightsim <info|validate|run|bench|rank|launch|gds|mesh|sparams|electro-optic> ...");
+            eprintln!("usage: lightsim <info|validate|run|bench|rank|launch|gds|mesh|sparams|electro-optic|quantum> ...");
             eprintln!("  mesh SPEC.json [--json REPORT.json] [--lines LINES.json]   (the mesh report; nothing is run)");
             eprintln!("  electro-optic SPEC.json [--out RESULTS.json]   (RF field, Pockels coupling, optical response)");
             eprintln!("  gds LAYOUT.gds [--cell NAME] [--out FLAT.json]");
@@ -953,6 +956,7 @@ fn run_cli() -> Result<()> {
             eprintln!("  layout-spec LAYOUT.gds --technology TECH --ports PORTS|siepic [--cell NAME] --out spec.json   (needs the Python package)");
             eprintln!("  run SPEC.json [--device cpu|cuda[:i,j]] [--out RESULTS.json] [--dimensions 2] [--invariant-axis x|y|z] [--polarization te|tm|both]");
             eprintln!("  bench [--n NX,NY,NZ | --n NU,NV] [--steps N] [--polarization te|tm|both] [--kernels 3d]");
+            eprintln!("  quantum <run|validate|bench|info|catalog> ...   (photons and Gaussian states through circuits)");
             Ok(())
         }
     }

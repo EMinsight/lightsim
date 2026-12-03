@@ -1,0 +1,23 @@
+{
+  "format": "lightsim-quantum/1",
+  "name": "Four squeezers into a 4-mode coupler mesh, threshold detection",
+  "circuit": {
+    "kind": "modes", "modes": 4,
+    "elements": [
+      {"modes": [0, 1], "model": "beam_splitter", "cross": 0.5},
+      {"modes": [2, 3], "model": "beam_splitter", "cross": 0.5},
+      {"modes": [1, 2], "model": "beam_splitter", "cross": 0.5},
+      {"modes": [1], "model": "phase_shifter", "phase": 0.7},
+      {"modes": [0, 1], "model": "beam_splitter", "cross": 0.5},
+      {"modes": [2, 3], "model": "beam_splitter", "cross": 0.5}
+    ]
+  },
+  "wavelength": 1.55e-6,
+  "tasks": [
+    {"id": "gbs", "type": "gaussian",
+     "state": [{"op": "squeeze", "mode": 0, "r": 0.5}, {"op": "squeeze", "mode": 1, "r": 0.5},
+               {"op": "squeeze", "mode": 2, "r": 0.5}, {"op": "squeeze", "mode": 3, "r": 0.5},
+               {"op": "circuit"}],
+     "threshold": "all", "detector_efficiency": 0.9, "pnr": [[1, 1, 0, 0], [2, 0, 0, 0]]}
+  ]
+}

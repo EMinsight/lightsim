@@ -1,0 +1,318 @@
+{
+ "info": {
+  "quiet": {
+   "enabled": true,
+   "max_other_running_threads": 4,
+   "quiet_samples_s": 5,
+   "max_wait_s": 3600.0
+  },
+  "machine": "x86_64",
+  "cpu_count": 128,
+  "threads": 64,
+  "affinity": 64,
+  "load_before": 5.4306640625,
+  "load_after": 5.56005859375,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.19.0",
+   "mrmustard": "0.7.3",
+   "tensorflow": "2.15.1",
+   "numba": "0.59.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.011376216891221702,
+   "min_s": 0.011258730082772672,
+   "max_s": 0.012570307007990777,
+   "calls": 5,
+   "first_s": 1.4849940929561853,
+   "q1_s": 0.011302616039756685,
+   "q3_s": 0.012536160531453788,
+   "quiet_before": {
+    "load1": 5.91,
+    "others_running": 4
+   },
+   "quiet_after": {
+    "load1": 5.91,
+    "others_running": 1
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 1.1982637104779315e-12,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.014324737014248967,
+   "min_s": 0.010830468963831663,
+   "max_s": 0.016132228076457977,
+   "calls": 11,
+   "first_s": 0.013677086099050939,
+   "q1_s": 0.011856777942739427,
+   "q3_s": 0.015302674029953778,
+   "quiet_before": {
+    "load1": 5.77,
+    "others_running": 1
+   },
+   "quiet_after": {
+    "load1": 5.77,
+    "others_running": 1
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 8.326672684688674e-16,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.014571958919987082,
+   "min_s": 0.014414872974157333,
+   "max_s": 0.015340380952693522,
+   "calls": 11,
+   "first_s": 0.6745047440053895,
+   "q1_s": 0.01446972496341914,
+   "q3_s": 0.014746570028364658,
+   "quiet_before": {
+    "load1": 5.5,
+    "others_running": 1
+   },
+   "quiet_after": {
+    "load1": 5.5,
+    "others_running": 1
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 7.306532295858759e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     5,
+     5,
+     6
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.015186922042630613,
+   "min_s": 0.014985981048084795,
+   "max_s": 0.017047181027010083,
+   "calls": 11,
+   "first_s": 0.017570536001585424,
+   "q1_s": 0.015121915028430521,
+   "q3_s": 0.01537222892511636,
+   "quiet_before": {
+    "load1": 5.36,
+    "others_running": 2
+   },
+   "quiet_after": {
+    "load1": 5.25,
+    "others_running": 1
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 2.010437365473905e-07,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.02112210204359144,
+   "min_s": 0.020091476966626942,
+   "max_s": 0.024041419965215027,
+   "calls": 11,
+   "first_s": 0.6481853350996971,
+   "q1_s": 0.020658257068134844,
+   "q3_s": 0.02215140499174595,
+   "quiet_before": {
+    "load1": 5.12,
+    "others_running": 3
+   },
+   "quiet_after": {
+    "load1": 5.12,
+    "others_running": 5
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 3.673228388123562e-12,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.6874369280412793,
+   "min_s": 0.6281791420187801,
+   "max_s": 0.8158135819248855,
+   "calls": 11,
+   "first_s": 0.831051200046204,
+   "q1_s": 0.6472710790112615,
+   "q3_s": 0.8098227109294385,
+   "quiet_before": {
+    "load1": 5.09,
+    "others_running": 4
+   },
+   "quiet_after": {
+    "load1": 5.07,
+    "others_running": 3
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 2.983724378680108e-16,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 1.5400031360331923,
+   "min_s": 1.5082561220042408,
+   "max_s": 1.919248535996303,
+   "calls": 5,
+   "first_s": 2.8156533259898424,
+   "q1_s": 1.51280756900087,
+   "q3_s": 1.8461471104528755,
+   "quiet_before": {
+    "load1": 5.5,
+    "others_running": 3
+   },
+   "quiet_after": {
+    "load1": 6.46,
+    "others_running": 3
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 2.1078346512659607e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 4,
+    "herald": [
+     5,
+     5,
+     6
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "cpu",
+   "median_s": 16.098330260487273,
+   "min_s": 15.609947895049118,
+   "max_s": 16.58671262592543,
+   "calls": 2,
+   "first_s": 18.342991073965095,
+   "q1_s": 15.609947895049118,
+   "q3_s": 16.58671262592543,
+   "quiet_before": {
+    "load1": 5.95,
+    "others_running": 0
+   },
+   "quiet_after": {
+    "load1": 5.56,
+    "others_running": 1
+   },
+   "waited_s": 8.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 5.392819923955017e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  }
+ ]
+}

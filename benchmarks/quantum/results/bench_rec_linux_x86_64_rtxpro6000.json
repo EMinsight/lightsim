@@ -1,0 +1,212 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "rows": [
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.0001598,
+      "kernel": "permanent",
+      "n": 10
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.000321302,
+      "kernel": "permanent",
+      "n": 16
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.000437966,
+      "kernel": "permanent",
+      "n": 20
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.002810515,
+      "kernel": "permanent",
+      "n": 24
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.009985846,
+      "kernel": "permanent",
+      "n": 26
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.039041021,
+      "kernel": "permanent",
+      "n": 28
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.183368426,
+      "kernel": "permanent",
+      "n": 30
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.786838798,
+      "kernel": "permanent",
+      "n": 32
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_permanents_s": 0.000225048,
+      "kernel": "distribution",
+      "modes": 8,
+      "photons": 4
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_permanents_s": 0.000614442,
+      "kernel": "distribution",
+      "modes": 10,
+      "photons": 5
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_permanents_s": 0.004261551,
+      "kernel": "distribution",
+      "modes": 12,
+      "photons": 6
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_permanents_s": 0.030723367,
+      "kernel": "distribution",
+      "modes": 14,
+      "photons": 7
+    },
+    {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_permanents_s": 0.251320557,
+      "kernel": "distribution",
+      "modes": 16,
+      "photons": 8
+    },
+    {
+      "cpu_threads_s": 0.001028693,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.000526079,
+      "kernel": "slos",
+      "modes": 12,
+      "photons": 6,
+      "total_probability": 1.000000000000003
+    },
+    {
+      "cpu_threads_s": 0.004502613,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.000823134,
+      "kernel": "slos",
+      "modes": 16,
+      "photons": 8,
+      "total_probability": 1.0000000000000047
+    },
+    {
+      "cpu_threads_s": 0.054746375,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.016531744,
+      "kernel": "slos",
+      "modes": 20,
+      "photons": 10,
+      "total_probability": 0.9999999999999626
+    },
+    {
+      "cpu_threads_s": 0.682019556,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 0.251260437,
+      "kernel": "slos",
+      "modes": 22,
+      "photons": 11,
+      "total_probability": 0.9999999999997754
+    },
+    {
+      "cpu_threads_s": 4.56970412,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_s": 1.617736225,
+      "kernel": "slos",
+      "modes": 24,
+      "photons": 12,
+      "total_probability": 0.9999999999993102
+    },
+    {
+      "amplitudes": 3686400,
+      "cpu_first_s": 0.036185489,
+      "cpu_threads_s": 0.038087852,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_first_s": 0.01439531,
+      "gpu_s": 0.001623074,
+      "herald": [
+        5,
+        7
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 3,
+      "signal_cutoff": 40
+    },
+    {
+      "amplitudes": 5760000,
+      "cpu_first_s": 0.069213784,
+      "cpu_threads_s": 0.07218509,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_first_s": 0.016243641,
+      "gpu_s": 0.001989404,
+      "herald": [
+        3,
+        3,
+        4
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 4,
+      "signal_cutoff": 30
+    },
+    {
+      "amplitudes": 23619600,
+      "cpu_first_s": 0.435593391,
+      "cpu_threads_s": 0.420132063,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_first_s": 0.057908939,
+      "gpu_s": 0.004986739,
+      "herald": [
+        8,
+        8
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 3,
+      "signal_cutoff": 60
+    },
+    {
+      "amplitudes": 57153600,
+      "cpu_first_s": 1.204438378,
+      "cpu_threads_s": 1.277179122,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_first_s": 0.127210975,
+      "gpu_s": 0.015158143,
+      "herald": [
+        5,
+        5,
+        6
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 4,
+      "signal_cutoff": 30
+    },
+    {
+      "amplitudes": 298598400,
+      "cpu_first_s": null,
+      "cpu_threads_s": null,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "gpu_first_s": 1.029848097,
+      "gpu_s": 0.084349614,
+      "herald": [
+        5,
+        5,
+        7
+      ],
+      "kernel": "heralded_gradient",
+      "modes": 4,
+      "signal_cutoff": 60
+    }
+  ],
+  "version": "0.1.0"
+}

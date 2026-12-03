@@ -1,7 +1,8 @@
 # Rust checks that fit free runners: clippy on the crates that build without
 # CUDA (warnings are reported, errors fail), every test of lightsim-core
 # and lightsim-fem on the CPU (lightsim-core: about 6 minutes on a 4-core
-# runner, the physics validation cases included) and a build of the
+# runner, the physics validation cases included), the tests and the
+# validation suite of the quantum module on Linux and macOS, and a build of the
 # command-line program with the portable GPU backend (Vulkan on Linux, Metal
 # on macOS; building needs no GPU, driver or SDK). The CUDA crate's tests and
 # the GPU validation need GPUs and are run by hand (docs/validation.md,
@@ -38,6 +39,9 @@ jobs:
       - run: rustup toolchain install
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
       - run: cargo clippy --locked -p lightsim-core -p lightsim-fem -p lightsim-cli -p lightsim-py -p lightsim-wgpu --all-targets
+      # the quantum crates are rustfmt-formatted and free of clippy warnings: keep them so
+      - run: cargo fmt --check -p lightsim-quantum -p lightsim-quantum-cuda -p lightsim-quantum-wgpu -p lightsim-quantum-cli -p lightsim-quantum-py
+      - run: cargo clippy --locked -p lightsim-quantum -p lightsim-quantum-cli -p lightsim-quantum-py -p lightsim-quantum-wgpu --release -- -D warnings
 
   test-core:
     name: cargo test lightsim-core, lightsim-fem (CPU)
@@ -52,6 +56,32 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
       - run: cargo test --locked -p lightsim-core -p lightsim-fem --no-run
       - run: cargo test --locked -p lightsim-core -p lightsim-fem
+
+  quantum:
+    name: quantum tests and validation (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          key: quantum
+      - run: cargo test --locked -p lightsim-quantum --release
+      - run: cargo build --locked --release -p lightsim-cli
+      - name: Validation suite (118 cases against analytic results)
+        run: ./target/release/lightsim quantum validate --json validate.json
+      - name: Example documents
+        shell: bash
+        run: |
+          for f in examples/quantum/json/*.json; do ./target/release/lightsim quantum run "$f" --out out.json; done
 
   build-portable:
     name: build lightsim-cli --features ${{ matrix.feature }} (${{ matrix.os }})

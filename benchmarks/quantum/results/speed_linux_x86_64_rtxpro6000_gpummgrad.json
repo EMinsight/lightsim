@@ -1,0 +1,208 @@
+{
+ "info": {
+  "machine": "x86_64",
+  "cpu_count": 128,
+  "threads": 64,
+  "affinity": 64,
+  "load_before": 5.47021484375,
+  "load_after": 5.90576171875,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.19.0",
+   "mrmustard": "0.7.3",
+   "tensorflow": "2.15.1",
+   "numba": "0.59.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.02476445399224758,
+   "min_s": 0.02187930594664067,
+   "max_s": 0.02642567502334714,
+   "calls": 5,
+   "first_s": 3.458555990946479,
+   "precision": "complex128",
+   "diff": 1.1974865543606938e-12,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.022948159952647984,
+   "min_s": 0.021212585968896747,
+   "max_s": 0.02793869492597878,
+   "calls": 5,
+   "first_s": 0.023534227977506816,
+   "precision": "complex128",
+   "diff": 9.298117831235686e-16,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.02461208403110504,
+   "min_s": 0.02370588597841561,
+   "max_s": 0.031005403958261013,
+   "calls": 5,
+   "first_s": 0.6104110290762037,
+   "precision": "complex128",
+   "diff": 7.306532284756528e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     5,
+     5,
+     6
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.02073966700118035,
+   "min_s": 0.020173407974652946,
+   "max_s": 0.021981199039146304,
+   "calls": 5,
+   "first_s": 0.025207128026522696,
+   "precision": "complex128",
+   "diff": 2.010437367694351e-07,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.039466465008445084,
+   "min_s": 0.03441354597453028,
+   "max_s": 0.04148001398425549,
+   "calls": 5,
+   "first_s": 0.6656121539417654,
+   "precision": "complex128",
+   "diff": 3.673450432728487e-12,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 0.6967037689173594,
+   "min_s": 0.6849680059822276,
+   "max_s": 0.7134297660086304,
+   "calls": 5,
+   "first_s": 0.7040608220268041,
+   "precision": "complex128",
+   "diff": 4.649058915617843e-16,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 1.5345831280574203,
+   "min_s": 1.5244817669736221,
+   "max_s": 1.5670874720672145,
+   "calls": 5,
+   "first_s": 2.4435271110851318,
+   "precision": "complex128",
+   "diff": 2.107834612408155e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  },
+  {
+   "workload": "heralded_gradient_lossy",
+   "size": {
+    "modes": 4,
+    "herald": [
+     5,
+     5,
+     6
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.09999999999999998
+   },
+   "tool": "MrMustard (TensorFlow)",
+   "device": "gpu",
+   "median_s": 15.255713295540772,
+   "min_s": 15.059683321043849,
+   "max_s": 15.451743270037696,
+   "calls": 2,
+   "first_s": 15.089063216000795,
+   "precision": "complex128",
+   "diff": 5.392819968363938e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing and the unitary (Riemannian); normalised by the truncated trace"
+  }
+ ]
+}

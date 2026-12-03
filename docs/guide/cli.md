@@ -262,6 +262,13 @@ writes exactly the same flux and probe values as the single run.
 [GPUs and scaling](gpu.md) discusses how the domain is divided and what to
 expect.
 
+## Quantum light
+
+`lightsim quantum <run|validate|bench|info|catalog>` are the commands of the
+quantum module: they run a JSON document of circuits, photons and Gaussian
+states, run its validation suite and time its kernels. They are described in
+[Quantum command line](../quantum/guide/cli.md).
+
 ## Using the solver from Rust
 
 The program and the Python package are thin layers over two Rust crates in

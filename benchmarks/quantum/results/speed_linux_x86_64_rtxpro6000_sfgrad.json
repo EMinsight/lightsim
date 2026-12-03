@@ -1,0 +1,172 @@
+{
+ "info": {
+  "quiet": {
+   "enabled": true,
+   "max_other_running_threads": 4,
+   "quiet_samples_s": 5,
+   "max_wait_s": 3600.0
+  },
+  "machine": "x86_64",
+  "cpu_count": 128,
+  "threads": 64,
+  "affinity": 64,
+  "load_before": 5.92626953125,
+  "load_after": 11.44775390625,
+  "versions": {
+   "lightsim.quantum": "0.1.0",
+   "numpy": "1.26.4",
+   "thewalrus": "0.21.0",
+   "strawberryfields": "0.23.0",
+   "tensorflow": "2.15.1",
+   "numba": "0.68.1"
+  }
+ },
+ "rows": [
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     2,
+     2
+    ],
+    "signal_cutoff": 20,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.0293839939404279,
+   "min_s": 0.029056953033432364,
+   "max_s": 0.034046549000777304,
+   "calls": 5,
+   "first_s": 1.714051719987765,
+   "q1_s": 0.029213748523034155,
+   "q3_s": 0.032886258501093835,
+   "quiet_before": {
+    "load1": 6.96,
+    "others_running": 3
+   },
+   "quiet_after": {
+    "load1": 6.96,
+    "others_running": 2
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 4.4615728594932236e-06,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 3,
+    "herald": [
+     5,
+     7
+    ],
+    "signal_cutoff": 40,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.10393911006394774,
+   "min_s": 0.10208389593753964,
+   "max_s": 0.10706629196647555,
+   "calls": 11,
+   "first_s": 0.12286689691245556,
+   "q1_s": 0.10331060597673059,
+   "q3_s": 0.10450827307067811,
+   "quiet_before": {
+    "load1": 6.57,
+    "others_running": 0
+   },
+   "quiet_after": {
+    "load1": 6.36,
+    "others_running": 1
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 1.303332307356353e-08,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     3,
+     3,
+     4
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.1986052629072219,
+   "min_s": 0.18245895695872605,
+   "max_s": 0.21369824605062604,
+   "calls": 11,
+   "first_s": 0.24308461498003453,
+   "q1_s": 0.1902801610995084,
+   "q3_s": 0.2002925539854914,
+   "quiet_before": {
+    "load1": 8.51,
+    "others_running": 3
+   },
+   "quiet_after": {
+    "load1": 8.15,
+    "others_running": 4
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 2.836628325009194e-07,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  },
+  {
+   "workload": "heralded_gradient_pure",
+   "size": {
+    "modes": 4,
+    "herald": [
+     5,
+     5,
+     6
+    ],
+    "signal_cutoff": 30,
+    "loss": 0.0
+   },
+   "tool": "Strawberry Fields (TensorFlow)",
+   "device": "cpu",
+   "median_s": 0.1812541299732402,
+   "min_s": 0.17435851402115077,
+   "max_s": 0.19114063400775194,
+   "calls": 11,
+   "first_s": 0.1843639159342274,
+   "q1_s": 0.17764397303108126,
+   "q3_s": 0.18478134297765791,
+   "quiet_before": {
+    "load1": 7.22,
+    "others_running": 2
+   },
+   "quiet_after": {
+    "load1": 11.45,
+    "others_running": 3
+   },
+   "waited_s": 5.0,
+   "attempts": 1,
+   "quiet_ok": true,
+   "precision": "complex128",
+   "diff": 8.728333833907254e-05,
+   "diff_kind": "abs",
+   "note": "gradient w.r.t. squeezing; box cutoff max(signal, herald + 1) on every mode"
+  }
+ ]
+}

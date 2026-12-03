@@ -93,7 +93,20 @@ def main():
                 assert msg.startswith(starts), msg
             else:
                 raise AssertionError(f"device={dev!r} ran without such a device")
+    quantum()
     print("smoke test passed")
+
+
+def quantum():
+    """The quantum module is in the wheel: two photons on a balanced coupler
+    leave together (Hong-Ou-Mandel), and the validation suite passes."""
+    import lightsim.quantum as lq
+
+    dist = lq.distribution(lq.Circuit(2).bs(0, 1, cross=0.5), [1, 1])
+    assert set(dist) == {(2, 0), (0, 2)} and abs(dist[(2, 0)] - 0.5) < 1e-12, dist
+    r = lq.validate()
+    print(f"quantum: {r['passed']} validation cases passed, {r['failed']} failed (cuda kernels: {lq.has_cuda}, portable kernels: {lq.has_wgpu})")
+    assert r["failed"] == 0 and r["passed"] > 100
 
 
 if __name__ == "__main__":

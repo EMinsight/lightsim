@@ -5,8 +5,9 @@
 #
 #   kernels/tools/check_artifacts.sh [cuda|spirv|all]        (default: all)
 #   kernels/tools/check_artifacts.sh --built DIR [cuda|spirv|all]
-#       compare modules already built into DIR (by scripts/build_kernels.sh DIR
-#       or scripts/build_spirv.sh DIR, here or on another machine)
+#       compare modules already built into DIR (by scripts/build_kernels.sh DIR,
+#       scripts/build_spirv.sh DIR and their build_quantum_* counterparts, here
+#       or on another machine)
 #
 # Every committed module must be byte-identical to the build (cmp): the
 # committed PTX and SPIR-V are exactly what the kernel sources give. When a
@@ -28,8 +29,9 @@ case "$what" in cuda|spirv|all) ;; *) echo "usage: $0 [--built DIR] [cuda|spirv|
 if [ -z "$built" ]; then
     built="$(mktemp -d)"
     trap 'rm -rf "$built"' EXIT
-    if [ "$what" != spirv ]; then "$root/scripts/build_kernels.sh" "$built"; fi
-    if [ "$what" != cuda ]; then "$root/scripts/build_spirv.sh" "$built"; fi
+    # the solvers' modules, then those of the quantum module (other names, same folder)
+    if [ "$what" != spirv ]; then "$root/scripts/build_kernels.sh" "$built"; "$root/scripts/build_quantum_kernels.sh" "$built"; fi
+    if [ "$what" != cuda ]; then "$root/scripts/build_spirv.sh" "$built"; "$root/scripts/build_quantum_spirv.sh" "$built"; fi
 fi
 refs=()
 if [ "$what" != spirv ]; then refs+=("$root"/crates/*/ptx/*.ptx); fi
