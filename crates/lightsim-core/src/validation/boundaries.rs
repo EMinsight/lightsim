@@ -339,6 +339,25 @@ pub fn mixed_boundaries(run: Runner) -> Result<CaseReport> {
 /// Dipole in a box that is Bloch-periodic along x and y (k != 0) with PML in
 /// z: used to check that x-decomposed runs (CPU slabs, several GPUs, ranks)
 /// reproduce the single-slab complex fields, including the phased x wrap.
+/// A silicon wire in silica drawn as a polygon (what a layout gives), longer
+/// than the region, a dipole in it near one end and the flux through a plane
+/// near the other: the scene of the checks that a run split into slabs along
+/// x is the single run where a structure goes through the cuts.
+pub fn polygon_guide() -> Simulation {
+    Simulation::from_json(
+        r#"{"name": "wire", "region": {"min": [0, -1e-6, -6e-7], "max": [3e-6, 1e-6, 8e-7]},
+            "mesh": {"type": "uniform", "dx": [6e-8, 6e-8, 5e-8]},
+            "boundaries": {"x": [{"type": "pml", "layers": 8}, {"type": "pml", "layers": 8}], "y": [{"type": "pml", "layers": 8}, {"type": "pml", "layers": 8}], "z": [{"type": "pml", "layers": 8}, {"type": "pml", "layers": 8}]},
+            "run_time": 6e-14, "background": "sio2",
+            "media": [{"name": "sio2", "eps": [2.085, 2.085, 2.085]}, {"name": "si", "eps": [12.08, 12.08, 12.08]}],
+            "structures": [{"name": "wire", "medium": "si", "shape": {"type": "poly_slab", "vertices": [[-1e-6, -2.25e-7], [6e-6, -2.25e-7], [6e-6, 2.25e-7], [-1e-6, 2.25e-7]], "slab_min": 0, "slab_max": 2.2e-7}}],
+            "sources": [{"type": "point_dipole", "name": "dipole", "position": [6e-7, 0, 1.1e-7], "polarization": "Ey", "signal": {"type": "gaussian_pulse", "freq0": 1.934e14, "fwidth": 4e13}}],
+            "monitors": [{"type": "flux", "name": "through", "axis": 0, "position": 2.4e-6, "min": [2.4e-6, -9e-7, -5e-7], "max": [2.4e-6, 9e-7, 7e-7], "freqs": [1.85e14, 1.934e14, 2.0e14]},
+                         {"type": "dft_field", "name": "top", "min": [0, -1e-6, 1.1e-7], "max": [3e-6, 1e-6, 1.1e-7], "components": ["Ey"], "freqs": [1.934e14]}]}"#,
+    )
+    .expect("the scene is well formed")
+}
+
 pub fn bloch_xy_box() -> Simulation {
     let k0 = TAU * f0() / C0;
     let mut b = Boundaries::all_pml();

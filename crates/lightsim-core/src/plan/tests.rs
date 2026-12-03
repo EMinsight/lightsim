@@ -200,6 +200,54 @@ fn an_absorber_lives_in_the_update_coefficients() {
 }
 
 #[test]
+fn a_polygon_is_the_same_in_every_slab_of_a_split_run() {
+    // A guide drawn as a polygon runs through the faces of the slabs, one of
+    // its side walls tilted so that the wall crosses the faces at an angle.
+    // The normal of a wall is the gradient of the polygon's area fraction
+    // across the neighbouring voxels: on the face of a slab the neighbour
+    // belongs to the next slab, and taking it for empty made the planes on
+    // both sides of every face differ from the whole grid (by up to 29 % in
+    // the coefficient of a wall voxel), enough for 2e-3 in a transmitted
+    // flux. A cylinder goes through the same cache with the tent weight.
+    use crate::geometry::{Shape, Structure};
+    use crate::grid::{Component, MeshSpec};
+    use crate::spec::{Boundaries, SubpixelWeighting};
+    let f0 = C0 / 1.55e-6;
+    for weighting in [SubpixelWeighting::Cell, SubpixelWeighting::Tent] {
+        for extrusion in [2usize, 1] {
+            let mut sim = Simulation::new([0.0; 3], [1.5e-6, 0.6e-6, 0.6e-6], MeshSpec::Uniform { dx: [50e-9; 3] }, Boundaries::all_pml(), 1e-14);
+            sim.subpixel_weighting = weighting;
+            sim.media.push(Medium::dielectric(2.1).with_name("glass"));
+            sim.media.push(Medium::dielectric(12.1).with_name("core"));
+            sim.background = "glass".into();
+            // (in the plane of the polygon: along x, and across; one wall straight, one tilted)
+            let vertices = vec![[-1e-6, 0.21e-6], [3e-6, 0.21e-6], [3e-6, 0.47e-6], [-1e-6, 0.33e-6]];
+            // (a polygon extruded along y lies in the z-x plane: its first coordinate is z)
+            let vertices = if extrusion == 2 { vertices } else { vertices.iter().map(|v| [v[1], v[0]]).collect() };
+            sim.structures.push(Structure { name: "guide".into(), shape: Shape::PolySlab { vertices, axis: extrusion, slab_min: 0.17e-6, slab_max: 0.39e-6 }, medium: "core".into() });
+            sim.structures.push(Structure { name: "post".into(), shape: Shape::Cylinder { center: [0.75e-6, 0.3e-6, 0.3e-6], radius: 0.12e-6, length: 0.3e-6, axis: 2 }, medium: "glass".into() });
+            sim.sources.push(Source::PointDipole { name: String::new(), position: [0.3e-6, 0.3e-6, 0.3e-6], polarization: Component::Ey, signal: TimeSignal::gaussian(f0, 0.06 * f0), amplitude: 1.0 });
+            let whole = compile(&sim, &CompileOptions::default()).unwrap();
+            let (nx, plane) = (whole.grid.n()[0], whole.plane());
+            // the guide has walls in the planes on the faces: voxels there are partly filled
+            let mixed = (0..3).any(|a| whole.cb[a].iter().any(|&c| c != 0.0 && c != whole.cb[a][plane * (nx / 2)]));
+            assert!(mixed);
+            for nslabs in [2usize, 3] {
+                for (r, &(x0, nxl)) in decompose_x(nx, &vec![1.0; nslabs]).iter().enumerate() {
+                    let part = compile(&sim, &CompileOptions { slab: Some((x0, nxl)), nslabs, slab_index: r, ..Default::default() }).unwrap();
+                    for a in 0..3 {
+                        let (lo, hi) = (plane, (nxl + 1) * plane);
+                        let (wlo, whi) = ((x0 + 1) * plane, (x0 + nxl + 1) * plane);
+                        let differ = part.cb[a][lo..hi].iter().zip(&whole.cb[a][wlo..whi]).filter(|(p, w)| p != w).count();
+                        assert_eq!(differ, 0, "{weighting:?}, extruded along {extrusion}: cb of component {a} in slab {r} of {nslabs}");
+                    }
+                }
+            }
+        }
+    }
+}
+
+#[test]
 fn an_absorber_is_the_same_in_every_slab_of_a_split_run() {
     use crate::geometry::{Shape, Structure};
     use crate::grid::{Component, MeshSpec};

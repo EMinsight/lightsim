@@ -91,6 +91,11 @@ CUDA backend meet:
 
 The Vulkan rows hold with the fused and with the split kernels. On Metal
 the two gain-medium cases are refused (no double precision, see below).
+
+One device is known not to work: on an NVIDIA GB10 (arm64 Linux, NVIDIA
+driver 580) the first submission through Vulkan does not complete, and the
+run ends after a minute with "waiting for NVIDIA GB10: The requested Wait
+timed out". `cuda:0` on that machine works; use it there.
 Compared value by value with the CPU engine, the largest difference is about
 a third of a check's tolerance (a plug-in check with a tolerance of 2e-5)
 and below a thousandth of the tolerance for most cases; the differences are

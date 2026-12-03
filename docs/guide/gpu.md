@@ -238,7 +238,11 @@ CUDA devices: 2
 
 The results are assembled as if the run had been done on one device.
 Periodic and Bloch boundaries along x, dispersive, nonlinear and tensor media
-all work across the cut.
+all work across the cut, and so do structures that run through it: every
+slab gets the material coefficients the whole grid would have, voxel for
+voxel (a waveguide drawn as a polygon through the cuts of two and of three
+slabs gives the flux and the fields of the single run; test
+`a_polygon_guide_through_the_slab_faces`).
 
 Points to know:
 

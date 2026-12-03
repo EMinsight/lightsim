@@ -360,6 +360,28 @@ pub fn rasterize_component(
     }
     // Tent weighting: the 1-D weight of every sample along each axis.
     let kern: [Vec<Tent1>; 3] = if tent { [0, 1, 2].map(|a| tent_axis(grid, comp, a, if a == 0 { x0 } else { 0 }, &vb[a], &pos[a], opts)) } else { Default::default() };
+    // The slab's neighbours along x, where the grid has them: the normal of
+    // an extruded shape is the gradient of its area fraction across the
+    // neighbouring voxels, and the voxel beyond the face of a slab belongs
+    // to the next slab. Without it the planes on a slab's faces would take
+    // the shape as ending there, and the plans of the slabs would differ
+    // from the plan of the whole grid.
+    let sliced_x = opts.slice.map(|s| s.0 == 0).unwrap_or(false);
+    let before = usize::from(x0 > 0 && !sliced_x);
+    let after = usize::from(x0 + nx_local < n[0] && !sliced_x);
+    let (vbx, kernx): (Vec<(f64, f64)>, Vec<Tent1>) = if before + after > 0 {
+        let g0 = x0 - before;
+        let vbx: Vec<(f64, f64)> = (g0..x0 + nx_local + after).map(|i| grid.material_voxel_bounds(comp, 0, i)).collect();
+        let posx: Vec<f64> = (g0..x0 + nx_local + after).map(|i| grid.position(comp, 0, i)).collect();
+        let kernx = if tent { tent_axis(grid, comp, 0, g0, &vbx, &posx, opts) } else { vec![] };
+        (vbx, kernx)
+    } else {
+        (vec![], vec![])
+    };
+    // (per axis: the voxel bounds and tents the cache is built from, and how many of them lie before the slab's first)
+    let cache_vb = |a: usize| -> &[(f64, f64)] { if a == 0 && before + after > 0 { &vbx } else { &vb[a] } };
+    let cache_kern = |a: usize| -> &[Tent1] { if a == 0 && before + after > 0 { &kernx } else { &kern[a] } };
+    let cache_lead = |a: usize| -> usize { if a == 0 { before } else { 0 } };
     // (partial paints of the tent pass: voxel, group, in-plane fraction)
     let mut entries: Vec<Entry> = vec![];
     let ns = opts.subsamples.max(1);
@@ -603,7 +625,8 @@ pub fn rasterize_component(
                 let (u, v) = plane_axes(*sa);
                 let ur = [(i0, i1), (j0, j1), (k0, k1)][u];
                 let vr = [(i0, i1), (j0, j1), (k0, k1)][v];
-                PolyCache::build_tent(&Rows::Circle { cu: center[u], cv: center[v], r: *radius }, &kern[u], &kern[v], ur, vr)
+                let (lu, lv) = (cache_lead(u), cache_lead(v));
+                PolyCache::build_tent(&Rows::Circle { cu: center[u], cv: center[v], r: *radius }, cache_kern(u), cache_kern(v), (ur.0 + lu, ur.1 + lu), (vr.0 + lv, vr.1 + lv)).led_by(lu, lv)
             }
             Shape::PolySlab { axis: sa, .. } => {
                 let (u, v) = plane_axes(*sa);
@@ -616,7 +639,9 @@ pub fn rasterize_component(
                         _ => None,
                     })
                     .collect();
-                if tent { PolyCache::build_tent(&Rows::Polys(&polys), &kern[u], &kern[v], ur, vr) } else { PolyCache::build(&polys, &vb[u], &vb[v], ur, vr, ns) }
+                let (lu, lv) = (cache_lead(u), cache_lead(v));
+                let (ur, vr) = ((ur.0 + lu, ur.1 + lu), (vr.0 + lv, vr.1 + lv));
+                if tent { PolyCache::build_tent(&Rows::Polys(&polys), cache_kern(u), cache_kern(v), ur, vr) } else { PolyCache::build(&polys, cache_vb(u), cache_vb(v), ur, vr, ns) }.led_by(lu, lv)
             }
             _ => PolyCache::empty(),
         };
@@ -1049,11 +1074,22 @@ struct PolyCache {
     nu: usize,
     nv: usize,
     area: Vec<f64>,
+    /// Voxels of the arrays the cache was built from that lie before the
+    /// first voxel of the caller's indices (the neighbour of a slab along
+    /// x): added to an index that is looked up.
+    lead: (usize, usize),
 }
 
 impl PolyCache {
     fn empty() -> PolyCache {
-        PolyCache { u0: 0, v0: 0, nu: 0, nv: 0, area: vec![] }
+        PolyCache { u0: 0, v0: 0, nu: 0, nv: 0, area: vec![], lead: (0, 0) }
+    }
+
+    /// The cache for a caller whose indices start `lu` and `lv` voxels into
+    /// the arrays it was built from.
+    fn led_by(mut self, lu: usize, lv: usize) -> PolyCache {
+        self.lead = (lu, lv);
+        self
     }
 
     fn build(
@@ -1113,12 +1149,12 @@ impl PolyCache {
                 }
             }
         });
-        PolyCache { u0, v0, nu, nv, area }
+        PolyCache { u0, v0, nu, nv, area, lead: (0, 0) }
     }
 
     fn at(&self, u: isize, v: isize) -> f64 {
-        let du = u - self.u0 as isize;
-        let dv = v - self.v0 as isize;
+        let du = u + self.lead.0 as isize - self.u0 as isize;
+        let dv = v + self.lead.1 as isize - self.v0 as isize;
         if du < 0 || dv < 0 || du >= self.nu as isize || dv >= self.nv as isize {
             return 0.0;
         }
@@ -1517,7 +1553,7 @@ impl PolyCache {
                 }
             }
         });
-        PolyCache { u0, v0, nu, nv, area }
+        PolyCache { u0, v0, nu, nv, area, lead: (0, 0) }
     }
 }
 

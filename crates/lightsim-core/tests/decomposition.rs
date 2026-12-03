@@ -169,3 +169,23 @@ fn hermitian_tensor_with_x_coupling_refused_on_slabs() {
     let e = run_cpu_slabs(&sim, 2).unwrap_err().to_string();
     assert!(e.contains("couple only y and z"), "{e}");
 }
+
+#[test]
+fn a_polygon_guide_through_the_slab_faces() {
+    // A silicon wire drawn as a polygon (what a layout gives) through the
+    // faces of two and of three slabs, a dipole on one side and the flux on
+    // the other: the split runs are the single run. With the wire's walls
+    // taken as ending on the faces, the flux was off by 2e-3 on two slabs
+    // and by 5e-3 on three.
+    let sim = validation::polygon_guide();
+    let one = run_cpu(&sim).unwrap();
+    assert!(one.flux["through"].iter().all(|f| *f > 0.0));
+    for nslabs in [2, 3] {
+        let split = run_cpu_slabs(&sim, nslabs).unwrap();
+        for (a, b) in one.flux["through"].iter().zip(&split.flux["through"]) {
+            assert!((a - b).abs() <= 1e-6 * a.abs(), "{nslabs} slabs: flux {b} against {a}");
+        }
+        let d = dft_rel_diff(&one, &split, "top", Component::Ey);
+        assert!(d < 1e-6, "{nslabs} slabs: max |single - split| / peak = {d:.3e}");
+    }
+}
