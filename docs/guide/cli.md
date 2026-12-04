@@ -4,7 +4,9 @@ After this page you can run a simulation from a JSON file with the `lightsim`
 program, read its results file, benchmark a machine, and start a run that
 spans several machines.
 
-The program is built as described in [Install](install.md). It takes a
+The program comes with the Python package (`pip install lightsim` puts it
+beside the interpreter; `python -m lightsim` is the same command) and builds
+by itself from the source, as described in [Install](install.md). It takes a
 command followed by arguments; options are written `--name value`.
 
 | Command | Purpose |

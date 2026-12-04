@@ -7,6 +7,10 @@ license.workspace = true
 authors.workspace = true
 repository.workspace = true
 
+[lib]
+name = "lightsim_cli"
+path = "src/lib.rs"
+
 [[bin]]
 name = "lightsim"
 path = "src/main.rs"

@@ -691,6 +691,12 @@ fn rf_waveguide_mode(py: Python<'_>, spec: &str, axis: usize, position: f64, min
     serde_json::to_string(&r).map_err(|e| PyRuntimeError::new_err(e.to_string()))
 }
 
+/// The `lightsim` command with these arguments; returns its exit status.
+#[pyfunction]
+fn command(py: Python<'_>, args: Vec<String>) -> i32 {
+    py.detach(|| lightsim_cli::run_command(&args))
+}
+
 #[pymodule]
 fn _core(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add("__version__", env!("CARGO_PKG_VERSION"))?;
@@ -706,6 +712,7 @@ fn _core(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(rf_tem_mode, m)?)?;
     m.add_function(wrap_pyfunction!(rf_waveguide_mode, m)?)?;
     m.add_function(wrap_pyfunction!(devices, m)?)?;
+    m.add_function(wrap_pyfunction!(command, m)?)?;
     m.add_function(wrap_pyfunction!(release_gpus, m)?)?;
     m.add_function(wrap_pyfunction!(port_power, m)?)?;
     m.add_function(wrap_pyfunction!(signal_spectrum, m)?)?;

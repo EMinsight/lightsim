@@ -7,15 +7,13 @@ is built from source.
 
 ## Install from PyPI
 
-**Not on PyPI yet.** The first release, 0.1.0, has not been published.
-Until it is, build from source as described [below](#build-from-source);
-the wheels described here are built and tested on every change.
-
 ```bash
 pip install lightsim
 ```
 
-pip picks the wheel for your platform. One wheel serves every Python from 3.10
+pip picks the wheel for your platform. The package holds the Python API and
+the `lightsim` command ([Command line](cli.md)), which pip puts beside the
+interpreter; `python -m lightsim` is the same command. One wheel serves every Python from 3.10
 on:
 
 | Platform | Wheel | Runs on |
@@ -67,9 +65,9 @@ needs the Rust toolchain (see below) and gives a CPU-only build.
 
 ## Build from source
 
-Building from source gives the command-line program, a GPU build on a
-platform without a GPU wheel, the double-precision build (below), and the
-development version. The source repository is
+Building from source gives a GPU build on a platform without a GPU wheel,
+the double-precision build (below), the command-line program by itself, and
+the development version. The source repository is
 [github.com/su3co/lightsim](https://github.com/su3co/lightsim) (MIT licence).
 
 ```bash

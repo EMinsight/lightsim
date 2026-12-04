@@ -53,13 +53,14 @@ stops the run before anything is uploaded: delete the tag
 
 ## After publishing
 
-- https://pypi.org/project/lightsim/ shows the new version with five wheels
+- https://pypi.org/project/lightsim/ shows the new version with four wheels
   (`manylinux_2_28_x86_64`, `manylinux_2_28_aarch64`, `macosx_11_0_arm64`,
   `macosx_10_13_x86_64`, all `cp310-abi3`) and the sdist, the README and the
   project links, and attestations for each file.
 - In a fresh virtual environment: `pip install lightsim==<version>`, then
-  `python -c "import lightsim; print(lightsim.__version__, lightsim.devices())"`;
-  on a GPU machine the GPUs are listed.
+  `python -c "import lightsim; print(lightsim.__version__, lightsim.devices())"`
+  and `lightsim info` (the command the package installs); on a GPU machine
+  the GPUs are listed.
 - Create the GitHub release for the tag, if wanted, and deploy the
   documentation site so the install page goes live with the package.
 

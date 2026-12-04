@@ -93,9 +93,10 @@ The Vulkan rows hold with the fused and with the split kernels. On Metal
 the two gain-medium cases are refused (no double precision, see below).
 
 One device is known not to work: on an NVIDIA GB10 (arm64 Linux, NVIDIA
-driver 580) the first submission through Vulkan does not complete, and the
-run ends after a minute with "waiting for NVIDIA GB10: The requested Wait
-timed out". `cuda:0` on that machine works; use it there.
+driver 580) the first submission through Vulkan does not complete. A run on
+`vulkan:0` there ends at once with an error that says so and names `cuda:0`,
+which works on that machine and is what `device="auto"` takes
+(`LIGHTSIM_VULKAN_ANYWAY=1` runs it all the same, to try another driver).
 Compared value by value with the CPU engine, the largest difference is about
 a third of a check's tolerance (a plug-in check with a tolerance of 2e-5)
 and below a thousandth of the tolerance for most cases; the differences are

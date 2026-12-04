@@ -273,6 +273,12 @@ impl Ctx {
             bail!("no {} device {index} ({} found)", api.name(), devices(api).len());
         };
         let info = info_of(api, index, &adapter);
+        // A GPU this backend is known not to run on: say so at once. On the NVIDIA GB10 (arm64, driver
+        // 580) the first submission through Vulkan does not complete, and a run would wait a minute for
+        // it before it ends. Its CUDA device works.
+        if api == Api::Vulkan && info.name.contains("GB10") && std::env::var("LIGHTSIM_VULKAN_ANYWAY").as_deref() != Ok("1") {
+            bail!("{} does not run this backend through Vulkan (a submission does not complete on its driver): use device \"cuda:0\" on this machine (LIGHTSIM_VULKAN_ANYWAY=1 tries all the same)", info.name);
+        }
         let af = adapter.features();
         if !af.contains(wgpu::Features::IMMEDIATES) {
             bail!("{} ({}) lacks immediates (push constants), which the kernels use", info.name, api.name());

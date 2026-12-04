@@ -1,10 +1,12 @@
-"""``python -m lightsim``: the layout commands of lightsim.
+"""The ``lightsim`` command of the Python package (also ``python -m lightsim``).
 
-    python -m lightsim sparams LAYOUT.gds --technology TECH --ports PORTS [--cell NAME] --out S.s3p
-    python -m lightsim layout-spec LAYOUT.gds --technology TECH --ports PORTS [--cell NAME] --out spec.json
+    lightsim info | validate | run SPEC.json | bench | mesh SPEC.json | quantum ... | ...
+    lightsim sparams LAYOUT.gds --technology TECH --ports PORTS [--cell NAME] --out S.s3p
+    lightsim layout-spec LAYOUT.gds --technology TECH --ports PORTS [--cell NAME] --out spec.json
 
-``lightsim sparams`` and ``lightsim layout-spec`` (the command-line program)
-run these. ``--ports`` is a port file (.json, .yaml, .csv), ``siepic`` or
+``sparams`` and ``layout-spec``, the layout commands, are written here. Every
+other command is the command-line program of the Rust crate ``lightsim-cli``,
+which this package carries (``lightsim`` without arguments lists them). ``--ports`` is a port file (.json, .yaml, .csv), ``siepic`` or
 ``gdsfactory``; ``--pins PIN_LAYER,LABEL_LAYER,PORT_LAYER`` (``1/10,10/0,1/0``)
 uses the pin convention on those layers. ``--out``: ``.sNp`` (Touchstone),
 ``.dat`` (INTERCONNECT text) or ``.npz`` (gplugins layout).
@@ -66,6 +68,16 @@ def _kwargs(a) -> dict:
 
 
 def main(argv=None) -> int:
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0] not in ("sparams", "layout-spec", "-h", "--help"):
+        import signal
+
+        from . import _core
+
+        # Ctrl-C ends the command at once, as it ends a program: the work is
+        # in Rust, and Python's own handler would wait for it to come back
+        signal.signal(signal.SIGINT, signal.SIG_DFL)
+        return _core.command(argv)
     ap = argparse.ArgumentParser(prog="lightsim", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("sparams", help="simulate a cell and write its S-parameters")

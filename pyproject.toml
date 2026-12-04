@@ -61,6 +61,9 @@ test = ["pytest>=7", "gdsfactory>=8", "matplotlib>=3.7"]
 # never runtime dependencies
 quantum-crosscheck = ["thewalrus", "strawberryfields", "perceval-quandela"]
 
+[project.scripts]
+lightsim = "lightsim.__main__:main"
+
 [project.urls]
 Homepage = "https://developer.su3labs.com/lightsim/"
 Documentation = "https://developer.su3labs.com/lightsim/docs/"

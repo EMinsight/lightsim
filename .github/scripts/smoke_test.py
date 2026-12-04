@@ -94,7 +94,24 @@ def main():
             else:
                 raise AssertionError(f"device={dev!r} ran without such a device")
     quantum()
+    command("lightsim", ls.__version__)
     print("smoke test passed")
+
+
+def command(name, version):
+    """The command the package installs: as `python -m NAME` and as the console script beside the interpreter."""
+    import subprocess
+    import sysconfig
+    from pathlib import Path
+
+    want = f"{name} {version}"
+    out = subprocess.run([sys.executable, "-m", name, "--version"], capture_output=True, text=True, check=True).stdout.strip()
+    assert out == want, out
+    script = Path(sysconfig.get_path("scripts")) / (name + (".exe" if sys.platform == "win32" else ""))
+    assert script.is_file(), f"no console script {script}"
+    out = subprocess.run([str(script), "--version"], capture_output=True, text=True, check=True).stdout.strip()
+    assert out == want, out
+    print(f"command: {script} says {out!r}")
 
 
 def quantum():

@@ -44,8 +44,22 @@ RTX PRO 6000 it runs at 22–27 Gcells/s, 2.2–2.4× faster than FDTDX from
 
 ## Install
 
-0.1.0 is not on PyPI yet; until it is, build from source (Rust 1.99.1; for
-NVIDIA GPUs, CUDA 13):
+```bash
+pip install lightsim
+```
+
+Wheels for Linux (x86-64 and arm64: the CPU, NVIDIA GPUs through CUDA with
+only the driver installed, and any GPU with a Vulkan driver) and macOS
+(Apple silicon and Intel: the CPU and the Mac's GPU through Metal), for
+Python 3.10 and newer. The package holds the Python API and the `lightsim`
+command:
+
+```bash
+python -c "import lightsim; print(lightsim.__version__, lightsim.devices())"
+lightsim info
+```
+
+From source (Rust 1.99.1; for NVIDIA GPUs, CUDA 13):
 
 ```bash
 git clone https://github.com/su3co/lightsim && cd lightsim
@@ -53,11 +67,10 @@ pip install maturin
 maturin develop --release                     # CPU only
 maturin develop --release --features cuda     # with GPU support (NVIDIA, CUDA)
 maturin develop --release --features vulkan   # portable GPU backend (metal on macOS)
-cargo build --release -p lightsim-cli         # the `lightsim` command (same --features)
+cargo build --release -p lightsim-cli         # the `lightsim` program alone (same --features)
 ```
 
-Once published, `pip install lightsim`. Details:
-[installation guide](https://developer.su3labs.com/lightsim/docs/guide/install/).
+Details: [installation guide](https://developer.su3labs.com/lightsim/docs/guide/install/).
 
 ## Example
 

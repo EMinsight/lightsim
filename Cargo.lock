@@ -955,6 +955,7 @@ version = "0.1.0"
 dependencies = [
  "anyhow",
  "cuda-core",
+ "lightsim-cli",
  "lightsim-core",
  "lightsim-cuda",
  "lightsim-eo",

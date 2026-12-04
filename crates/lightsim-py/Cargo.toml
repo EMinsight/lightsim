@@ -13,18 +13,18 @@ crate-type = ["cdylib"]
 
 [features]
 default = []
-cuda = ["dep:lightsim-cuda", "dep:cuda-core", "lightsim-eo/cuda", "lightsim-quantum-py/cuda"]
+cuda = ["dep:lightsim-cuda", "dep:cuda-core", "lightsim-eo/cuda", "lightsim-quantum-py/cuda", "lightsim-cli/cuda"]
 # Double precision on the CPU (lightsim-core/f64), arrays in float64; cannot
 # be combined with cuda.
-f64 = ["lightsim-core/f64"]
+f64 = ["lightsim-core/f64", "lightsim-cli/f64"]
 # Portable GPU backend through wgpu: device="vulkan:N" (any Vulkan GPU) and,
 # on macOS, device="metal:N". `vulkan` and `metal` are aliases.
-wgpu = ["dep:lightsim-wgpu", "lightsim-quantum-py/wgpu"]
+wgpu = ["dep:lightsim-wgpu", "lightsim-quantum-py/wgpu", "lightsim-cli/wgpu"]
 vulkan = ["wgpu"]
 metal = ["wgpu"]
 # Deliberately broken variants for showing that the validation cases catch
 # them (LIGHTSIM_RF_BREAK, see CONTRIBUTING.md); never in a release build.
-break-switches = ["lightsim-core/break-switches"]
+break-switches = ["lightsim-core/break-switches", "lightsim-cli/break-switches"]
 
 [dependencies]
 lightsim-core = { path = "../lightsim-core" }
@@ -32,6 +32,8 @@ lightsim-fem = { path = "../lightsim-fem" }
 lightsim-eo = { path = "../lightsim-eo" }
 # quantum light: the `quantum` submodule (python/lightsim/quantum)
 lightsim-quantum-py = { path = "../lightsim-quantum-py" }
+# the `lightsim` command, which the package installs as a console script
+lightsim-cli = { path = "../lightsim-cli" }
 lightsim-cuda = { path = "../lightsim-cuda", optional = true }
 lightsim-wgpu = { path = "../lightsim-wgpu", optional = true }
 cuda-core = { workspace = true, optional = true }
