@@ -1,9 +1,9 @@
 # Install
 
-After this page you have the `lightsim` Python package, installed from PyPI or
-built from source, for CPU only or with GPU support, and you have checked it
-against the physics validation suite. The command-line program `lightsim`
-is built from source.
+After this page you have the `lightsim` Python package and the `lightsim`
+command that comes with it, installed from PyPI or built from source, for
+CPU only or with GPU support, and you have checked them against the physics
+validation suite.
 
 ## Install from PyPI
 
