@@ -42,6 +42,8 @@ jobs:
       # the quantum crates are rustfmt-formatted and free of clippy warnings: keep them so
       - run: cargo fmt --check -p lightsim-quantum -p lightsim-quantum-cuda -p lightsim-quantum-wgpu -p lightsim-quantum-cli -p lightsim-quantum-py
       - run: cargo clippy --locked -p lightsim-quantum -p lightsim-quantum-cli -p lightsim-quantum-py -p lightsim-quantum-wgpu --release -- -D warnings
+      # the unit tests of the portable backends need no GPU (their device tests are separate programs)
+      - run: cargo test --locked -p lightsim-wgpu -p lightsim-quantum-wgpu --lib
 
   test-core:
     name: cargo test lightsim-core, lightsim-fem (CPU)

@@ -207,7 +207,14 @@ def test_gain_medium_amplifies_and_conserves_atoms():
             sim.add_structure(Box([2 * um, -1, -1], [2 * um + d, 1, 1]), medium)
         sim.add_source(ls.PlaneWave(0, 1 * um, "+", "Ey", GaussianPulse(F0, 0.3 * F0)))
         sim.add_monitor(ls.FluxMonitor("T", 0, 4.6 * um, [4.6 * um, -1, -1], [4.6 * um, 1, 1], [F0]))
-        return sim.run(device=DEVICE)
+        try:
+            return sim.run(device=DEVICE)
+        except RuntimeError as e:
+            # the populations are kept in double precision: a GPU without it (Apple's, through Metal)
+            # refuses the medium and says so, which is all there is to test on such a device
+            if medium is not None and "has no double precision, which the gain media's populations need" in str(e):
+                pytest.skip(f"{DEVICE}: {e}")
+            raise
 
     ra, rb = run(Medium("gain", eps=2.25, gain=g)), run(None)
     T = np.asarray(ra.flux("T"))[0] / np.asarray(rb.flux("T"))[0]

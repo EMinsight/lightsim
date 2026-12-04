@@ -60,7 +60,9 @@ the devices with their index; the run statistics name the device and the API,
 as in `vulkan:0 (AMD Radeon 8065S (RADV STRIX_HALO))`. Vulkan numbers devices
 in the order of the loader, which can differ from the order of
 `nvidia-smi` and may include a software device (llvmpipe); `lightsim info`
-shows each device's PCI address.
+shows each device's PCI address. A driver is asked for its devices once, the
+first time they are needed, so a name means the same device for as long as
+the program runs.
 
 In a build with this backend and no CUDA GPU, `device="auto"` (and the
 command line without `--device`) picks the first Vulkan or Metal GPU, Metal
@@ -104,12 +106,13 @@ rounding (single precision, fused multiply-adds, another order of the energy
 sums). Split over two RTX PRO 6000s (`vulkan:1,0`) every case passes too.
 
 The Python suite (`LIGHTSIM_DEVICE=vulkan:0 pytest python/tests`), the
-gradient-engine tests included, passes on the Radeon (488 passed, 16
-skipped) and on the RTX PRO 6000 through the NVIDIA Vulkan driver (487
-passed, 17 skipped: the test of the CPU fallback of `device="auto"` for the
-gradient engines needs a machine without a CUDA GPU); on Metal everything
-passes except the two gain-medium tests, which stop with the
-no-double-precision error (486 passed, 2 failed, 16 skipped).
+gradient-engine tests included, passes with the wheel of 0.1.0 on the Radeon
+and on the RTX PRO 6000 through the NVIDIA Vulkan driver (552 passed, 28
+skipped on each), and on an Apple M4 Pro through Metal (550 passed, 30
+skipped: there the two gain-medium tests check that the run is refused with
+the no-double-precision error, and stop). The skips are tests of optional
+packages that were not installed, of GPUs the machine has not, and of the
+double-precision build.
 
 A driver problem found on the way: the NVIDIA Vulkan driver (615.71.09)
 compiled the oriented-pole update wrongly where it picked the order of the

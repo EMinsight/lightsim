@@ -16,6 +16,18 @@ LAM = 1e-6
 F0 = ls.C0 / LAM
 
 
+def run_or_skip_without_doubles(sim):
+    """The run on DEVICE. A gain medium keeps its populations in double
+    precision: a GPU without it (Apple's, through Metal) refuses the run and
+    says so, which is all there is to test on such a device."""
+    try:
+        return sim.run(device=DEVICE)
+    except RuntimeError as e:
+        if "has no double precision, which the gain media's populations need" in str(e):
+            pytest.skip(f"{DEVICE}: {e}")
+        raise
+
+
 def medium():
     w0 = 2 * np.pi * F0
     nd = 1e24
@@ -32,7 +44,7 @@ def test_pumped_atoms_and_electron_number():
     sim.set_boundaries(y=ls.PERIODIC, z=ls.PERIODIC)
     sim.add_structure(ls.Box([2e-6 - dx / 2, -1, -1], [2e-6 + dx / 2, 1, 1]), med)
     sim.add_source(ls.PlaneWave(0, 1e-6, "+", "Ey", ls.ContinuousWave(1.3 * F0, 0.13 * F0), amplitude=7e7))
-    r = sim.run(device=DEVICE)
+    r = run_or_skip_without_doubles(sim)
     lv = np.asarray(r.gain_levels())
     vc = dx**3
     driven = (lv - 8 * vc * np.array([nd, nd, 0, 0])) / (4 * vc) / nd
