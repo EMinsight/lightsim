@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- A grid whose field is larger than one buffer of a Vulkan or Metal device
+  runs on that device in several slabs, by itself (before, it was refused
+  unless the device was named several times, `vulkan:0,0`). An integrated
+  GPU that shares the machine's memory can use all of it: 2.1 billion cells
+  on a Radeon 8065S.
+
 ## 0.1.1
 
 - A device name of the portable backend (`vulkan:0`, `metal:0`) means the

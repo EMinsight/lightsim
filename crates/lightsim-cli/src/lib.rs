@@ -656,6 +656,8 @@ fn cmd_bench(a: &Args) -> Result<()> {
         Device::Wgpu(api, devs) => {
             #[cfg(feature = "wgpu")]
             {
+                // (a device takes several slabs when a field of the grid does not fit one of its buffers)
+                let devs = lightsim_wgpu::slab_devices(grid.n(), wgpu_api(api), devs)?;
                 let parts = decompose_x(grid.n()[0], &vec![1.0; devs.len()]);
                 let mut v: Vec<Box<dyn Backend>> = vec![];
                 for (r, (&g, &(x0, nxl))) in devs.iter().zip(parts.iter()).enumerate() {

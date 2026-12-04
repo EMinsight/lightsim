@@ -317,13 +317,13 @@ impl WgpuBackend {
         let len = plan.storage_len();
         let most = ctx.info.max_buffer.min(ctx.info.max_binding);
         if len as u64 * 4 > most {
-            bail!(
-                "a field component of {} cells ({:.2} GB) exceeds the largest storage buffer of {} ({:.2} GB): split the domain over devices",
-                len,
-                len as f64 * 4e-9,
-                ctx.info.name,
-                most as f64 / 1e9
-            );
+            // a slab one cell wide holds three y-z sections: if that fits, slabs along x are the way
+            let advice = if 3 * plan.plane() as u64 * 4 <= most {
+                "cut the domain into slabs along x on this device (lightsim_wgpu::build_slabs and run do it by themselves)"
+            } else {
+                "slabs along x do not help, a y-z section of the grid is itself too large for this device: run it on the CPU or on a CUDA device"
+            };
+            bail!("a field component of {} cells ({:.2} GB) exceeds the largest storage buffer of {} ({:.2} GB): {advice}", len, len as f64 * 4e-9, ctx.info.name, most as f64 / 1e9);
         }
         let k = Kernels::new(&ctx)?;
         let mut rec = Recorder::new(&ctx)?;

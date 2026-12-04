@@ -66,8 +66,8 @@ fn backends(sim: &Simulation, device: &str) -> anyhow::Result<Vec<Box<dyn Backen
         #[cfg(feature = "wgpu")]
         if d == "cpu" && !sim.auto_prefers_cpu() && let Some(g) = first_wgpu_gpu() {
             // a plan the portable backend does not run (gain media on a GPU
-            // without double precision, more poles than its kernels unroll, a
-            // field larger than one buffer) runs on the CPU instead
+            // without double precision, more poles than its kernels unroll)
+            // runs on the CPU instead
             let api = if g.starts_with("metal") { lightsim_wgpu::Api::Metal } else { lightsim_wgpu::Api::Vulkan };
             let idx: usize = g.rsplit(':').next().and_then(|v| v.parse().ok()).unwrap_or(0);
             match lightsim_wgpu::build_backends(sim, api, &[idx]) {

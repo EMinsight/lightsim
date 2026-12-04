@@ -142,14 +142,15 @@ in a plain run. With `device="auto"` (or `devices="auto"`) they take the
 first CUDA GPU, else the first Vulkan or Metal GPU (Metal first on macOS),
 else the CPU, as plain runs do; a simulation the portable backend cannot run
 (gain media on a GPU without double precision, more poles than its kernels
-unroll, a field larger than one buffer) then runs on the CPU, with a note on
-stderr.
+unroll) then runs on the CPU, with a note on stderr.
 
 Not on this backend yet: time reversal as a backend operation (the Rust
 tests' `reverse_e` / `reverse_h`; the gradient engines reverse the fields
 their own way). A medium may have at most 16 poles (the kernels unroll their
 pole loops). Several devices of one machine (`"vulkan:0,1"`) split the domain
-in x-slabs with halos copied through the host (see Speed).
+in x-slabs with halos copied through the host (see Speed), and one device
+takes several slabs by itself when a field is larger than one of its buffers
+(see Memory).
 
 ## Precision
 
@@ -162,8 +163,19 @@ on Apple GPUs; everything else does.
 ## Memory
 
 wgpu limits one buffer binding to 2 GiB on the drivers measured here, so one
-field component holds at most about 536 million cells (for example 800³) per
-device; a larger grid needs several devices.
+field component in one piece holds at most about 536 million cells (for
+example 800³). A larger grid is cut into slabs along x, each small enough,
+on the same device: nothing has to be asked for, and the result is that of
+one piece (a test runs a wire in three slabs on one device against one
+piece). The memory of the device is then the limit. An integrated GPU that
+shares the machine's memory runs grids far beyond 2 GiB a field this way:
+on the Radeon 8065S below, 2048 x 1024 x 1024 cells (2.1 billion) take
+128 GB and run at 2.9 billion cell updates per second, against 3.3 billion
+for a grid in one piece and 1.1 billion on that machine's 32 CPU threads.
+What slabs along x cannot help is a single y-z section larger than a buffer
+(more than 536 million cells in one plane); such a run is refused with that
+reason. `LIGHTSIM_WGPU_MAX_BUFFER` (bytes) sets a smaller limit than the
+driver reports.
 
 ## Speed
 
@@ -267,8 +279,8 @@ machine without a Vulkan loader or GPU such a wheel runs on the CPU as
 before; asking for `"vulkan:0"` or `"metal:0"` there raises an error that
 says no such device exists. With a Metal or Vulkan GPU present and no CUDA
 GPU, `device="auto"` picks it; a simulation it cannot run (gain media on a
-GPU without double precision, more poles than its kernels unroll, a field
-larger than one buffer) then runs on the CPU, with a note on stderr.
+GPU without double precision, more poles than its kernels unroll) then runs
+on the CPU, with a note on stderr.
 
 ## Rebuilding the kernels
 
